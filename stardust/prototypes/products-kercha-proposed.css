@@ -38,6 +38,10 @@
   text-align: center;
 }
 
+.product .delivery-timer .countdown {
+  color: rgb(255 178 197);
+}
+
 .product .delivery-timer .seconds {
   display: none;
 }
@@ -99,6 +103,11 @@
   color: var(--lw-blue);
   text-align: center;
   cursor: pointer;
+}
+
+.product .variant-pills input:not(:checked) + label {
+  border-color: var(--lw-muted);
+  color: var(--lw-muted);
 }
 
 .product .variant-pills input:focus-visible + label {
@@ -175,12 +184,17 @@
   align-items: center;
 }
 
-.product .accordion .icon-leaf {
+.product .accordion .icon-leaf,
+.product .accordion .icon-box {
   flex: 0 0 20px;
   width: 20px;
   height: 16px;
   margin-right: 15px;
   --icon: url('assets/icons/leaf.svg');
+}
+
+.product .accordion .icon-box {
+  --icon: url('assets/icons/box.svg');
 }
 
 .product .accordion .title {

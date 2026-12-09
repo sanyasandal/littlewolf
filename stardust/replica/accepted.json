@@ -284,6 +284,196 @@
       "text": "Children's Shirt",
       "root": ".layout",
       "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Banko Chelchele",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Benito Herminio Ortiz",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Companion Blend",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Companion Blend - sub ONLY",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Crewneck Sweater",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Decaf Tablon de Gomez",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Gift Subscription",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Halloween Tee",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Halloween Tote",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Instant Coffee - Companion Blend",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Instant Coffee - Decaf El Nevado",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Kercha",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Little Wolf 12oz Mug",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Little Wolf Baby Onesie",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Little Wolf Baseball Hat",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Little Wolf Candle",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Little Wolf Carter Mug 20oz",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Little Wolf Children's Shirt",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Little Wolf Gas Station Tee",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Little Wolf Ipswich Bridge Tote Bag",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Little Wolf Online Gift Card",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Little Wolf Pocket Tee",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Little Wolf Toddler Shirt",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Logo Hoodie",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Logo Ornament",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "MYSTERY LOT",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Office Coffee",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Oscar Osorio Henao",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Roaster's Choice - Comfort",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Roaster's Choice - Decaf",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Roaster's Choice - Ethiopia",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Roaster's Choice - Variety",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Roaster's Choice Subscription - Exclusive",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Santa Paws",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Signature Drinks Sticker Sheet",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Winter Little Wolf Mug 8oz",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "xbloom Studio",
+      "reason": "Link localized: Shopify's collection-scoped product URL (/collections/<c>/products/<handle>) is an alias; the EDS card links the canonical /products/<handle>."
+    },
+    {
+      "kind": "ROLE SWAP",
+      "text": "Get started",
+      "reason": "The Quiz Kit landing's <button> opens the app; on EDS it is an authored button link to the Shopify-hosted quiz (interim tier, dynamic-features row 7)."
     }
   ]
 }

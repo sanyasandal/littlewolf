@@ -1,0 +1,3354 @@
+{
+ "banko-chelchele": {
+  "title": "Banko Chelchele",
+  "handle": "banko-chelchele",
+  "pageTitle": "Banko Chelchele – Little Wolf Coffee",
+  "description": "<p>Tasting Notes: <strong>Raspberry, Vanilla, Jammy</strong> &nbsp;<strong><br></strong>Origin: Ethiopia - Gedeb<br><span>Farm/Co-op: Banko Chelchele<br></span>Process: Anaerobic Natural<br>Elevation: 1800-2200m<br>Varietal: 74112, 74110<br><span>Sourced By: Falcon</span><span></span></p>\n<p><br></p>\n<p>From our importer:</p>\n<p><meta charset=\"utf-8\"><em></em></p>",
+  "descriptionMeta": "Specialty Coffee Tasting Notes: Red Grape, Cacao, Winey Origin: Costa Rica - Tarrazú Farm/Co-op: Alto El Vapor Micromill Process: Anaerobic Natural Elevation: 2000-2100m Varietal: Catuai Sourced By: Cafe Imorts",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "<p><span class=\"metafield-multi_line_text_field\">Online orders are roasted on Mondays and Wednesdays, shipping the following day. <br>\n<br>\nMerch and equipment only orders are processed on the same days and therefore any orders placed after Wednesday morning will not be processed until the following Monday.</span></p>",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "8oz",
+     "2lb",
+     "5lb"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 48308002881713,
+    "title": "8oz",
+    "price": 2000,
+    "available": true
+   },
+   {
+    "id": 48308002914481,
+    "title": "2lb",
+    "price": 6200,
+    "available": true
+   },
+   {
+    "id": 48308002947249,
+    "title": "5lb",
+    "price": 14500,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/LW_BankoChelchele.png?v=1796139922",
+  "imageAlt": "Banko Chelchele",
+  "available": true,
+  "price": "$20.00",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "benito-herminio-ortiz": {
+  "title": "Benito Herminio Ortiz",
+  "handle": "benito-herminio-ortiz",
+  "pageTitle": "Benito Herminio Ortiz – Little Wolf Coffee",
+  "description": "<p><meta charset=\"utf-8\">Tasting Notes: <strong>Fig, Panela, Lush</strong>&nbsp;<br><strong><br></strong>Origin: Mexico, Oaxaca<br><span>Farm/Co-op: Red de Guaralupe</span><br>Process: Washed<br>Elevation: 1540m&nbsp;<br>Varietal: &nbsp;<meta charset=\"utf-8\"><span>Typica, Bourbon, Caturra</span><br><span>Sourced By: Crop to Cup</span></p>\n<p>From our importer:<em></em></p>\n<p><em>\"Introduced to us through the Good Coffee Program outreach in Oaxaca, this is one of many informal associations —&nbsp;typically comprised of 2 - 10 families — sprinkled around the Miramar de Yucuhiti trading post in the highlands of Oaxaca’s Mixteca Region.</em><br></p>\n<p><em>This particular working group is led by charismatic and dependable Cecilio Pérez Vásquez. His neighbors include the region’s most dedicated specialty producers: Blanca Flor García Santiago, Ángel Castro García, Andrea García Feria, Julián García Santiago, Leonides Castro García, Hipólito Castro García, and Juan Pérez López. This group has adopted a cooperative approach to promote specialty coffee as their way to take control over the economic destiny of their community. Under Cecilio's active leadership, the group hopes to grow up to 10 tons of parchment coffee annually (~ 200 bags at export) — not only from their farm, but also by actively supporting and representing other producers.\"</em></p>\n<p>&nbsp;</p>",
+  "descriptionMeta": "Isaac Espinoza Flores Tasting Notes:Honeysuckle, Creamsicle, Sweet Origin: Cusco, Peru Farm/Co-op: San Fernando Process: Washed Elevation: 1860m Varietal: Gesha Sourced By: Crop to Cup",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "<p><span class=\"metafield-multi_line_text_field\">Online orders are roasted on Mondays and Wednesdays, shipping the following day. <br>\n<br>\nMerch and equipment only orders are processed on the same days and therefore any orders placed after Wednesday morning will not be processed until the following Monday.</span></p>",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "8oz",
+     "2lb",
+     "5lb"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 48196459692209,
+    "title": "8oz",
+    "price": 1750,
+    "available": true
+   },
+   {
+    "id": 48196459724977,
+    "title": "2lb",
+    "price": 5400,
+    "available": true
+   },
+   {
+    "id": 48196459757745,
+    "title": "5lb",
+    "price": 13200,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/LW_Benito.png?v=1794854225",
+  "imageAlt": "Benito Herminio Ortiz",
+  "available": true,
+  "price": "$17.50",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "companion": {
+  "title": "Companion Blend - sub ONLY",
+  "handle": "companion",
+  "pageTitle": "Companion Blend - sub ONLY – Little Wolf Coffee",
+  "description": "<meta charset=\"utf-8\">\n<p><em></em><span style=\"font-size: 1.4em;\">Tasting Notes:&nbsp;</span><strong style=\"font-size: 1.4em;\">Berry, Chocolate,&nbsp;Creamy</strong><br></p>\n<p>&nbsp;</p>\n<p>Current Components: <span>60% Washed Honduras</span><span>&nbsp; |&nbsp; 40% Natural&nbsp;Ethiopia&nbsp;-&nbsp;</span><span>Sidama</span><span>&nbsp;\"</span><span>Dur Feres</span><span>\"</span></p>\n<p>&nbsp;</p>\n<p>Our Companion Blend is a seasonal blend intended to be enjoyed, like all of our coffees, as both espresso and drip. The components of our blend change seasonally to include the freshest coffees possible, always featuring two coffees that&nbsp;are \"companions\"; similar but different enough to come together and make something more than the sum of their parts.&nbsp;</p>\n<p>&nbsp;</p>\n<p>No matter what the current components are, we think you'll find this coffee to be the perfect companion to your morning routine, whatever it may be.&nbsp;</p>",
+  "descriptionMeta": "Specialty Coffee Tasting Notes: Berry, Chocolate, Creamy Current Components: 60% Washed Colombia - \"Laboyano\" | 40% Natural Ethiopia - Sidamo \"Der Feres\" Our Companion Blend is a seasonal blend intended to be enjoyed, like all of our coffees, as both espresso and drip. The components of our blend change seasonally to include the freshest coffees poss",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "<p><span class=\"metafield-multi_line_text_field\">Online orders are roasted on Mondays and Wednesdays, shipping the following day. <br>\n<br>\nMerch and equipment only orders are processed on the same days and therefore any orders placed after Wednesday morning will not be processed until the following Monday.</span></p>",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": {
+   "groups": [
+    "One time purchase $15.00",
+    "Subscribe & Save 5% $14.25 Delivery every week Delivery every 2 weeks Delivery every 3 weeks Delivery every 4 weeks Delivery every 5 weeks Delivery every 6 weeks Delivery every 8 weeks Delivery every 12 weeks"
+   ],
+   "how": {
+    "text": "Manage subscriptions",
+    "href": "/a/account/login"
+   }
+  },
+  "plans": [
+   {
+    "id": 1395196081,
+    "name": "Every Week",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395228849,
+    "name": "Every 2 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395261617,
+    "name": "Every 3 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395294385,
+    "name": "Every 4 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395327153,
+    "name": "Every 6 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395359921,
+    "name": "Every 8 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395392689,
+    "name": "Every 12 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1960771761,
+    "name": "Every 5 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   }
+  ],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "8oz",
+     "2lb",
+     "5lb"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 35780469571,
+    "title": "8oz",
+    "price": 1500,
+    "available": true
+   },
+   {
+    "id": 35767542083,
+    "title": "2lb",
+    "price": 4800,
+    "available": true
+   },
+   {
+    "id": 35779180035,
+    "title": "5lb",
+    "price": 10750,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/products/LW_CompanionNew_fe5546f6-bdc2-45fb-8937-2e43f6788865.png?v=1669216282",
+  "imageAlt": "Companion Blend - sub ONLY",
+  "available": true,
+  "price": "$15.00",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "companion-blend-subscription": {
+  "title": "Companion Blend",
+  "handle": "companion-blend-subscription",
+  "pageTitle": "Companion Blend – Little Wolf Coffee",
+  "description": "<p><em></em><span style=\"font-size: 1.4em;\">Tasting Notes: </span><strong style=\"font-size: 1.4em;\">Berry, Chocolate,&nbsp;Creamy</strong><br></p>\n<p>&nbsp;</p>\n<p>Current Components: 60% Washed Colombia | 40% Natural Colombia - Willow</p>\n<p>Both of these Colombian components are crated exclusively for us by our partners at Unblended Coffee!&nbsp;</p>\n<p>&nbsp;</p>\n<p>Our Companion Blend is a seasonal blend intended to be enjoyed, like all of our coffees, as both espresso and drip. The components of our blend change seasonally to include the freshest coffees possible, always featuring two coffees that&nbsp;are \"companions\"; similar but different enough to come together and make something more than the sum of their parts.&nbsp;</p>\n<p>&nbsp;</p>\n<p>No matter what the current components are, we think you'll find this coffee to be the perfect companion to your morning routine, whatever it may be.&nbsp;</p>",
+  "descriptionMeta": "Specialty Coffee Tasting Notes: Berry, Chocolate, Creamy Current Components: 60% Washed Colombia - \"Laboyano\" | 40% Natural Ethiopia - Sidamo \"Der Feres\" Our Companion Blend is a seasonal blend intended to be enjoyed, like all of our coffees, as both espresso and drip. The components of our blend change seasonally to include the freshest coffees poss",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "<p><span class=\"metafield-multi_line_text_field\">Online orders are roasted on Mondays and Wednesdays, shipping the following day. <br>\n<br>\nMerch and equipment only orders are processed on the same days and therefore any orders placed after Wednesday morning will not be processed until the following Monday.</span></p>",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": {
+   "groups": [
+    "One time purchase $17.00",
+    "Subscribe & Save 5% $16.15 Delivery every week Delivery every 2 weeks Delivery every 3 weeks Delivery every 4 weeks Delivery every 5 weeks Delivery every 6 weeks Delivery every 8 weeks Delivery every 12 weeks"
+   ],
+   "how": {
+    "text": "Manage subscriptions",
+    "href": "/a/account/login"
+   }
+  },
+  "plans": [
+   {
+    "id": 1395196081,
+    "name": "Every Week",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395228849,
+    "name": "Every 2 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395261617,
+    "name": "Every 3 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395294385,
+    "name": "Every 4 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395327153,
+    "name": "Every 6 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395359921,
+    "name": "Every 8 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395392689,
+    "name": "Every 12 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1960771761,
+    "name": "Every 5 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   }
+  ],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "8oz",
+     "2lb",
+     "5lb"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 41537545404593,
+    "title": "8oz",
+    "price": 1700,
+    "available": true
+   },
+   {
+    "id": 41537545437361,
+    "title": "2lb",
+    "price": 5200,
+    "available": true
+   },
+   {
+    "id": 41537545470129,
+    "title": "5lb",
+    "price": 12000,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/products/LW_CompanionNew.png?v=1669212797",
+  "imageAlt": "Companion Blend",
+  "available": true,
+  "price": "$17.00",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "crewneck-sweater": {
+  "title": "Crewneck Sweater",
+  "handle": "crewneck-sweater",
+  "pageTitle": "Crewneck Sweater – Little Wolf Coffee",
+  "description": "<p>Get ready for winter with this new Heather Gray Crewneck Sweater. Our name is hand stitched onto these sweaters in blue and we think they are quite cozy.</p>\n<p>Fits true to size to slightly large so that you can live your best life lounging around in it.&nbsp;&nbsp;</p>\n<p><br></p>",
+  "descriptionMeta": "Get ready for winter with this new Heather Gray Crewneck Sweater. Our name is hand stitched onto these sweaters in blue and we think they are quite cozy. Fits true to size to slightly large so that you can live your best life lounging around in it.  ",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "Small",
+     "Medium",
+     "Large",
+     "X-Large",
+     "XX-Large"
+    ]
+   },
+   {
+    "name": "Color",
+    "values": [
+     "Grey",
+     "Navy"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 32580268752942,
+    "title": "Small / Grey",
+    "price": 4300,
+    "available": true
+   },
+   {
+    "id": 43150618656945,
+    "title": "Small / Navy",
+    "price": 4300,
+    "available": true
+   },
+   {
+    "id": 32580268785710,
+    "title": "Medium / Grey",
+    "price": 4300,
+    "available": false
+   },
+   {
+    "id": 43150618689713,
+    "title": "Medium / Navy",
+    "price": 4300,
+    "available": false
+   },
+   {
+    "id": 32580268818478,
+    "title": "Large / Grey",
+    "price": 4300,
+    "available": false
+   },
+   {
+    "id": 43150618722481,
+    "title": "Large / Navy",
+    "price": 4300,
+    "available": true
+   },
+   {
+    "id": 32580268851246,
+    "title": "X-Large / Grey",
+    "price": 4300,
+    "available": true
+   },
+   {
+    "id": 43150618755249,
+    "title": "X-Large / Navy",
+    "price": 4300,
+    "available": true
+   },
+   {
+    "id": 32580268884014,
+    "title": "XX-Large / Grey",
+    "price": 4500,
+    "available": false
+   },
+   {
+    "id": 43150618788017,
+    "title": "XX-Large / Navy",
+    "price": 4500,
+    "available": false
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/products/crewSweater.png?v=1597351379",
+  "imageAlt": "Crewneck Sweater",
+  "available": true,
+  "price": "$43.00",
+  "compare": "",
+  "optionLabels": [
+   "Size",
+   "Color"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "decaf-tablon-de-gomez": {
+  "title": "Decaf Tablon de Gomez",
+  "handle": "decaf-tablon-de-gomez",
+  "pageTitle": "Decaf Tablon de Gomez – Little Wolf Coffee",
+  "description": "<p><span>Tasting Notes:&nbsp;</span><b>Caramel, Plum, Creamy</b><br></p>\n<p>Origin: Colombia - Narino<br>Farm/Co-op: Tablon de Gomez<br>Process:&nbsp;Washed, E.A. Decaffeination&nbsp;<br>Elevation: 1700-2200m<br>Varietal: Castillo, <span>Catimor, Colombia<br>Sourced By: Red Fox<br></span></p>\n<p>&nbsp;</p>",
+  "descriptionMeta": "Tasting Notes: Caramel, Plum, Creamy Origin: Colombia - Huila Farm/Co-op: El Vergel Process: Washed, E.A. Decaffeination Elevation: 1500m Varietal: Caturra Sourced By: Coffee Quest",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "8oz",
+     "2lb",
+     "5lb"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 48234395173041,
+    "title": "8oz",
+    "price": 1700,
+    "available": true
+   },
+   {
+    "id": 48234395205809,
+    "title": "2lb",
+    "price": 5200,
+    "available": true
+   },
+   {
+    "id": 48234395238577,
+    "title": "5lb",
+    "price": 12500,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/LW_DecafTablon.png?v=1795536507",
+  "imageAlt": "Decaf Tablon de Gomez",
+  "available": true,
+  "price": "$17.00",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "gift-subscription": {
+  "title": "Gift Subscription",
+  "handle": "gift-subscription",
+  "pageTitle": "Gift Subscription – Little Wolf Coffee",
+  "description": "<p>This type of subscription is pre-paid to make it the gift which keeps on giving for the coffee lover in your life.<br><br>With this subscription, the recipient will receive <b>two different</b> bags of coffee roasted every month for your desired period of time (minimum 3 months). We will ensure the chosen bags rotate each month so that they have the chance to taste as many coffees as possible. <br><br>This subscription will <b>not</b> automatically renew after the prepaid period is over. <b>Please ensure that the shipping address entered belongs to the recipient. </b></p>",
+  "descriptionMeta": "Give the gift of good specialty coffee from a small batch micro coffee roaster! Your gift recipient will receive TWO 8oz bags of freshly roasted coffee each month for 3, 6 or 12 months. Discounts on 3+ Months!",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": {
+   "groups": [
+    "One time purchase $38.00",
+    "Prepay & Save 8% $105.00 3 months prepaid, delivered monthly 6 months prepaid, delivered monthly 12 months prepaid, delivered monthly"
+   ],
+   "how": {
+    "text": "Manage subscriptions",
+    "href": "/a/account/login"
+   }
+  },
+  "plans": [
+   {
+    "id": 1395949745,
+    "name": "3 months prepaid, delivered monthly",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "price",
+      "value": 10500
+     }
+    ]
+   },
+   {
+    "id": 1395982513,
+    "name": "6 months prepaid, delivered monthly",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "price",
+      "value": 19950
+     }
+    ]
+   },
+   {
+    "id": 1396015281,
+    "name": "12 months prepaid, delivered monthly",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "price",
+      "value": 37800
+     }
+    ]
+   }
+  ],
+  "options": [
+   {
+    "name": "Title",
+    "values": [
+     "Default Title"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 33169464515,
+    "title": "Default Title",
+    "price": 3800,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/products/LW_GiftSub_3ae83fbf-eaa1-408d-b847-b74c2929b23a.png?v=1669217306",
+  "imageAlt": "Gift Subscription",
+  "available": true,
+  "price": "$38.00",
+  "compare": "",
+  "optionLabels": [],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "halloween-tee": {
+  "title": "Halloween Tee",
+  "handle": "halloween-tee",
+  "pageTitle": "Halloween Tee – Little Wolf Coffee",
+  "description": "<p>Printed on the amazing Comfort Colors, this limited edition tee is perfect for the spooky season as our mascot enjoys dressing up as well. The tee base color is solid white and of medium weight.&nbsp;<br></p>\n<p>These shirts run true to size with minimal shrinkage in our experience.&nbsp;</p>",
+  "descriptionMeta": "Printed on the amazing Comfort Colors, this limited edition tee is perfect for the spooky season as our mascot enjoys dressing up as well. The tee base color is solid white and of medium weight.  These shirts run true to size with minimal shrinkage in our experience. ",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": null,
+  "timerVisible": false,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "Small",
+     "Medium",
+     "Large",
+     "X-Large"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 44778312597681,
+    "title": "Small",
+    "price": 2400,
+    "available": false
+   },
+   {
+    "id": 44778312630449,
+    "title": "Medium",
+    "price": 2400,
+    "available": false
+   },
+   {
+    "id": 44778312663217,
+    "title": "Large",
+    "price": 2400,
+    "available": false
+   },
+   {
+    "id": 44778312695985,
+    "title": "X-Large",
+    "price": 2400,
+    "available": false
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/Little-Wolf-Halloween-Shirt.png?v=1729511252",
+  "imageAlt": "Halloween Tee",
+  "available": false,
+  "price": "$24.00",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Unavailable",
+  "unit": ""
+ },
+ "halloween-tote": {
+  "title": "Halloween Tote",
+  "handle": "halloween-tote",
+  "pageTitle": "Halloween Tote – Little Wolf Coffee",
+  "description": "<p><strong></strong>A limited edition tote just in time for Halloween! Use it for your candy, groceries or a festive beach bag (weather cooperating).&nbsp;</p>\n<p>Totes are cotton canvas, printed on both sides and approximately 12\" x 12\"</p>\n<p>&nbsp;</p>",
+  "descriptionMeta": "A limited edition tote just in time for Halloween! Use it for your candy, groceries or a festive beach bag (weather cooperating).  Totes are cotton canvas, printed on both sides and approximately 12\" x 12\"  ",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": null,
+  "timerVisible": false,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Style",
+    "values": [
+     "Halloween"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 44778312237233,
+    "title": "Halloween",
+    "price": 2200,
+    "available": false
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/Little-Wolf-Halloween-Front-Tote.png?v=1729511252",
+  "imageAlt": "Halloween Tote",
+  "available": false,
+  "price": "$22.00",
+  "compare": "",
+  "optionLabels": [
+   "Style"
+  ],
+  "button": "Unavailable",
+  "unit": ""
+ },
+ "illustration-tote-bag": {
+  "title": "Little Wolf Ipswich Bridge Tote Bag",
+  "handle": "illustration-tote-bag",
+  "pageTitle": "Little Wolf Ipswich Bridge Tote Bag – Little Wolf Coffee",
+  "description": "<p><strong></strong>Designed by our team member and artist Hannah Gochenaur, this heavy cotton canvas tote bag is perfect&nbsp; for everyday errands featuring our little wolves (River and Felix) drinking coffee on the Ipswich, MA bridge!</p>\n<p>Find her artwork here:&nbsp;https://hannahgochenaur.godaddysites.com/&nbsp;&nbsp;</p>\n<p>&nbsp;</p>",
+  "descriptionMeta": "Designed by our team member and artist Hannah Gochenaur, this heavy cotton canvas tote bag is perfect  for everyday errands featuring our little wolves (River and Felix) drinking coffee on the Ipswich, MA bridge! Find her artwork here: https://hannahgochenaur.godaddysites.com/    ",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Style",
+    "values": [
+     "Ipswich Bridge"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 34025916227,
+    "title": "Ipswich Bridge",
+    "price": 2200,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/unnamed.png?v=1690903546",
+  "imageAlt": "Little Wolf Ipswich Bridge Tote Bag",
+  "available": true,
+  "price": "$22.00",
+  "compare": "",
+  "optionLabels": [
+   "Style"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "instant-coffee-companion-blend": {
+  "title": "Instant Coffee - Companion Blend",
+  "handle": "instant-coffee-companion-blend",
+  "pageTitle": "Instant Coffee - Companion Blend – Little Wolf Coffee",
+  "description": "<p>&nbsp;</p>\n<p>*This product is not coffee beans*</p>\n<p>Good instant coffee has finally arrived at Little Wolf! In partnership with our friends at Swift Cup we are thrilled to present our coffee turned instant for all of your travel needs. Each box includes 6 packets. One packet simply need added to ~8 ounces of hot water to turn into a delicious cup of coffee wherever you are- perfect for camping and travel!</p>\n<p><br></p>\n<p><span>Tasting Notes:&nbsp;</span><strong>Chocolate, Berry, Creamy</strong><br></p>\n<p>Current Components:<span> Washed Colombia La Victoria &amp;</span><span> Natural Colombia Gaitania<br></span></p>\n<p>&nbsp;</p>",
+  "descriptionMeta": "Specialty Instant Coffee Origin: Mexico Farm/Co-op: Miguel Antonio Garcia Process: Washed Good instant coffee has finally arrived at Little Wolf! In partnership with our friends at Swift Cup we are thrilled to present our coffee turned instant for all of your travel needs. Each box includes 6 packets which simply need added to hot to turn into a delicious cup of coffee wherever you are- perfect for camping and travel! For this run we are back to our Companion Blend. Find more details on it below: Tasting Notes: Cacao, Citrus, Decaden",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": null,
+  "timerVisible": false,
+  "skio": {
+   "groups": [
+    "One time purchase $18.50",
+    "Subscribe & Save 5% $17.57 Delivery every week Delivery every 2 weeks Delivery every 3 weeks Delivery every 4 weeks Delivery every 5 weeks Delivery every 6 weeks Delivery every 8 weeks Delivery every 12 weeks"
+   ],
+   "how": {
+    "text": "Manage subscriptions",
+    "href": "/a/account/login"
+   }
+  },
+  "plans": [
+   {
+    "id": 1395196081,
+    "name": "Every Week",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395228849,
+    "name": "Every 2 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395261617,
+    "name": "Every 3 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395294385,
+    "name": "Every 4 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395327153,
+    "name": "Every 6 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395359921,
+    "name": "Every 8 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395392689,
+    "name": "Every 12 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1960771761,
+    "name": "Every 5 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   }
+  ],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "1 Box (6 Packets)"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 31323457421358,
+    "title": "1 Box (6 Packets)",
+    "price": 1850,
+    "available": false
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/LW_InstantBlend_da166f1e-b52c-4db6-9f75-e71767f85c00.png?v=1744814811",
+  "imageAlt": "Instant Coffee - Companion Blend",
+  "available": false,
+  "price": "$18.50",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Unavailable",
+  "unit": ""
+ },
+ "instant-coffee-decaf-el-nevado": {
+  "title": "Instant Coffee - Decaf El Nevado",
+  "handle": "instant-coffee-decaf-el-nevado",
+  "pageTitle": "Instant Coffee - Decaf El Nevado – Little Wolf Coffee",
+  "description": "<meta charset=\"utf-8\">\n<p>*This product is not coffee beans*</p>\n<p>Good instant coffee has finally arrived at Little Wolf! In partnership with our friends at Swift Cup we are thrilled to present our coffee turned instant for all of your travel needs. Each box includes 6 packets. One packet simply need added to a mug of hot water(~8 ounces) to turn into a delicious cup of coffee wherever you are- perfect for camping and travel!</p>\n<p>Now available in Decaf for all your non-caffeinated travel needs!</p>\n<p><br></p>\n<p><span>Tasting Notes:&nbsp;</span><strong>Caramel, Plum, Creamy</strong><br></p>\n<p>Current Components:<span>&nbsp;E.A. Decaf Colombia El Nevado del Huila</span><span><br></span></p>\n<p><br></p>",
+  "descriptionMeta": "Specialty Instant Coffee Origin: Mexico Farm/Co-op: Miguel Antonio Garcia Process: Washed Good instant coffee has finally arrived at Little Wolf! In partnership with our friends at Swift Cup we are thrilled to present our coffee turned instant for all of your travel needs. Each box includes 6 packets which simply need added to hot to turn into a delicious cup of coffee wherever you are- perfect for camping and travel! For this run we are back to our Companion Blend. Find more details on it below: Tasting Notes: Cacao, Citrus, Decaden",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "1 Box (6 Packets)"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 43155512721585,
+    "title": "1 Box (6 Packets)",
+    "price": 1850,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/LW_DecafInstant.png?v=1702410842",
+  "imageAlt": "Instant Coffee - Decaf El Nevado",
+  "available": true,
+  "price": "$18.50",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "kercha": {
+  "title": "Kercha",
+  "handle": "kercha",
+  "pageTitle": "Kercha – Little Wolf Coffee",
+  "description": "<p>Tasting Notes: <strong>Blackberry, Mango, Sweet</strong> &nbsp;<strong><br></strong>Origin: Ethiopia - Guji<br><span>Farm/Co-op: Kercha<br></span>Process: Natraul<br>Elevation: 1800-2200m<br>Varietal: Ethiopia Heirloom<br><span>Sourced By: Red Fox</span><span></span></p>\n<p><br></p>\n<p>From our importer:</p>\n<p><meta charset=\"utf-8\"><em></em></p>",
+  "descriptionMeta": "Specialty Coffee Tasting Notes: Red Grape, Cacao, Winey Origin: Costa Rica - Tarrazú Farm/Co-op: Alto El Vapor Micromill Process: Anaerobic Natural Elevation: 2000-2100m Varietal: Catuai Sourced By: Cafe Imorts",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "<p><span class=\"metafield-multi_line_text_field\">Online orders are roasted on Mondays and Wednesdays, shipping the following day. <br>\n<br>\nMerch and equipment only orders are processed on the same days and therefore any orders placed after Wednesday morning will not be processed until the following Monday.</span></p>",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "8oz",
+     "2lb",
+     "5lb"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 48225306050737,
+    "title": "8oz",
+    "price": 2000,
+    "available": true
+   },
+   {
+    "id": 48225306083505,
+    "title": "2lb",
+    "price": 6200,
+    "available": true
+   },
+   {
+    "id": 48225306116273,
+    "title": "5lb",
+    "price": 14500,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/LW_Kercha.png?v=1795450409",
+  "imageAlt": "Kercha",
+  "available": true,
+  "price": "$20.00",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "little-wolf-baby-onesie": {
+  "title": "Little Wolf Baby Onesie",
+  "handle": "little-wolf-baby-onesie",
+  "pageTitle": "Little Wolf Baby Onesie – Little Wolf Coffee",
+  "description": "<p>Now your own little wolf can rep your favorite coffee right alongside you with our blue baby onesies! As incredibly soft as our t-shirts we're sure they'll be loved just as much as your own shirt.&nbsp;</p>\n<p>Available in all standard baby sizes, let us know if you need more specific measurements.&nbsp;</p>\n<p><br></p>",
+  "descriptionMeta": "Now your own little wolf can rep your favorite coffee right alongside you with our blue baby onesies! As incredibly soft as our t-shirts we're sure they'll be loved just as much as your own shirt.  Available in all standard baby sizes, let us know if you need more specific measurements. ",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "3-6 months",
+     "6-12 months",
+     "12-18 months",
+     "18-24 months"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 31402067820590,
+    "title": "3-6 months",
+    "price": 1650,
+    "available": false
+   },
+   {
+    "id": 31410343772206,
+    "title": "6-12 months",
+    "price": 1650,
+    "available": false
+   },
+   {
+    "id": 31410344493102,
+    "title": "12-18 months",
+    "price": 1650,
+    "available": true
+   },
+   {
+    "id": 31410346721326,
+    "title": "18-24 months",
+    "price": 1650,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/products/Blue_Onesie.png?v=1575562630",
+  "imageAlt": "Little Wolf Baby Onesie",
+  "available": true,
+  "price": "$16.50",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "little-wolf-baseball-hat": {
+  "title": "Little Wolf Baseball Hat",
+  "handle": "little-wolf-baseball-hat",
+  "pageTitle": "Little Wolf Baseball Hat – Little Wolf Coffee",
+  "description": "<p>Get ready for the Summer with our logo Little Wolf baseball hat. Made up in a soft, supremely comfortable, \"dad hat\" shape and sewn up in a washed blue, grey or forest green fabric you'll be wearing this one for years to come.</p>\n<p>&nbsp;</p>\n<p>Finished with a one-size-fits-all adjustment strap and brass buckle.&nbsp;</p>\n<p>&nbsp;</p>\n<p><br></p>",
+  "descriptionMeta": "Get ready for the Summer with our logo Little Wolf baseball hat. Made up in a soft, supremely comfortable, \"dad hat\" shape and sewn up in a washed blue, grey or forest green fabric you'll be wearing this one for years to come.   Finished with a one-size-fits-all adjustment strap and brass buckle.   ",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Color",
+    "values": [
+     "Navy",
+     "Green and Navy",
+     "Burgundy",
+     "Yellow",
+     "Gray",
+     "Red"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 31401861021742,
+    "title": "Navy",
+    "price": 2200,
+    "available": true
+   },
+   {
+    "id": 31401863315502,
+    "title": "Green and Navy",
+    "price": 2200,
+    "available": false
+   },
+   {
+    "id": 41165477347505,
+    "title": "Burgundy",
+    "price": 2200,
+    "available": true
+   },
+   {
+    "id": 42770280743089,
+    "title": "Yellow",
+    "price": 2200,
+    "available": true
+   },
+   {
+    "id": 42770313740465,
+    "title": "Gray",
+    "price": 2200,
+    "available": true
+   },
+   {
+    "id": 46464865370289,
+    "title": "Red",
+    "price": 2200,
+    "available": false
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/NavyHat.png?v=1765370878",
+  "imageAlt": "Little Wolf Baseball Hat",
+  "available": true,
+  "price": "$22.00",
+  "compare": "",
+  "optionLabels": [
+   "Color"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "little-wolf-candle": {
+  "title": "Little Wolf Candle",
+  "handle": "little-wolf-candle",
+  "pageTitle": "Little Wolf Candle – Little Wolf Coffee",
+  "description": "<p>Rich espresso and smooth mocha blend with creamy Madagascar vanilla, while subtle notes of coconut and tonka bean add a touch of sweetness. Warm amber and soft musk round out the fragrance, creating a rich, comforting scent that isn't overly sweet. Infused with essential oils for a unique take on a classic coffee fragrance.</p>\n<p>When creating this candle with Little Wolf, we wanted to capture the familiar smell of a coffee shop, but make something you'd actually want burning in your home. Something rich and cozy, with just enough sweetness without being overpowering.</p>\n<p>Handcrafted by Seafolk Studio, with custom label artwork by artist Hannah Gochenaur.</p>\n<p>Hand poured with all natural soy wax and a cotton wick. Made with fragrance oils that are vegan, cruelty free, paraben free, and phthalate free. Poured into recycled glass jars.<br></p>",
+  "descriptionMeta": "Rich espresso and smooth mocha blend with creamy Madagascar vanilla, while subtle notes of coconut and tonka bean add a touch of sweetness. Warm amber and soft musk round out the fragrance, creating a rich, comforting scent that isn't overly sweet. Infused with essential oils for a unique take on a classic coffee fragr",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Title",
+    "values": [
+     "Default Title"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 48196509270193,
+    "title": "Default Title",
+    "price": 3500,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/candle.png?v=1794841286",
+  "imageAlt": "Little Wolf Candle",
+  "available": true,
+  "price": "$35.00",
+  "compare": "",
+  "optionLabels": [],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "little-wolf-carter-mug": {
+  "title": "Little Wolf Carter Mug 20oz",
+  "handle": "little-wolf-carter-mug",
+  "pageTitle": "Little Wolf Carter Mug 20oz – Little Wolf Coffee",
+  "description": "<p>Introducing our new thermos from Fellow - the Carter mug! At 20oz, these thermos are especially great not only because of the collage of illustrations but because the inside is entirely ceramic. No longer will your coffee forever taste like metal!</p>\n<p>This run of mugs features their near carrying handle while inside still maintaining the splash guard and 360* drinking lip after removing the lid.&nbsp;</p>",
+  "descriptionMeta": "Specialty Coffee. Introducing our new thermos from Fellow - the Carter mug! At 12oz, these thermos are especially great not only because of the collage of illustrations but because the inside is entirely ceramic. No longer will your coffee forever taste like metal! The mug has a vacuum seal to keep your coffee (or tea) hot for hours and the lid is entirely spill proof with a large mouth to enjoy your coffee through.",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": null,
+  "timerVisible": false,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "20oz Carry"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 32446619385902,
+    "title": "20oz Carry",
+    "price": 4200,
+    "available": false
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/Carter24.png?v=1733152254",
+  "imageAlt": "Little Wolf Carter Mug 20oz",
+  "available": false,
+  "price": "$42.00",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Unavailable",
+  "unit": ""
+ },
+ "little-wolf-gas-station-tee": {
+  "title": "Little Wolf Gas Station Tee",
+  "handle": "little-wolf-gas-station-tee",
+  "pageTitle": "Little Wolf Gas Station Tee – Little Wolf Coffee",
+  "description": "<p>Soft as you'd expect with our tees but this time with a vintage throwback to gas station tees as a slight homage to our garage space in Ipswich. Our signature logo on the front with our&nbsp;shop information and catch phrase&nbsp;information on the back .<br></p>\n<p>These shirts run a bit more true to size than our other shirts.</p>",
+  "descriptionMeta": "Soft as you'd expect with our tees but this time with a vintage throwback to gas station tees as a slight homage to our garage space in Ipswich. Our signature logo on the front with our shop information and catch phrase information on the back . These shirts run a bit more true to size than our other shirts.",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "Small",
+     "Medium",
+     "Large",
+     "X-Large",
+     "XXL"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 37582919237809,
+    "title": "Small",
+    "price": 2550,
+    "available": true
+   },
+   {
+    "id": 37582919270577,
+    "title": "Medium",
+    "price": 2550,
+    "available": true
+   },
+   {
+    "id": 37582919303345,
+    "title": "Large",
+    "price": 2550,
+    "available": true
+   },
+   {
+    "id": 37582919336113,
+    "title": "X-Large",
+    "price": 2550,
+    "available": true
+   },
+   {
+    "id": 37582919368881,
+    "title": "XXL",
+    "price": 2650,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/products/IMG-2609.png?v=1605887681",
+  "imageAlt": "Little Wolf Gas Station Tee",
+  "available": true,
+  "price": "$25.50",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "little-wolf-logo-hoodie": {
+  "title": "Logo Hoodie",
+  "handle": "little-wolf-logo-hoodie",
+  "pageTitle": "Logo Hoodie – Little Wolf Coffee",
+  "description": "<p>Ridiculously soft and cozy blue pullover hoodie by Comfort Colors featuring our Little Wolf logo on the front and \"Little Wolf\" printed on the back.</p>\n<p>This is the only lounge-at-home-on-a-snow-day sweatshirt you will ever need (you'll probably never want to take it off).&nbsp;</p>",
+  "descriptionMeta": "Ridiculously soft and cozy blue pullover hoodie by Comfort Colors featuring our Little Wolf logo on the front and \"Little Wolf\" printed on the back. This is the only lounge-at-home-on-a-snow-day sweatshirt you will ever need (you'll probably never want to take it off). ",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "Small",
+     "Medium",
+     "Large",
+     "X-Large",
+     "XX-Large",
+     "XXX-L"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 34025796227,
+    "title": "Small",
+    "price": 5750,
+    "available": true
+   },
+   {
+    "id": 34025796291,
+    "title": "Medium",
+    "price": 5750,
+    "available": true
+   },
+   {
+    "id": 34025796355,
+    "title": "Large",
+    "price": 5750,
+    "available": true
+   },
+   {
+    "id": 34025796419,
+    "title": "X-Large",
+    "price": 5750,
+    "available": true
+   },
+   {
+    "id": 310752870403,
+    "title": "XX-Large",
+    "price": 6500,
+    "available": true
+   },
+   {
+    "id": 13672126349358,
+    "title": "XXX-L",
+    "price": 6200,
+    "available": false
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296.png?v=1763478720",
+  "imageAlt": "Logo Hoodie",
+  "available": true,
+  "price": "$57.50",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "little-wolf-mug": {
+  "title": "Little Wolf 12oz Mug",
+  "handle": "little-wolf-mug",
+  "pageTitle": "Little Wolf 12oz Mug – Little Wolf Coffee",
+  "description": "<p>It's here! Now you can finally brew your Little Wolf at home and drink it out of a Little Wolf mug, just like at the cafe!</p>\n<p>These mugs were made for us custom by the fine folks at Created Co. and were designed to withstand the wear and tear of a cafe so they should last a lifetime at home.&nbsp;</p>\n<p>12oz capacity, huge easily grippable handle, all in an adorably stubby profile. What's not to love?&nbsp;</p>",
+  "descriptionMeta": "It's here! Now you can finally brew your Little Wolf at home and drink it out of a Little Wolf mug, just like at the cafe! These mugs were made for us custom by the fine folks at Created Co. and were designed to withstand the wear and tear of a cafe so they should last a lifetime at home.  12oz capacity, huge easily gr",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": null,
+  "timerVisible": false,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Color",
+    "values": [
+     "White",
+     "Green",
+     "Light Blue"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 31402025680942,
+    "title": "White",
+    "price": 2500,
+    "available": false
+   },
+   {
+    "id": 31402026565678,
+    "title": "Green",
+    "price": 2500,
+    "available": false
+   },
+   {
+    "id": 31402027745326,
+    "title": "Light Blue",
+    "price": 2500,
+    "available": false
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/products/light-green-front.png?v=1767125969",
+  "imageAlt": "Little Wolf 12oz Mug",
+  "available": false,
+  "price": "$25.00",
+  "compare": "",
+  "optionLabels": [
+   "Color"
+  ],
+  "button": "Unavailable",
+  "unit": ""
+ },
+ "little-wolf-online-gift-card": {
+  "title": "Little Wolf Online Gift Card",
+  "handle": "little-wolf-online-gift-card",
+  "pageTitle": "Little Wolf Online Gift Card – Little Wolf Coffee",
+  "description": "<p>The&nbsp;best gift of all! This gift card is valid on littlewolf.coffee&nbsp;and can be applied towards any&nbsp;coffee or merchandise purchase.&nbsp;</p>\n<p>&nbsp;</p>\n<p>Unfortunately, at this time, this gift card is not valid in the cafe- for gift cards for the Ipswich cafe, please use this link&nbsp;<meta charset=\"utf-8\"><a href=\"https://squareup.com/gift/443QG80CNJNCR/order\" data-mce-fragment=\"1\" data-mce-href=\"https://squareup.com/gift/443QG80CNJNCR/order\" target=\"_blank\">https://squareup.com/gift/443QG80CNJNCR/order</a></p>",
+  "descriptionMeta": "The best gift of all! This gift card is valid on littlewolf.coffee and can be applied towards any coffee or merchandise purchase.    Unfortunately, at this time, this gift card is not valid in the cafe- for gift cards for the Ipswich cafe, please use this link https://squareup.com/gift/443QG80CNJNCR/order",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Value",
+    "values": [
+     "$10.00",
+     "$25.00",
+     "$50.00",
+     "$75.00",
+     "$100.00",
+     "$125.00",
+     "$150.00",
+     "$200.00"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 37738465820849,
+    "title": "$10.00",
+    "price": 1000,
+    "available": true
+   },
+   {
+    "id": 37738465853617,
+    "title": "$25.00",
+    "price": 2500,
+    "available": true
+   },
+   {
+    "id": 37738465886385,
+    "title": "$50.00",
+    "price": 5000,
+    "available": true
+   },
+   {
+    "id": 37738465919153,
+    "title": "$75.00",
+    "price": 7500,
+    "available": true
+   },
+   {
+    "id": 37738465951921,
+    "title": "$100.00",
+    "price": 10000,
+    "available": true
+   },
+   {
+    "id": 37738465984689,
+    "title": "$125.00",
+    "price": 12500,
+    "available": true
+   },
+   {
+    "id": 37738466017457,
+    "title": "$150.00",
+    "price": 15000,
+    "available": true
+   },
+   {
+    "id": 37738466050225,
+    "title": "$200.00",
+    "price": 20000,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/products/Hiding_c1117e72-3166-4d5a-acb0-8cf2e1b0b812.png?v=1647785511",
+  "imageAlt": "Little Wolf Online Gift Card",
+  "available": true,
+  "price": "$10.00",
+  "compare": "",
+  "optionLabels": [
+   "Value"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "little-wolf-pocket-tee": {
+  "title": "Little Wolf Pocket Tee",
+  "handle": "little-wolf-pocket-tee",
+  "pageTitle": "Little Wolf Pocket Tee – Little Wolf Coffee",
+  "description": "<p>Incredibly soft,&nbsp;vintage blue from Bella and Canvas.&nbsp;</p>\n<meta charset=\"utf-8\">\n<p><span>Please note that these shirts are unisex and run slightly small.&nbsp;</span></p>\n<p>&nbsp;</p>\n<p><span><br></span></p>",
+  "descriptionMeta": "Incredibly soft, vintage blue from Bella and Canvas.  Please note that these shirts are unisex and run slightly small.   ",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "Small",
+     "Medium",
+     "Large",
+     "X-Large",
+     "XXL"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 34025782275,
+    "title": "Small",
+    "price": 2550,
+    "available": true
+   },
+   {
+    "id": 34025782339,
+    "title": "Medium",
+    "price": 2550,
+    "available": true
+   },
+   {
+    "id": 34025782403,
+    "title": "Large",
+    "price": 2550,
+    "available": true
+   },
+   {
+    "id": 34025782467,
+    "title": "X-Large",
+    "price": 2550,
+    "available": true
+   },
+   {
+    "id": 14910169284654,
+    "title": "XXL",
+    "price": 2650,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/products/newbluepockettee.png?v=1638905363",
+  "imageAlt": "Little Wolf Pocket Tee",
+  "available": true,
+  "price": "$25.50",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "little-wolf-toddler-shirt": {
+  "title": "Little Wolf Children's Shirt",
+  "handle": "little-wolf-toddler-shirt",
+  "pageTitle": "Little Wolf Children's Shirt – Little Wolf Coffee",
+  "description": "<p>Now your own little wolf can rep your favorite coffee right alongside you with our children's little wolf shirt! As incredibly soft as our adult t-shirts we're sure they'll be loved by the kiddo just as much as your own shirt.&nbsp;</p>\n<p>Available in all standard children sizes, let us know if you need more specific measurements.&nbsp;</p>",
+  "descriptionMeta": "Now your own little wolf can rep your favorite coffee right alongside you with our children's little wolf shirt! As incredibly soft as our adult t-shirts we're sure they'll be loved by the kiddo just as much as your own shirt.  Available in all standard children sizes, let us know if you need more specific measurements",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Color",
+    "values": [
+     "Blue"
+    ]
+   },
+   {
+    "name": "Size",
+    "values": [
+     "Small: Kids 6-8",
+     "Medium: Kids 10-12",
+     "Large: Kids 14-16",
+     "X-Large: Kids 18-20"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 31402078502958,
+    "title": "Blue / Small: Kids 6-8",
+    "price": 1750,
+    "available": false
+   },
+   {
+    "id": 31402126442542,
+    "title": "Blue / Medium: Kids 10-12",
+    "price": 1750,
+    "available": true
+   },
+   {
+    "id": 31402128605230,
+    "title": "Blue / Large: Kids 14-16",
+    "price": 1750,
+    "available": true
+   },
+   {
+    "id": 31410892865582,
+    "title": "Blue / X-Large: Kids 18-20",
+    "price": 1750,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/products/Toddler_Blue_Shirt.png?v=1575563574",
+  "imageAlt": "Little Wolf Children's Shirt",
+  "available": true,
+  "price": "$17.50",
+  "compare": "",
+  "optionLabels": [
+   "Color",
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "little-wolf-toddler-shirt-1": {
+  "title": "Little Wolf Toddler Shirt",
+  "handle": "little-wolf-toddler-shirt-1",
+  "pageTitle": "Little Wolf Toddler Shirt – Little Wolf Coffee",
+  "description": "<p>Now your own little wolf can rep your favorite coffee right alongside you with our toddler little wolf shirt! As incredibly soft as our adult t-shirts we're sure they'll be loved by the kiddo just as much as your own shirt.&nbsp;</p>\n<p>Available in all standard toddler sizes, let us know if you need more specific measurements.&nbsp;</p>",
+  "descriptionMeta": "Now your own little wolf can rep your favorite coffee right alongside you with our toddler little wolf shirt! As incredibly soft as our adult t-shirts we're sure they'll be loved by the kiddo just as much as your own shirt.  Available in all standard toddler sizes, let us know if you need more specific measurements. ",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "2T",
+     "3T",
+     "4T",
+     "5T"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 31417754976302,
+    "title": "2T",
+    "price": 1750,
+    "available": true
+   },
+   {
+    "id": 31417755009070,
+    "title": "3T",
+    "price": 1750,
+    "available": true
+   },
+   {
+    "id": 31417755041838,
+    "title": "4T",
+    "price": 1750,
+    "available": true
+   },
+   {
+    "id": 31417755074606,
+    "title": "5T",
+    "price": 1750,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/products/Toddler_White_Shirt.png?v=1575748716",
+  "imageAlt": "Little Wolf Toddler Shirt",
+  "available": true,
+  "price": "$17.50",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "logo-ornament": {
+  "title": "Logo Ornament",
+  "handle": "logo-ornament",
+  "pageTitle": "Logo Ornament – Little Wolf Coffee",
+  "description": "<p>Returning this year are these adorable ceramic cup look-a-likes perfect as an ornament for your tree. Each tiny mug is hand made by our friends Ugly Pots and printed with our logo and Little Wolf. Grab one before they are gone for good!&nbsp;</p>\n<p><strong>Please note this is NOT a full size coffee mug and is not intended for drinking out of.&nbsp;</strong></p>",
+  "descriptionMeta": "Returning this year are these adorable ceramic cup look-a-likes perfect as an ornament for your tree. Each tiny mug is hand made by our friends Ugly Pots and printed with our logo and Little Wolf. Grab one before they are gone for good!  Please note this is NOT a full size coffee mug and is not intended for drinking ou",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": null,
+  "timerVisible": false,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Color",
+    "values": [
+     "Blue"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 44907078418609,
+    "title": "Blue",
+    "price": 1350,
+    "available": false
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/2025ornament.png?v=1765227073",
+  "imageAlt": "Logo Ornament",
+  "available": false,
+  "price": "$13.50",
+  "compare": "",
+  "optionLabels": [
+   "Color"
+  ],
+  "button": "Unavailable",
+  "unit": ""
+ },
+ "mystery-lot": {
+  "title": "MYSTERY LOT",
+  "handle": "mystery-lot",
+  "pageTitle": "MYSTERY LOT – Little Wolf Coffee",
+  "description": "<p>Help us clear out space in our warehouse for fresh new arrivals!&nbsp;</p>\n<p>We have some odds and ends left over, predominantly from Exclusive Subscriptions over past months, that we are looking to move. In wine they'd call these bin ends in that it's very small amounts of each individual lot (coffee) but we're looking to finish them off for a discount. Think of this as our White Airhead for all you 90s folks out there.&nbsp;</p>\n<p>What these lots are:</p>\n<ul>\n<li>Delicious, unique and heavily discounted</li>\n<li>STILL FRESH</li>\n<li>Roasted to order as always&nbsp;<br>\n</li>\n<li>A very limited time offer</li>\n<li>You will receive a coffee bag with the correct label/coffee info</li>\n</ul>\n<p>What these lots are not:</p>\n<ul>\n<li>NOT old tired green&nbsp;</li>\n<li>NOT rested/old roasted coffee</li>\n<li>NOT a guarantee of what you will receive&nbsp;\n<ul>\n<li>Sorry no requests or the like either, there's such small amounts there's no way we can guarantee anything</li>\n<li>Should you purchase multiple bags we will&nbsp;<em>attempt</em> to send you a variety, however, again please understand there is no guarantee. There are weeks we only roast 1 coffee at a time as we work through finishing off each coffee.&nbsp;</li>\n</ul>\n</li>\n</ul>\n<p>Potential lots you may receive:</p>\n<div>- Ethiopia ALO AW3 Washed</div>\n<div>&nbsp;̶ E̶t̶h̶i̶o̶p̶i̶a̶ ̶K̶o̶k̶o̶s̶e̶ ̶B̶e̶k̶e̶l̶e̶ ̶Y̶u̶t̶u̶t̶e̶ ̶N̶a̶t̶u̶r̶a̶l̶ ̶(̶C̶O̶E̶)̶</div>\n<div>&nbsp;̶ M̶e̶x̶i̶c̶o̶ ̶N̶a̶t̶u̶r̶a̶l̶ ̶T̶y̶p̶i̶c̶a̶ ̶H̶u̶e̶h̶u̶e̶t̶e̶p̶a̶n̶ ̶(̶C̶O̶E̶)̶</div>\n<div>- Ecuador Washed Typica Mejorado Arashi</div>\n<div>- Colombia Nativo Nogales Mosto</div>",
+  "descriptionMeta": "Help us clear out space in our warehouse for fresh new arrivals!  We have some odds and ends left over, predominantly from Exclusive Subscriptions over past months, that we are looking to move. In wine they'd call these bin ends in that it's very small amounts of each individual lot (coffee) but we're looking to finish",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": null,
+  "timerVisible": false,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "8oz",
+     "2lb",
+     "5lb"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 47256826970289,
+    "title": "8oz",
+    "price": 1950,
+    "available": false
+   },
+   {
+    "id": 47256827003057,
+    "title": "2lb",
+    "price": 6000,
+    "available": false
+   },
+   {
+    "id": 47256827035825,
+    "title": "5lb",
+    "price": 14500,
+    "available": false
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/LW_Mystery.png?v=1777903008",
+  "imageAlt": "MYSTERY LOT",
+  "available": false,
+  "price": "$19.50",
+  "compare": "$23.00",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Unavailable",
+  "unit": ""
+ },
+ "office-coffee": {
+  "title": "Office Coffee",
+  "handle": "office-coffee",
+  "pageTitle": "Office Coffee – Little Wolf Coffee",
+  "description": "5x 8oz Bags shipped monthly and prepaid for 12 months worth of shipments.",
+  "descriptionMeta": "5x 8oz Bags shipped monthly and prepaid for 12 months worth of shipments.",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": {
+   "groups": [
+    "One time purchase $960.00",
+    "Prepay $960.00 12 Month Prepaid"
+   ],
+   "how": {
+    "text": "Manage subscriptions",
+    "href": "/a/account/login"
+   }
+  },
+  "plans": [
+   {
+    "id": 1396048049,
+    "name": "12 Month Prepaid",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 0
+     }
+    ]
+   }
+  ],
+  "options": [
+   {
+    "name": "Title",
+    "values": [
+     "Default Title"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 43087887827121,
+    "title": "Default Title",
+    "price": 96000,
+    "available": true
+   }
+  ],
+  "image": null,
+  "imageAlt": "Office Coffee",
+  "available": true,
+  "price": "$960.00",
+  "compare": "",
+  "optionLabels": [],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "oscar-osorio-henao": {
+  "title": "Oscar Osorio Henao",
+  "handle": "oscar-osorio-henao",
+  "pageTitle": "Oscar Osorio Henao – Little Wolf Coffee",
+  "description": "<p>Tasting Notes:<strong> Cardamom Bun, Honeysuckle, Vibrant<br></strong></p>\n<p>Origin: Colombia - Sonson<br><span>Farm/Co-op: El Diamante</span><br>Process: Orange Honey<br>Elevation: 1850m<br>Varietal: Colombia, Castillo, Caturra<br><span>Sourced By: Unblended</span></p>\n<p>&nbsp;</p>\n<p>From our importer:</p>\n<p><em>\"The cherries are depulped and placed in sealed tanks together with blended lime tree leaves, water, and molasses to stimulate fermentation. After 24 hours, mandarin peel is added, and the coffee continues fermenting for an additional five days.</em><br></p>\n<p>&nbsp;</p>\n<p><em>Oscar has always known coffee. He was born on his family's farm in Sonsón, where he grew up alongside nine siblings surrounded by coffee trees and the rhythms of farm life. But life had other plans.</em></p>\n<p><em>When he got married, his wife, an engineer, found an opportunity to build her career in Medellín. Oscar made the difficult decision to leave the farm and support her, spending the next eight years working in the textile industry. Even then, he never stopped thinking about coming back. With the money he saved, he bought an avocado farm and spent almost every weekend in Sonsón, working the land he knew he wanted to return to one day.</em></p>\n<p><em>That opportunity came during the pandemic. As remote work became possible, Oscar and his wife decided it was time to move back home, care for the family farm, and dedicate themselves fully to agriculture. By then, they had both a coffee farm and an avocado farm, and a new chapter was just beginning.</em></p>\n<p><em>Soon after returning, Oscar met Bayron Arcila, who introduced him to specialty coffee and showed him a different way of thinking about quality, fermentation, and the value of his work. We met Oscar in 2023, and since then we've been learning together. Every harvest has been another step forward—trying new ideas, refining processes, and discovering what his farm is capable of producing.</em></p>\n<p><em>Oscar's story reminds us that sometimes the path back home is exactly what leads you forward.\"</em></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+  "descriptionMeta": "Tasting Notes: Fruit Loops, Sugarcane, Vibrant Origin: Colombia - Quindio Farm/Co-op: El Placer Process: Washed Elevation: 1744m Varietal: Pink BOurbon Sourced By: Unblended From our importer:",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "<p><span class=\"metafield-multi_line_text_field\">Online orders are roasted on Mondays and Wednesdays, shipping the following day. <br>\n<br>\nMerch and equipment only orders are processed on the same days and therefore any orders placed after Wednesday morning will not be processed until the following Monday.</span></p>",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "8oz",
+     "2lb",
+     "5lb"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 48196457431217,
+    "title": "8oz",
+    "price": 2100,
+    "available": true
+   },
+   {
+    "id": 48196457463985,
+    "title": "2lb",
+    "price": 6600,
+    "available": true
+   },
+   {
+    "id": 48196457496753,
+    "title": "5lb",
+    "price": 15500,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/LW_Oscar.png?v=1794854225",
+  "imageAlt": "Oscar Osorio Henao",
+  "available": true,
+  "price": "$21.00",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "roasters-choice-comfort": {
+  "title": "Roaster's Choice - Comfort",
+  "handle": "roasters-choice-comfort",
+  "pageTitle": "Roaster's Choice - Comfort – Little Wolf Coffee",
+  "description": "<meta charset=\"utf-8\">\n<p>Indecisive? We'll pick our favorite, fresh offerings for you each subscription period.&nbsp;This variant will specifically be a lower acidity, fuller bodied offering whenever possible.&nbsp;</p>\n<p><span></span>*Coffees are roasted every Monday and shipped Tuesday.</p>\n<p>&nbsp;**&nbsp;<meta charset=\"utf-8\"><span data-mce-fragment=\"1\">There is a minimum 2 order requirement before you are able to cancel your subscription.</span></p>",
+  "descriptionMeta": "Indecisive? We'll pick our favorite, fresh offerings for you each subscription period. This variant will specifically be a lower acidity, fuller bodied offering whenever possible.  *Coffees are roasted every Monday and shipped Tuesday.  ** There is a minimum 2 order requirement before you are able to cancel your subscr",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": {
+   "groups": [
+    "One time purchase $18.00",
+    "Subscribe & Save 5% $17.10 Delivery every week Delivery every 2 weeks Delivery every 3 weeks Delivery every 4 weeks Delivery every 5 weeks Delivery every 6 weeks Delivery every 8 weeks Delivery every 12 weeks"
+   ],
+   "how": {
+    "text": "Manage subscriptions",
+    "href": "/a/account/login"
+   }
+  },
+  "plans": [
+   {
+    "id": 1395196081,
+    "name": "Every Week",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395228849,
+    "name": "Every 2 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395261617,
+    "name": "Every 3 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395294385,
+    "name": "Every 4 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395327153,
+    "name": "Every 6 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395359921,
+    "name": "Every 8 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395392689,
+    "name": "Every 12 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1960771761,
+    "name": "Every 5 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   }
+  ],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "8oz",
+     "2lb",
+     "5lb"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 41528476238001,
+    "title": "8oz",
+    "price": 1800,
+    "available": true
+   },
+   {
+    "id": 41528476270769,
+    "title": "2lb",
+    "price": 5600,
+    "available": true
+   },
+   {
+    "id": 41528476303537,
+    "title": "5lb",
+    "price": 12500,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/products/LW_Comfort.png?v=1669654064",
+  "imageAlt": "Roaster's Choice - Comfort",
+  "available": true,
+  "price": "$18.00",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "roasters-choice-decaf": {
+  "title": "Roaster's Choice - Decaf",
+  "handle": "roasters-choice-decaf",
+  "pageTitle": "Roaster's Choice - Decaf – Little Wolf Coffee",
+  "description": "<meta charset=\"utf-8\">\n<p>Need all the coffee goodness but without the caffeine? We got you. This coffee rotates seasonally but is usually an E.A. process lot from Colombia.&nbsp;</p>\n<p><span></span>*Coffees are roasted every Monday and shipped Tuesday.</p>\n<p>&nbsp;**&nbsp;<meta charset=\"utf-8\"><span data-mce-fragment=\"1\">There is a minimum 2 order requirement before you are able to cancel your subscription.</span></p>",
+  "descriptionMeta": "Need all the coffee goodness but without the caffeine? We got you. This coffee rotates seasonally but is usually an E.A. process lot from Colombia.  *Coffees are roasted every Monday and shipped Tuesday.  ** There is a minimum 2 order requirement before you are able to cancel your subscription.",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": {
+   "groups": [
+    "One time purchase $17.00",
+    "Subscribe & Save 5% $16.15 Delivery every week Delivery every 2 weeks Delivery every 3 weeks Delivery every 4 weeks Delivery every 5 weeks Delivery every 6 weeks Delivery every 8 weeks Delivery every 12 weeks"
+   ],
+   "how": {
+    "text": "Manage subscriptions",
+    "href": "/a/account/login"
+   }
+  },
+  "plans": [
+   {
+    "id": 1395196081,
+    "name": "Every Week",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395228849,
+    "name": "Every 2 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395261617,
+    "name": "Every 3 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395294385,
+    "name": "Every 4 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395327153,
+    "name": "Every 6 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395359921,
+    "name": "Every 8 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395392689,
+    "name": "Every 12 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1960771761,
+    "name": "Every 5 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   }
+  ],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "8oz",
+     "2lb",
+     "5lb"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 41528601182385,
+    "title": "8oz",
+    "price": 1700,
+    "available": true
+   },
+   {
+    "id": 41528601215153,
+    "title": "2lb",
+    "price": 5200,
+    "available": true
+   },
+   {
+    "id": 41528601247921,
+    "title": "5lb",
+    "price": 12500,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/products/LW_Decaf.png?v=1669654054",
+  "imageAlt": "Roaster's Choice - Decaf",
+  "available": true,
+  "price": "$17.00",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "roasters-choice-ethiopia": {
+  "title": "Roaster's Choice - Ethiopia",
+  "handle": "roasters-choice-ethiopia",
+  "pageTitle": "Roaster's Choice - Ethiopia – Little Wolf Coffee",
+  "description": "",
+  "descriptionMeta": "",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": {
+   "groups": [
+    "One time purchase $19.50",
+    "Subscribe & Save 5% $18.52 Delivery every week Delivery every 2 weeks Delivery every 3 weeks Delivery every 4 weeks Delivery every 5 weeks Delivery every 6 weeks Delivery every 8 weeks Delivery every 12 weeks"
+   ],
+   "how": {
+    "text": "Manage subscriptions",
+    "href": "/a/account/login"
+   }
+  },
+  "plans": [
+   {
+    "id": 1395196081,
+    "name": "Every Week",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395228849,
+    "name": "Every 2 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395261617,
+    "name": "Every 3 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395294385,
+    "name": "Every 4 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395327153,
+    "name": "Every 6 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395359921,
+    "name": "Every 8 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395392689,
+    "name": "Every 12 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1960771761,
+    "name": "Every 5 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   }
+  ],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "8oz",
+     "2lb",
+     "5lb"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 43081821225137,
+    "title": "8oz",
+    "price": 1950,
+    "available": true
+   },
+   {
+    "id": 43081821257905,
+    "title": "2lb",
+    "price": 6400,
+    "available": true
+   },
+   {
+    "id": 43081821290673,
+    "title": "5lb",
+    "price": 15000,
+    "available": true
+   }
+  ],
+  "image": null,
+  "imageAlt": "Roaster's Choice - Ethiopia",
+  "available": true,
+  "price": "$19.50",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "roasters-choice-exclusive": {
+  "title": "Roaster's Choice Subscription - Exclusive",
+  "handle": "roasters-choice-exclusive",
+  "pageTitle": "Roaster's Choice Subscription - Exclusive – Little Wolf Coffee",
+  "description": "<h2><span style=\"color: #ff2a00;\"><strong>This product is ONLY available as a&nbsp;<span style=\"text-decoration: underline;\">monthly</span> subscription and will ship the first week of every month, regardless of when the initial order is placed. We only source one coffee each month for the entire subscription group.</strong></span></h2>\n<p>This is where we have fun with sourcing; this coffee each month is only available to this subscription group and will vary in variety, region and processing. These coffees are only available once a month (the first week of every month) and will never be seen from again after each shipment!</p>\n<p>Often wild but always delicious! Below are some recent coffees we have sent:<br></p>\n<div>- Colombia Sebastian Ramirez Carbonic Low O2 Natural</div>\n<div>- Colombia Luna Azul Black Honey</div>\n<div>- Ecuador Washed Nueva Esperanza (Typica Mejorado)</div>\n<div>- Colombia La Pradera Natural Gesha</div>\n<div>- Honduras Pedro Anerobic Typica</div>\n<div>- Ethiopia Washed Low O2 Arbegona</div>",
+  "descriptionMeta": "This product is ONLY available as a monthly subscription and will ship the first week of every month, regardless of when the initial order is placed. We only source one coffee each month for the entire subscription group. This is where we have fun with sourcing; this coffee each month is only available to this subscrip",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": {
+   "groups": [
+    "One time purchase $23.00",
+    "Subscribe $23.00 Delivery every 1 month Delivery every 2 months"
+   ],
+   "how": {
+    "text": "Manage subscriptions",
+    "href": "/a/account/login"
+   }
+  },
+  "plans": [
+   {
+    "id": 1395884209,
+    "name": "Every 1 month",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "id": 1395916977,
+    "name": "Every 2 months",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 0
+     }
+    ]
+   }
+  ],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "8oz",
+     "2lb",
+     "5lb"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 42350253473969,
+    "title": "8oz",
+    "price": 2300,
+    "available": true
+   },
+   {
+    "id": 42350253506737,
+    "title": "2lb",
+    "price": 7200,
+    "available": true
+   },
+   {
+    "id": 42350253539505,
+    "title": "5lb",
+    "price": 16500,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/products/LW_Exclusive.png?v=1669654048",
+  "imageAlt": "Roaster's Choice Subscription - Exclusive",
+  "available": true,
+  "price": "$23.00",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "roasters-choice-variety": {
+  "title": "Roaster's Choice - Variety",
+  "handle": "roasters-choice-variety",
+  "pageTitle": "Roaster's Choice - Variety – Little Wolf Coffee",
+  "description": "<meta charset=\"utf-8\">\n<p>Indecisive and want to try it all? We'll pick our favorites from our current fresh offerings for you each subscription period.&nbsp;These coffees vary in processing and region but will never include our Blend. Rare releases are also excluded from the possible selections, however, you're always welcome to add them on individually!&nbsp;</p>\n<p><span></span>*Coffees are roasted every Monday and shipped Tuesday.</p>\n<p>&nbsp;**&nbsp;<meta charset=\"utf-8\"><span data-mce-fragment=\"1\">There is a minimum 2 order requirement before you are able to cancel your subscription.</span></p>",
+  "descriptionMeta": "Indecisive and want to try it all? We'll pick our favorites from our current fresh offerings for you each subscription period. These coffees vary in processing and region but will never include our Blend. Rare releases are also excluded from the possible selections, however, you're always welcome to add them on individ",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": {
+   "groups": [
+    "One time purchase $19.50",
+    "Subscribe & Save 5% $18.52 Delivery every week Delivery every 2 weeks Delivery every 3 weeks Delivery every 4 weeks Delivery every 5 weeks Delivery every 6 weeks Delivery every 8 weeks Delivery every 12 weeks"
+   ],
+   "how": {
+    "text": "Manage subscriptions",
+    "href": "/a/account/login"
+   }
+  },
+  "plans": [
+   {
+    "id": 1395196081,
+    "name": "Every Week",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395228849,
+    "name": "Every 2 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395261617,
+    "name": "Every 3 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395294385,
+    "name": "Every 4 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395327153,
+    "name": "Every 6 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395359921,
+    "name": "Every 8 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1395392689,
+    "name": "Every 12 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": 1960771761,
+    "name": "Every 5 weeks",
+    "adj": [
+     {
+      "order_count": null,
+      "position": 1,
+      "value_type": "percentage",
+      "value": 5
+     }
+    ]
+   }
+  ],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "8oz",
+     "2lb",
+     "5lb"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 42350142914737,
+    "title": "8oz",
+    "price": 1950,
+    "available": true
+   },
+   {
+    "id": 42350142947505,
+    "title": "2lb",
+    "price": 5800,
+    "available": true
+   },
+   {
+    "id": 42350142980273,
+    "title": "5lb",
+    "price": 14000,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/products/LW_Variety.png?v=1669654083",
+  "imageAlt": "Roaster's Choice - Variety",
+  "available": true,
+  "price": "$19.50",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "santa-paws": {
+  "title": "Santa Paws",
+  "handle": "santa-paws",
+  "pageTitle": "Santa Paws – Little Wolf Coffee",
+  "description": "<p>Tasting Notes:<strong> Cinnamon Streusel, Cranberry, Festive<br></strong></p>\n<p>Origin: Colombia - Huila + Cauca<br><span>Farm/Co-op: <meta charset=\"utf-8\">Young Producers Co-op</span><br>Process: Cinnamon Co-Ferment, Red Fruit Mossto, Washed<br>Elevation: 1700-2000m<br>Varietal: Colombia, Caturra, Castillo<br><span>Sourced By: Unblended</span></p>\n<p>&nbsp;</p>\n<p>It's back! This year we've added a third component in a bit of a red fruit mossto; this coffee is still cinnamon/pastry forward but the added red fruit really adds to the depth of this coffee and we think you'll love it even more this year.</p>\n<p>Our holiday blend just in time for your gatherings of family and friends. We've always been believers of coffee being made better by those you enjoy it with but we hope this coffee can fit right into your celebrations to put the perfect finishing touch on them. Universally enjoyable, this cup is sweet, festive and perfect for the season.&nbsp;</p>\n<p>&nbsp;</p>",
+  "descriptionMeta": "Specialty Coffee Tasting Notes: Red Grape, Cacao, Winey Origin: Costa Rica - Tarrazú Farm/Co-op: Alto El Vapor Micromill Process: Anaerobic Natural Elevation: 2000-2100m Varietal: Catuai Sourced By: Cafe Imorts",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "<p><span class=\"metafield-multi_line_text_field\">Online orders are roasted on Mondays and Wednesdays, shipping the following day. <br>\n<br>\nMerch and equipment only orders are processed on the same days and therefore any orders placed after Wednesday morning will not be processed until the following Monday.</span></p>",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "8oz",
+     "2lb",
+     "5lb"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 46413248004273,
+    "title": "8oz",
+    "price": 2050,
+    "available": true
+   },
+   {
+    "id": 46413248037041,
+    "title": "2lb",
+    "price": 6200,
+    "available": true
+   },
+   {
+    "id": 46413248069809,
+    "title": "5lb",
+    "price": 15000,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/LW_SantaPaws26.png?v=1796660582",
+  "imageAlt": "Santa Paws",
+  "available": true,
+  "price": "$20.50",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "sticker-sheet": {
+  "title": "Signature Drinks Sticker Sheet",
+  "handle": "sticker-sheet",
+  "pageTitle": "Signature Drinks Sticker Sheet – Little Wolf Coffee",
+  "description": "<p>One of our baristas, Hannah, created these amazing drawings of each of our signature drinks along with their storybook character that inspired them all.&nbsp;</p>\n<p>This is a sheet with all 5 stickers included so you don't have to choose your favorite!&nbsp;</p>",
+  "descriptionMeta": "One of our baristas, Hannah, created these amazing drawings of each of our signature drinks along with their storybook character that inspired them all.  This is a sheet with all 5 stickers included so you don't have to choose your favorite! ",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Color",
+    "values": [
+     "Sheet of 5"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 44758400991409,
+    "title": "Sheet of 5",
+    "price": 600,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/sticker-sheet.png?v=1729079443",
+  "imageAlt": "Signature Drinks Sticker Sheet",
+  "available": true,
+  "price": "$6.00",
+  "compare": "",
+  "optionLabels": [
+   "Color"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "winter-little-wolf-mug-8oz": {
+  "title": "Winter Little Wolf Mug 8oz",
+  "handle": "winter-little-wolf-mug-8oz",
+  "pageTitle": "Winter Little Wolf Nomad 8oz – Little Wolf Coffee",
+  "description": "<p>We created this limited Fair Isle-style sweater print just for these mugs this year! Featuring a ceramic interior for optimal coffee flavor and a sip through lid, this daily driver will be just like your favorite sweater.&nbsp;</p>",
+  "descriptionMeta": "Specialty Coffee. Created Co 8oz Nomad Tumbler Little Wolf New for this Winter only is this custom 8oz travel mug from our friends at Created Co!&nbsp; We created this limited Fair Isle-style sweater print just for these mugs this year! Featuring a ceramic interior for optimal coffee flavor and a sip through lid, this daily driver will be just like your favorite sweater.&nbsp;",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": "Order now to have your order roasted and shipped in",
+  "timerVisible": true,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "8oz Nomad"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 45014753149105,
+    "title": "8oz Nomad",
+    "price": 3150,
+    "available": true
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/8ozCrCoFront.png?v=1735656332",
+  "imageAlt": "Winter Little Wolf Mug 8oz",
+  "available": true,
+  "price": "$31.50",
+  "compare": "",
+  "optionLabels": [
+   "Size"
+  ],
+  "button": "Add to cart",
+  "unit": ""
+ },
+ "xbloom-studio": {
+  "title": "xbloom Studio",
+  "handle": "xbloom-studio",
+  "pageTitle": "xbloom Studio – Little Wolf Coffee",
+  "description": "<p><meta charset=\"utf-8\"></p>\n<div>\n<div data-zone-id=\"0\" data-line-index=\"0\" data-line=\"true\">\n<meta charset=\"utf-8\">\n<p>With this amazing brewer you not only get incredibly precise brewing of cups of coffee but it also includes a&nbsp;<strong>built in grinder</strong>. That's right, you get everything you need for delicious coffee all in one machine and the best part is you can go from bean to coffee in just the push of a button. Whether you use the included brewing cups (compostable and contain beans) or your own favorite pour over brewer (such as a Kalita Wave, Orea etc) you can be ensured of a consistently delicious cup every time thanks to their brew head which mimics a manual pour of water.&nbsp;</p>\nAnd the best part? You can download our own recipes to your machine so that you can taste what we taste! By using the built in app you can also customize your own recipes easily or stay up to date with what we use on our own xBloom.&nbsp;<br>\n<p>&nbsp;</p>\n<p>Read more about how it all works here -&nbsp;<span></span><span style=\"text-decoration: underline;\"><strong><a title=\"xBloom Coffee Machine\" href=\"/pages/xbloom-studio\"><span>Explore more</span></a></strong></span></p>\n</div>\n</div>",
+  "descriptionMeta": "With this amazing brewer you not only get incredibly precise brewing of cups of coffee but it also includes a built in grinder. That's right, you get everything you need for delicious coffee all in one machine and the best part is you can go from bean to coffee in just the push of a button. Whether you use the included",
+  "tabs": [
+   {
+    "title": "Farm Info",
+    "html": "",
+    "icon": 675
+   },
+   {
+    "title": "Shipping and Fulfilment",
+    "html": "",
+    "icon": 374
+   }
+  ],
+  "timerPrefix": null,
+  "timerVisible": false,
+  "skio": null,
+  "plans": [],
+  "options": [
+   {
+    "name": "Color",
+    "values": [
+     "Midnight Black",
+     "Sage Green - Gold Knob",
+     "Twilight",
+     "Sage Green - Green Knob",
+     "Moonlight White"
+    ]
+   },
+   {
+    "name": "Region",
+    "values": [
+     "USA 110V-130V",
+     "Canada 110V-130V",
+     "EU 220V-240V",
+     "UK 220V-240V",
+     "AU 220V-240V"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "id": 44928386171057,
+    "title": "Midnight Black / USA 110V-130V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 46728383594673,
+    "title": "Midnight Black / Canada 110V-130V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 47672391073969,
+    "title": "Midnight Black / EU 220V-240V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 47672391106737,
+    "title": "Midnight Black / UK 220V-240V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 47672391139505,
+    "title": "Midnight Black / AU 220V-240V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 46350198964401,
+    "title": "Sage Green - Gold Knob / USA 110V-130V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 46728383561905,
+    "title": "Sage Green - Gold Knob / Canada 110V-130V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 47672391172273,
+    "title": "Sage Green - Gold Knob / EU 220V-240V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 47672391205041,
+    "title": "Sage Green - Gold Knob / UK 220V-240V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 47672391237809,
+    "title": "Sage Green - Gold Knob / AU 220V-240V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 46350199292081,
+    "title": "Twilight / USA 110V-130V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 46728383660209,
+    "title": "Twilight / Canada 110V-130V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 47672391270577,
+    "title": "Twilight / EU 220V-240V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 47672391303345,
+    "title": "Twilight / UK 220V-240V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 47672391336113,
+    "title": "Twilight / AU 220V-240V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 46350199128241,
+    "title": "Sage Green - Green Knob / USA 110V-130V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 46728383692977,
+    "title": "Sage Green - Green Knob / Canada 110V-130V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 47672391368881,
+    "title": "Sage Green - Green Knob / EU 220V-240V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 47672391401649,
+    "title": "Sage Green - Green Knob / UK 220V-240V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 47672391434417,
+    "title": "Sage Green - Green Knob / AU 220V-240V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 44928386269361,
+    "title": "Moonlight White / USA 110V-130V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 46728383627441,
+    "title": "Moonlight White / Canada 110V-130V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 47672391467185,
+    "title": "Moonlight White / EU 220V-240V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 47672391499953,
+    "title": "Moonlight White / UK 220V-240V",
+    "price": 59900,
+    "available": false
+   },
+   {
+    "id": 47672391532721,
+    "title": "Moonlight White / AU 220V-240V",
+    "price": 59900,
+    "available": false
+   }
+  ],
+  "image": "//cdn.shopify.com/s/files/1/1633/8209/files/05_fc124928-e220-44d9-a834-58baae6041d2.jpg?v=1732646180",
+  "imageAlt": "xbloom Studio",
+  "available": false,
+  "price": "$599.00",
+  "compare": "",
+  "optionLabels": [
+   "Color",
+   "Region"
+  ],
+  "button": "Unavailable",
+  "unit": ""
+ }
+}

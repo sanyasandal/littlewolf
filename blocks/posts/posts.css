@@ -1,0 +1,88 @@
+/* Little Wolf blog index — lifted from the theme (.content.blog.list .post). */
+
+main > .section.blog-list {
+  padding: 0 30px 30px;
+}
+
+main .posts {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+main .posts .post {
+  margin: 0 0 60px;
+}
+
+main .posts .post-head h2 {
+  font-family: var(--lw-font-heading);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: normal;
+}
+
+main .posts .post-head a:any-link {
+  text-decoration: none;
+}
+
+main .posts .post-head h3 {
+  margin: 10px 0 0 2px;
+  font-family: var(--lw-font-heading);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+main .posts .post-head::after {
+  content: '';
+  display: block;
+  width: 70px;
+  height: 3px;
+  margin: 30px 0;
+  background: var(--lw-blue);
+}
+
+main .posts .post-body p {
+  font-family: var(--lw-font-body);
+  font-size: 15px;
+  line-height: 28px;
+}
+
+main .posts .post-body p.button-wrapper {
+  margin-top: 20px;
+  line-height: 0;
+}
+
+main .posts .post-meta p {
+  margin: 20px 0 10px;
+  font-family: var(--lw-font-ui);
+  font-size: 15px;
+  line-height: normal;
+}
+
+main .posts .post-meta a:any-link {
+  margin-right: 14px;
+  text-decoration: none;
+}
+
+main .posts .post-meta .icon {
+  width: 22px;
+  height: 22px;
+  margin-right: 2px;
+  vertical-align: middle;
+}
+
+@media (width <= 960px) {
+  main .posts .post-head h2 {
+    font-size: 32px;
+  }
+}
+
+@media (width <= 620px) {
+  main > .section.blog-list {
+    padding: 0 15px 15px;
+  }
+
+  main .posts .post {
+    margin-bottom: 15px;
+  }
+}

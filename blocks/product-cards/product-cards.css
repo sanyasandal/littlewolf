@@ -1,0 +1,148 @@
+/* Little Wolf product cards — lifted from the theme (.collection-products, .collection-product). */
+
+main > .section.product-cards-container {
+  margin: 0 30px;
+  padding: 30px;
+}
+
+main .product-cards {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -10px;
+}
+
+main .product-cards .card {
+  width: 25%;
+  margin: 0 0 10px;
+  padding-left: 10px;
+}
+
+main .product-cards a.product-card {
+  position: relative;
+  display: block;
+  text-decoration: none;
+}
+
+main .product-cards .card-image,
+main .product-cards .card-image p,
+main .product-cards .card-image picture {
+  display: block;
+  margin: 0;
+}
+
+main .product-cards .card-image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+main .product-cards a.product-card:hover img {
+  opacity: .7;
+}
+
+/* the theme hides title / price / vendor on these grids; the art carries them */
+main .product-cards .card-info {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+main .product-cards .card-tag {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46.3px;
+  height: 46.3px;
+  border-radius: 50%;
+  background: var(--lw-blue);
+  font-family: var(--lw-font-heading);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 16px;
+  letter-spacing: 1px;
+  color: var(--lw-white);
+  text-align: center;
+}
+
+main .product-cards .card-tag p {
+  margin: 0;
+}
+
+main .product-cards-wrapper .pagination {
+  clear: both;
+  width: 100%;
+  padding: 30px 0 10px 10px;
+  text-align: center;
+}
+
+main .product-cards-wrapper .pagination span {
+  margin: 0 4px;
+  padding: 0 1px;
+  font-family: var(--lw-font-ui);
+  font-size: 18px;
+  color: var(--lw-blue);
+}
+
+main .product-cards-wrapper .pagination a:any-link {
+  color: var(--lw-blue);
+  text-decoration: none;
+}
+
+main .product-cards-wrapper .pagination .current,
+main .product-cards-wrapper .pagination a:hover {
+  border-bottom: 2px solid var(--lw-blue);
+}
+
+/* rail variant: the product page's "You may also like" band */
+main > .section.related {
+  margin: 30px 0 90px;
+  padding: 30px;
+}
+
+main > .section.related .default-content-wrapper h2 {
+  margin: 0 0 15px;
+  font-family: var(--lw-font-heading);
+  font-size: 29px;
+  font-weight: 700;
+  line-height: normal;
+}
+
+@media (width <= 960px) {
+  main .product-cards .card {
+    width: 33.33%;
+  }
+}
+
+@media (width <= 620px) {
+  main > .section.product-cards-container {
+    margin: 0 15px;
+    padding: 15px;
+  }
+
+  main > .section.related {
+    margin: 15px 0 45px;
+    padding: 15px;
+  }
+
+  main .product-cards .card {
+    width: 50%;
+  }
+
+  main .product-cards .card-tag {
+    font-size: 11px;
+  }
+}
+
+@media (width >= 2060px) {
+  main > .section.product-cards-container:not(.related) {
+    margin-left: 30px;
+    margin-right: 30px;
+  }
+}

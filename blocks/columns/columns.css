@@ -31,3 +31,75 @@
     order: unset;
   }
 }
+
+/* two-column variant — the theme's two-column helper rows inside a page body (style.css):
+   50/50 ≥421px with 15px image gutters, stacked below; rows never collapse margins (inline-block) */
+main .columns.two-column {
+  display: inline-block;
+  width: 100%;
+  margin: 75px 0 65px;
+  padding: 0 30px;
+}
+
+main .columns.two-column > div {
+  display: block;
+  gap: 0;
+}
+
+main .columns.two-column > div > div {
+  float: left;
+  width: 50%;
+  order: unset;
+}
+
+main .columns.two-column > div > div:first-child img {
+  padding-right: 15px;
+}
+
+main .columns.two-column > div > div:last-child:not(:first-child) img {
+  padding-left: 15px;
+}
+
+main .columns.two-column p {
+  margin: 0;
+}
+
+@media (width <= 620px) {
+  main .columns.two-column {
+    margin: 50px 0 40px;
+  }
+}
+
+@media (width <= 420px) {
+  main .columns.two-column {
+    display: block;
+    padding: 0;
+  }
+
+  main .columns.two-column > div > div {
+    float: none;
+    width: 100%;
+  }
+
+  main .columns.two-column > div > div img {
+    padding: 0 0 15px !important;
+  }
+
+  /* measured at 360: the second row follows the first with no gap; its first column keeps 30px
+     below, its last image no padding */
+  main .columns-wrapper:has(+ .columns-wrapper) .columns.two-column {
+    margin-bottom: 0;
+  }
+
+  main .columns-wrapper + .columns-wrapper .columns.two-column {
+    margin-top: 0;
+  }
+
+  main .columns-wrapper + .columns-wrapper .columns.two-column > div > div:first-child {
+    margin-bottom: 30px;
+  }
+
+  main .columns-wrapper + .columns-wrapper .columns.two-column > div > div:last-child img {
+    padding: 0 !important;
+  }
+}

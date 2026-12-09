@@ -90,3 +90,9 @@ Track: site-scope. The 46 draft rows were merged into 27 features in stardust/dy
 | pages-subscribe | 1.29 % | 3.75 % | Δ in footer band only — R-03 |
 | pages-subscriptions-1 | 0.06 % Δ0 | 0.17 % Δ0 | Quiz Kit landing static |
 - content-diff 0 🔴 / 0 nothing-lost on every page (47 accepted entries, each with its reason); clip 0; cap-probe PASS on all 10.
+
+## Handoff (site scope) — EDS blocks + 66 documents in DA, previewed; code push still pending (2026-12-09)
+- Fresh live capture for commerce: 37 products via /products/<h>.js (3 removed products → redirects), 9 collections (+ page 2 of all/shop), product buy-box variance probed (Skio on 10, 8 unavailable, compare-at 1, 3 multi-axis).
+- Blocks: product, product-cards, accordion (+ scripts/accordion.js), posts, split-hero, subscription-options, embed, table, columns two-column, featured merch; widgets hubspot-form, share, comment-form; section styles page-body/blog-header/article/related/collection.
+- Encoders: stardust/scripts/gen/{common,rte,gen_pages,gen_commerce,gen_misc}.py → content/**. 102 images uploaded to DA media (0 failed); 66 documents PUT + previewed (0 failed).
+- Harness parity vs the gated prototypes: about, merch, blog index, coffee, all, subscribe (1440), Kercha (1440) exact; wholesale +18, article +10 — the published-origin gate decides once the code is on GitHub.

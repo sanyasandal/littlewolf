@@ -1,0 +1,124 @@
+/* Little Wolf subscription options — the Smartrr builder's step 1 (values from the live render +
+   Smartrr's subscription.scss). */
+
+main > .section.subscription-options-container {
+  margin: 0 30px 30px;
+  padding: 0 30px 30px;
+  text-align: center;
+}
+
+main .subscription-options {
+  display: flex;
+  flex-direction: column;
+  margin-top: 150px;
+  padding: 0 66px;
+}
+
+main .subscription-options .builder-heading {
+  align-self: center;
+}
+
+main .subscription-options .builder-heading h1 {
+  margin: 20px 0 10px;
+  font-family: var(--lw-font-display);
+  font-size: 90px;
+  font-weight: 500;
+  line-height: 90px;
+}
+
+main .subscription-options .step {
+  padding-top: 155px;
+}
+
+main .subscription-options .step h2 {
+  margin: 30px 0 10px;
+  font-family: var(--lw-font-display);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 36px;
+}
+
+main .subscription-options .step-intro p {
+  max-width: 500px;
+  margin: 0 auto 60px;
+  font-family: var(--lw-font-body);
+  font-size: 15px;
+  line-height: 25px;
+}
+
+main .subscription-options .options {
+  display: flex;
+  justify-content: center;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+main .subscription-options .option {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0 17px;
+}
+
+main .subscription-options .option p {
+  margin: 0;
+  line-height: 0;
+}
+
+main .subscription-options .option img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+main .subscription-options .option p:last-child {
+  font-family: var(--lw-font-body);
+  font-size: 16px;
+  line-height: 18px;
+  color: var(--lw-muted);
+}
+
+main .subscription-options .option a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (width >= 911px) {
+  main .subscription-options .option {
+    max-width: 400px;
+  }
+}
+
+@media (width <= 910px) {
+  main .subscription-options .option {
+    width: 45%;
+  }
+}
+
+@media (width <= 425px) {
+  main > .section.subscription-options-container {
+    margin: 40px 0 0;
+    padding: 0 10px;
+  }
+
+  main .subscription-options {
+    margin-top: 80px;
+    padding: 0 17px;
+  }
+
+  main .subscription-options .builder-heading h1 {
+    font-size: 43.2px;
+    line-height: 58px;
+  }
+
+  main .subscription-options .step h2 {
+    font-size: 30px;
+  }
+
+  main .subscription-options .option {
+    width: 80%;
+    margin-bottom: 20px;
+  }
+}

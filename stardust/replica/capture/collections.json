@@ -1,0 +1,1012 @@
+{
+ "https://littlewolf.coffee/collections/all": {
+  "title": "All – Little Wolf Coffee",
+  "description": "",
+  "classes": "collection-products without-title without-price without-vendor align-center hover-opacity-70 no-padding",
+  "empty": "Sold\nOut\nSold\nOut\nSold\nOut\n--5%\n1 2 →",
+  "cards": [
+   {
+    "href": "/collections/all/products/little-wolf-gas-station-tee",
+    "src": "https://littlewolf.coffee/cdn/shop/products/IMG-2609_590x590.png?v=1605887681",
+    "alt": "Little Wolf Gas Station Tee",
+    "w": "1009",
+    "h": "1510",
+    "tag": null,
+    "price": "From $25.50",
+    "title": "Little Wolf Gas Station Tee"
+   },
+   {
+    "href": "/collections/all/products/crewneck-sweater",
+    "src": "https://littlewolf.coffee/cdn/shop/products/crewSweater_1512x.png?v=1597351379",
+    "alt": "Crewneck Sweater",
+    "w": "3024",
+    "h": "4032",
+    "tag": null,
+    "price": "From $43.00",
+    "title": "Crewneck Sweater"
+   },
+   {
+    "href": "/collections/all/products/companion",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_CompanionNew_fe5546f6-bdc2-45fb-8937-2e43f6788865_1512x.png?v=1669216282",
+    "alt": "Companion Blend - sub ONLY",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $15.00",
+    "title": "Companion Blend - sub ONLY"
+   },
+   {
+    "href": "/collections/all/products/little-wolf-baseball-hat",
+    "src": "https://littlewolf.coffee/cdn/shop/files/NavyHat_1512x.png?v=1765370878",
+    "alt": "Little Wolf Baseball Hat",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "$22.00",
+    "title": "Little Wolf Baseball Hat"
+   },
+   {
+    "href": "/collections/all/products/little-wolf-mug",
+    "src": "https://littlewolf.coffee/cdn/shop/products/light-green-front_1512x.png?v=1767125969",
+    "alt": "Little Wolf 12oz Mug",
+    "w": "1033",
+    "h": "1550",
+    "tag": "Sold<br>Out",
+    "price": "$25.00",
+    "title": "Little Wolf 12oz Mug"
+   },
+   {
+    "href": "/collections/all/products/little-wolf-carter-mug",
+    "src": "https://littlewolf.coffee/cdn/shop/files/Carter24_1512x.png?v=1733152254",
+    "alt": "Little Wolf Carter Mug 20oz",
+    "w": "1333",
+    "h": "2000",
+    "tag": "Sold<br>Out",
+    "price": "$42.00",
+    "title": "Little Wolf Carter Mug 20oz"
+   },
+   {
+    "href": "/collections/all/products/little-wolf-logo-hoodie",
+    "src": "https://littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_1512x.png?v=1763478720",
+    "alt": "Logo Hoodie",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $57.50",
+    "title": "Logo Hoodie"
+   },
+   {
+    "href": "/collections/all/products/little-wolf-pocket-tee",
+    "src": "https://littlewolf.coffee/cdn/shop/products/newbluepockettee_590x590.png?v=1638905363",
+    "alt": "Little Wolf Pocket Tee",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "From $25.50",
+    "title": "Little Wolf Pocket Tee"
+   },
+   {
+    "href": "/collections/all/products/illustration-tote-bag",
+    "src": "https://littlewolf.coffee/cdn/shop/files/unnamed_1512x.png?v=1690903546",
+    "alt": "Little Wolf Ipswich Bridge Tote Bag",
+    "w": "2533",
+    "h": "3543",
+    "tag": null,
+    "price": "$22.00",
+    "title": "Little Wolf Ipswich Bridge Tote Bag"
+   },
+   {
+    "href": "/collections/all/products/little-wolf-baby-onesie",
+    "src": "https://littlewolf.coffee/cdn/shop/products/Blue_Onesie_1512x.png?v=1575562630",
+    "alt": "Little Wolf Baby Onesie",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "$16.50",
+    "title": "Little Wolf Baby Onesie"
+   },
+   {
+    "href": "/collections/all/products/little-wolf-toddler-shirt",
+    "src": "https://littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_1512x.png?v=1575563574",
+    "alt": "Little Wolf Children's Shirt",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "$17.50",
+    "title": "Little Wolf Children's Shirt"
+   },
+   {
+    "href": "/collections/all/products/little-wolf-toddler-shirt-1",
+    "src": "https://littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_1512x.png?v=1575748716",
+    "alt": "Little Wolf Toddler Shirt",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "$17.50",
+    "title": "Little Wolf Toddler Shirt"
+   },
+   {
+    "href": "/collections/all/products/gift-subscription",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_GiftSub_3ae83fbf-eaa1-408d-b847-b74c2929b23a_1512x.png?v=1669217306",
+    "alt": "Gift Subscription",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "$38.00",
+    "title": "Gift Subscription"
+   },
+   {
+    "href": "/collections/all/products/instant-coffee-companion-blend",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_InstantBlend_da166f1e-b52c-4db6-9f75-e71767f85c00_590x590.png?v=1744814811",
+    "alt": "Instant Coffee - Companion Blend",
+    "w": "1120",
+    "h": "1550",
+    "tag": "Sold<br>Out",
+    "price": "$18.50",
+    "title": "Instant Coffee - Companion Blend"
+   },
+   {
+    "href": "/collections/all/products/little-wolf-online-gift-card",
+    "src": "https://littlewolf.coffee/cdn/shop/products/Hiding_c1117e72-3166-4d5a-acb0-8cf2e1b0b812_1512x.png?v=1647785511",
+    "alt": "Little Wolf Online Gift Card",
+    "w": "2175",
+    "h": "2175",
+    "tag": null,
+    "price": "From $10.00",
+    "title": "Little Wolf Online Gift Card"
+   },
+   {
+    "href": "/collections/all/products/roasters-choice-comfort",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_Comfort_590x590.png?v=1669654064",
+    "alt": "Roaster's Choice - Comfort",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $18.00",
+    "title": "Roaster's Choice - Comfort"
+   },
+   {
+    "href": "/collections/all/products/roasters-choice-decaf",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_Decaf_1512x.png?v=1669654054",
+    "alt": "Roaster's Choice - Decaf",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $17.00",
+    "title": "Roaster's Choice - Decaf"
+   },
+   {
+    "href": "/collections/all/products/companion-blend-subscription",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_CompanionNew_1512x.png?v=1669212797",
+    "alt": "Companion Blend",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $17.00",
+    "title": "Companion Blend"
+   },
+   {
+    "href": "/collections/all/products/roasters-choice-variety",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_Variety_1512x.png?v=1669654083",
+    "alt": "Roaster's Choice - Variety",
+    "w": "1120",
+    "h": "1550",
+    "tag": "--5%",
+    "price": "From $19.50",
+    "title": "Roaster's Choice - Variety"
+   },
+   {
+    "href": "/collections/all/products/roasters-choice-exclusive",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_Exclusive_1512x.png?v=1669654048",
+    "alt": "Roaster's Choice Subscription - Exclusive",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $23.00",
+    "title": "Roaster's Choice Subscription - Exclusive"
+   },
+   {
+    "href": "/collections/all/products/roasters-choice-ethiopia",
+    "src": "https://littlewolf.coffee/cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_1512x.gif",
+    "alt": "",
+    "w": "",
+    "h": "",
+    "tag": null,
+    "price": "From $19.50",
+    "title": "Roaster's Choice - Ethiopia"
+   },
+   {
+    "href": "/collections/all/products/office-coffee",
+    "src": "https://littlewolf.coffee/cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_1512x.gif",
+    "alt": "",
+    "w": "",
+    "h": "",
+    "tag": null,
+    "price": "$960.00",
+    "title": "Office Coffee"
+   },
+   {
+    "href": "/collections/all/products/instant-coffee-decaf-el-nevado",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_DecafInstant_590x590.png?v=1702410842",
+    "alt": "Instant Coffee - Decaf El Nevado",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "$18.50",
+    "title": "Instant Coffee - Decaf El Nevado"
+   },
+   {
+    "href": "/collections/all/products/sticker-sheet",
+    "src": "https://littlewolf.coffee/cdn/shop/files/sticker-sheet_1512x.png?v=1729079443",
+    "alt": "Signature Drinks Sticker Sheet",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "$6.00",
+    "title": "Signature Drinks Sticker Sheet"
+   }
+  ],
+  "pagination": [
+   [
+    "SPAN",
+    "1",
+    null
+   ],
+   [
+    "SPAN",
+    "2",
+    null
+   ],
+   [
+    "A",
+    "2",
+    "/collections/all?page=2"
+   ],
+   [
+    "SPAN",
+    "→",
+    null
+   ],
+   [
+    "A",
+    "→",
+    "/collections/all?page=2"
+   ]
+  ]
+ },
+ "https://littlewolf.coffee/collections/canal-products": {
+  "title": "Canal Products – Little Wolf Coffee",
+  "description": "Contains all Canal powered products in your Shopify inventory",
+  "classes": "collection-products without-title without-price without-vendor align-center hover-opacity-70 no-padding",
+  "empty": "Sorry, there are currently no products available at this collection.",
+  "cards": [],
+  "pagination": []
+ },
+ "https://littlewolf.coffee/collections/coffee": {
+  "title": "Shop Coffee – Little Wolf Coffee",
+  "description": "",
+  "classes": "collection-products without-title without-price without-vendor align-center hover-opacity-70 no-padding",
+  "empty": "New\nSold\nOut\nNew\nSold\nOut",
+  "cards": [
+   {
+    "href": "/collections/coffee/products/banko-chelchele",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_BankoChelchele_1512x.png?v=1796139922",
+    "alt": "Banko Chelchele",
+    "w": "1120",
+    "h": "1550",
+    "tag": "New",
+    "price": "From $20.00",
+    "title": "Banko Chelchele"
+   },
+   {
+    "href": "/collections/coffee/products/decaf-tablon-de-gomez",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_DecafTablon_1512x.png?v=1795536507",
+    "alt": "Decaf Tablon de Gomez",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $17.00",
+    "title": "Decaf Tablon de Gomez"
+   },
+   {
+    "href": "/collections/coffee/products/kercha",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_Kercha_1512x.png?v=1795450409",
+    "alt": "Kercha",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $20.00",
+    "title": "Kercha"
+   },
+   {
+    "href": "/collections/coffee/products/benito-herminio-ortiz",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_Benito_1512x.png?v=1794854225",
+    "alt": "Benito Herminio Ortiz",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $17.50",
+    "title": "Benito Herminio Ortiz"
+   },
+   {
+    "href": "/collections/coffee/products/oscar-osorio-henao",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_Oscar_1512x.png?v=1794854225",
+    "alt": "Oscar Osorio Henao",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $21.00",
+    "title": "Oscar Osorio Henao"
+   },
+   {
+    "href": "/collections/coffee/products/mystery-lot",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_Mystery_1512x.png?v=1777903008",
+    "alt": "MYSTERY LOT",
+    "w": "1120",
+    "h": "1550",
+    "tag": "Sold<br>Out",
+    "price": "$23.00\n    \n    \n      \n      From $19.50",
+    "title": "MYSTERY LOT"
+   },
+   {
+    "href": "/collections/coffee/products/santa-paws",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_SantaPaws26_1512x.png?v=1796660582",
+    "alt": "Santa Paws",
+    "w": "1120",
+    "h": "1550",
+    "tag": "New",
+    "price": "From $20.50",
+    "title": "Santa Paws"
+   },
+   {
+    "href": "/collections/coffee/products/instant-coffee-decaf-el-nevado",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_DecafInstant_1512x.png?v=1702410842",
+    "alt": "Instant Coffee - Decaf El Nevado",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "$18.50",
+    "title": "Instant Coffee - Decaf El Nevado"
+   },
+   {
+    "href": "/collections/coffee/products/roasters-choice-exclusive",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_Exclusive_1512x.png?v=1669654048",
+    "alt": "Roaster's Choice Subscription - Exclusive",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $23.00",
+    "title": "Roaster's Choice Subscription - Exclusive"
+   },
+   {
+    "href": "/collections/coffee/products/companion-blend-subscription",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_CompanionNew_1512x.png?v=1669212797",
+    "alt": "Companion Blend",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $17.00",
+    "title": "Companion Blend"
+   },
+   {
+    "href": "/collections/coffee/products/little-wolf-online-gift-card",
+    "src": "https://littlewolf.coffee/cdn/shop/products/Hiding_c1117e72-3166-4d5a-acb0-8cf2e1b0b812_1512x.png?v=1647785511",
+    "alt": "Little Wolf Online Gift Card",
+    "w": "2175",
+    "h": "2175",
+    "tag": null,
+    "price": "From $10.00",
+    "title": "Little Wolf Online Gift Card"
+   },
+   {
+    "href": "/collections/coffee/products/instant-coffee-companion-blend",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_InstantBlend_da166f1e-b52c-4db6-9f75-e71767f85c00_1512x.png?v=1744814811",
+    "alt": "Instant Coffee - Companion Blend",
+    "w": "1120",
+    "h": "1550",
+    "tag": "Sold<br>Out",
+    "price": "$18.50",
+    "title": "Instant Coffee - Companion Blend"
+   },
+   {
+    "href": "/collections/coffee/products/gift-subscription",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_GiftSub_3ae83fbf-eaa1-408d-b847-b74c2929b23a_1512x.png?v=1669217306",
+    "alt": "Gift Subscription",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "$38.00",
+    "title": "Gift Subscription"
+   }
+  ],
+  "pagination": []
+ },
+ "https://littlewolf.coffee/collections/equipment": {
+  "title": "Equipment – Little Wolf Coffee",
+  "description": "",
+  "classes": "collection-products without-title without-price without-vendor align-center hover-opacity-70 no-padding",
+  "empty": "Sorry, there are currently no products available at this collection.",
+  "cards": [],
+  "pagination": []
+ },
+ "https://littlewolf.coffee/collections/gift-subscription": {
+  "title": "Gift Subscription – Little Wolf Coffee",
+  "description": "",
+  "classes": "collection-products without-title without-price without-vendor align-center hover-opacity-70 no-padding",
+  "empty": "",
+  "cards": [
+   {
+    "href": "/collections/gift-subscription/products/gift-subscription",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_GiftSub_3ae83fbf-eaa1-408d-b847-b74c2929b23a_1512x.png?v=1669217306",
+    "alt": "Gift Subscription",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "$38.00",
+    "title": "Gift Subscription"
+   }
+  ],
+  "pagination": []
+ },
+ "https://littlewolf.coffee/collections/merch": {
+  "title": "Shop Merch – Little Wolf Coffee",
+  "description": "",
+  "classes": "collection-products without-title without-price without-vendor align-center hover-opacity-70 no-padding",
+  "empty": "Sold\nOut\nSold\nOut\nSold\nOut\nSold\nOut\nSold\nOut",
+  "cards": [
+   {
+    "href": "/collections/merch/products/little-wolf-baseball-hat",
+    "src": "https://littlewolf.coffee/cdn/shop/files/NavyHat_1512x.png?v=1765370878",
+    "alt": "Little Wolf Baseball Hat",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "$22.00",
+    "title": "Little Wolf Baseball Hat"
+   },
+   {
+    "href": "/collections/merch/products/little-wolf-mug",
+    "src": "https://littlewolf.coffee/cdn/shop/products/light-green-front_1512x.png?v=1767125969",
+    "alt": "Little Wolf 12oz Mug",
+    "w": "1033",
+    "h": "1550",
+    "tag": "Sold<br>Out",
+    "price": "$25.00",
+    "title": "Little Wolf 12oz Mug"
+   },
+   {
+    "href": "/collections/merch/products/little-wolf-carter-mug",
+    "src": "https://littlewolf.coffee/cdn/shop/files/Carter24_1512x.png?v=1733152254",
+    "alt": "Little Wolf Carter Mug 20oz",
+    "w": "1333",
+    "h": "2000",
+    "tag": "Sold<br>Out",
+    "price": "$42.00",
+    "title": "Little Wolf Carter Mug 20oz"
+   },
+   {
+    "href": "/collections/merch/products/little-wolf-pocket-tee",
+    "src": "https://littlewolf.coffee/cdn/shop/products/newbluepockettee_1512x.png?v=1638905363",
+    "alt": "Little Wolf Pocket Tee",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "From $25.50",
+    "title": "Little Wolf Pocket Tee"
+   },
+   {
+    "href": "/collections/merch/products/little-wolf-logo-hoodie",
+    "src": "https://littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_1512x.png?v=1763478720",
+    "alt": "Logo Hoodie",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $57.50",
+    "title": "Logo Hoodie"
+   },
+   {
+    "href": "/collections/merch/products/illustration-tote-bag",
+    "src": "https://littlewolf.coffee/cdn/shop/files/unnamed_1512x.png?v=1690903546",
+    "alt": "Little Wolf Ipswich Bridge Tote Bag",
+    "w": "2533",
+    "h": "3543",
+    "tag": null,
+    "price": "$22.00",
+    "title": "Little Wolf Ipswich Bridge Tote Bag"
+   },
+   {
+    "href": "/collections/merch/products/little-wolf-baby-onesie",
+    "src": "https://littlewolf.coffee/cdn/shop/products/Blue_Onesie_1512x.png?v=1575562630",
+    "alt": "Little Wolf Baby Onesie",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "$16.50",
+    "title": "Little Wolf Baby Onesie"
+   },
+   {
+    "href": "/collections/merch/products/little-wolf-toddler-shirt",
+    "src": "https://littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_1512x.png?v=1575563574",
+    "alt": "Little Wolf Children's Shirt",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "$17.50",
+    "title": "Little Wolf Children's Shirt"
+   },
+   {
+    "href": "/collections/merch/products/little-wolf-toddler-shirt-1",
+    "src": "https://littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_1512x.png?v=1575748716",
+    "alt": "Little Wolf Toddler Shirt",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "$17.50",
+    "title": "Little Wolf Toddler Shirt"
+   },
+   {
+    "href": "/collections/merch/products/crewneck-sweater",
+    "src": "https://littlewolf.coffee/cdn/shop/products/crewSweater_1512x.png?v=1597351379",
+    "alt": "Crewneck Sweater",
+    "w": "3024",
+    "h": "4032",
+    "tag": null,
+    "price": "From $43.00",
+    "title": "Crewneck Sweater"
+   },
+   {
+    "href": "/collections/merch/products/little-wolf-gas-station-tee",
+    "src": "https://littlewolf.coffee/cdn/shop/products/IMG-2609_1512x.png?v=1605887681",
+    "alt": "Little Wolf Gas Station Tee",
+    "w": "1009",
+    "h": "1510",
+    "tag": null,
+    "price": "From $25.50",
+    "title": "Little Wolf Gas Station Tee"
+   },
+   {
+    "href": "/collections/merch/products/little-wolf-online-gift-card",
+    "src": "https://littlewolf.coffee/cdn/shop/products/Hiding_c1117e72-3166-4d5a-acb0-8cf2e1b0b812_1512x.png?v=1647785511",
+    "alt": "Little Wolf Online Gift Card",
+    "w": "2175",
+    "h": "2175",
+    "tag": null,
+    "price": "From $10.00",
+    "title": "Little Wolf Online Gift Card"
+   },
+   {
+    "href": "/collections/merch/products/sticker-sheet",
+    "src": "https://littlewolf.coffee/cdn/shop/files/sticker-sheet_1512x.png?v=1729079443",
+    "alt": "Signature Drinks Sticker Sheet",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "$6.00",
+    "title": "Signature Drinks Sticker Sheet"
+   },
+   {
+    "href": "/collections/merch/products/halloween-tote",
+    "src": "https://littlewolf.coffee/cdn/shop/files/Little-Wolf-Halloween-Front-Tote_1512x.png?v=1729511252",
+    "alt": "Halloween Tote",
+    "w": "1333",
+    "h": "2000",
+    "tag": "Sold<br>Out",
+    "price": "$22.00",
+    "title": "Halloween Tote"
+   },
+   {
+    "href": "/collections/merch/products/halloween-tee",
+    "src": "https://littlewolf.coffee/cdn/shop/files/Little-Wolf-Halloween-Shirt_1512x.png?v=1729511252",
+    "alt": "Halloween Tee",
+    "w": "1333",
+    "h": "2000",
+    "tag": "Sold<br>Out",
+    "price": "$24.00",
+    "title": "Halloween Tee"
+   },
+   {
+    "href": "/collections/merch/products/logo-ornament",
+    "src": "https://littlewolf.coffee/cdn/shop/files/2025ornament_1512x.png?v=1765227073",
+    "alt": "Logo Ornament",
+    "w": "1120",
+    "h": "1550",
+    "tag": "Sold<br>Out",
+    "price": "$13.50",
+    "title": "Logo Ornament"
+   },
+   {
+    "href": "/collections/merch/products/winter-little-wolf-mug-8oz",
+    "src": "https://littlewolf.coffee/cdn/shop/files/8ozCrCoFront_1512x.png?v=1735656332",
+    "alt": "Winter Little Wolf Mug 8oz",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "$31.50",
+    "title": "Winter Little Wolf Mug 8oz"
+   },
+   {
+    "href": "/collections/merch/products/little-wolf-candle",
+    "src": "https://littlewolf.coffee/cdn/shop/files/candle_1512x.png?v=1794841286",
+    "alt": "Little Wolf Candle",
+    "w": "682",
+    "h": "1024",
+    "tag": null,
+    "price": "$35.00",
+    "title": "Little Wolf Candle"
+   }
+  ],
+  "pagination": []
+ },
+ "https://littlewolf.coffee/collections/shop": {
+  "title": "Shop – Little Wolf Coffee",
+  "description": "",
+  "classes": "collection-products without-title without-price without-vendor align-center hover-opacity-70 no-padding",
+  "empty": "Sold\nOut\nSold\nOut\nSold\nOut\nSold\nOut\nSold\nOut\nSold\nOut\nNew\n1 2 →",
+  "cards": [
+   {
+    "href": "/collections/shop/products/gift-subscription",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_GiftSub_3ae83fbf-eaa1-408d-b847-b74c2929b23a_1512x.png?v=1669217306",
+    "alt": "Gift Subscription",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "$38.00",
+    "title": "Gift Subscription"
+   },
+   {
+    "href": "/collections/shop/products/instant-coffee-companion-blend",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_InstantBlend_da166f1e-b52c-4db6-9f75-e71767f85c00_1512x.png?v=1744814811",
+    "alt": "Instant Coffee - Companion Blend",
+    "w": "1120",
+    "h": "1550",
+    "tag": "Sold<br>Out",
+    "price": "$18.50",
+    "title": "Instant Coffee - Companion Blend"
+   },
+   {
+    "href": "/collections/shop/products/little-wolf-baseball-hat",
+    "src": "https://littlewolf.coffee/cdn/shop/files/NavyHat_1512x.png?v=1765370878",
+    "alt": "Little Wolf Baseball Hat",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "$22.00",
+    "title": "Little Wolf Baseball Hat"
+   },
+   {
+    "href": "/collections/shop/products/little-wolf-mug",
+    "src": "https://littlewolf.coffee/cdn/shop/products/light-green-front_1512x.png?v=1767125969",
+    "alt": "Little Wolf 12oz Mug",
+    "w": "1033",
+    "h": "1550",
+    "tag": "Sold<br>Out",
+    "price": "$25.00",
+    "title": "Little Wolf 12oz Mug"
+   },
+   {
+    "href": "/collections/shop/products/little-wolf-logo-hoodie",
+    "src": "https://littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_1512x.png?v=1763478720",
+    "alt": "Logo Hoodie",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $57.50",
+    "title": "Logo Hoodie"
+   },
+   {
+    "href": "/collections/shop/products/little-wolf-pocket-tee",
+    "src": "https://littlewolf.coffee/cdn/shop/products/newbluepockettee_1512x.png?v=1638905363",
+    "alt": "Little Wolf Pocket Tee",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "From $25.50",
+    "title": "Little Wolf Pocket Tee"
+   },
+   {
+    "href": "/collections/shop/products/illustration-tote-bag",
+    "src": "https://littlewolf.coffee/cdn/shop/files/unnamed_1512x.png?v=1690903546",
+    "alt": "Little Wolf Ipswich Bridge Tote Bag",
+    "w": "2533",
+    "h": "3543",
+    "tag": null,
+    "price": "$22.00",
+    "title": "Little Wolf Ipswich Bridge Tote Bag"
+   },
+   {
+    "href": "/collections/shop/products/little-wolf-baby-onesie",
+    "src": "https://littlewolf.coffee/cdn/shop/products/Blue_Onesie_1512x.png?v=1575562630",
+    "alt": "Little Wolf Baby Onesie",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "$16.50",
+    "title": "Little Wolf Baby Onesie"
+   },
+   {
+    "href": "/collections/shop/products/little-wolf-toddler-shirt",
+    "src": "https://littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_1512x.png?v=1575563574",
+    "alt": "Little Wolf Children's Shirt",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "$17.50",
+    "title": "Little Wolf Children's Shirt"
+   },
+   {
+    "href": "/collections/shop/products/little-wolf-toddler-shirt-1",
+    "src": "https://littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_1512x.png?v=1575748716",
+    "alt": "Little Wolf Toddler Shirt",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "$17.50",
+    "title": "Little Wolf Toddler Shirt"
+   },
+   {
+    "href": "/collections/shop/products/little-wolf-carter-mug",
+    "src": "https://littlewolf.coffee/cdn/shop/files/Carter24_1512x.png?v=1733152254",
+    "alt": "Little Wolf Carter Mug 20oz",
+    "w": "1333",
+    "h": "2000",
+    "tag": "Sold<br>Out",
+    "price": "$42.00",
+    "title": "Little Wolf Carter Mug 20oz"
+   },
+   {
+    "href": "/collections/shop/products/crewneck-sweater",
+    "src": "https://littlewolf.coffee/cdn/shop/products/crewSweater_1512x.png?v=1597351379",
+    "alt": "Crewneck Sweater",
+    "w": "3024",
+    "h": "4032",
+    "tag": null,
+    "price": "From $43.00",
+    "title": "Crewneck Sweater"
+   },
+   {
+    "href": "/collections/shop/products/little-wolf-gas-station-tee",
+    "src": "https://littlewolf.coffee/cdn/shop/products/IMG-2609_1512x.png?v=1605887681",
+    "alt": "Little Wolf Gas Station Tee",
+    "w": "1009",
+    "h": "1510",
+    "tag": null,
+    "price": "From $25.50",
+    "title": "Little Wolf Gas Station Tee"
+   },
+   {
+    "href": "/collections/shop/products/little-wolf-online-gift-card",
+    "src": "https://littlewolf.coffee/cdn/shop/products/Hiding_c1117e72-3166-4d5a-acb0-8cf2e1b0b812_1512x.png?v=1647785511",
+    "alt": "Little Wolf Online Gift Card",
+    "w": "2175",
+    "h": "2175",
+    "tag": null,
+    "price": "From $10.00",
+    "title": "Little Wolf Online Gift Card"
+   },
+   {
+    "href": "/collections/shop/products/companion-blend-subscription",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_CompanionNew_1512x.png?v=1669212797",
+    "alt": "Companion Blend",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $17.00",
+    "title": "Companion Blend"
+   },
+   {
+    "href": "/collections/shop/products/instant-coffee-decaf-el-nevado",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_DecafInstant_1512x.png?v=1702410842",
+    "alt": "Instant Coffee - Decaf El Nevado",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "$18.50",
+    "title": "Instant Coffee - Decaf El Nevado"
+   },
+   {
+    "href": "/collections/shop/products/sticker-sheet",
+    "src": "https://littlewolf.coffee/cdn/shop/files/sticker-sheet_1512x.png?v=1729079443",
+    "alt": "Signature Drinks Sticker Sheet",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "$6.00",
+    "title": "Signature Drinks Sticker Sheet"
+   },
+   {
+    "href": "/collections/shop/products/halloween-tote",
+    "src": "https://littlewolf.coffee/cdn/shop/files/Little-Wolf-Halloween-Front-Tote_1512x.png?v=1729511252",
+    "alt": "Halloween Tote",
+    "w": "1333",
+    "h": "2000",
+    "tag": "Sold<br>Out",
+    "price": "$22.00",
+    "title": "Halloween Tote"
+   },
+   {
+    "href": "/collections/shop/products/halloween-tee",
+    "src": "https://littlewolf.coffee/cdn/shop/files/Little-Wolf-Halloween-Shirt_1512x.png?v=1729511252",
+    "alt": "Halloween Tee",
+    "w": "1333",
+    "h": "2000",
+    "tag": "Sold<br>Out",
+    "price": "$24.00",
+    "title": "Halloween Tee"
+   },
+   {
+    "href": "/collections/shop/products/logo-ornament",
+    "src": "https://littlewolf.coffee/cdn/shop/files/2025ornament_1512x.png?v=1765227073",
+    "alt": "Logo Ornament",
+    "w": "1120",
+    "h": "1550",
+    "tag": "Sold<br>Out",
+    "price": "$13.50",
+    "title": "Logo Ornament"
+   },
+   {
+    "href": "/collections/shop/products/winter-little-wolf-mug-8oz",
+    "src": "https://littlewolf.coffee/cdn/shop/files/8ozCrCoFront_1512x.png?v=1735656332",
+    "alt": "Winter Little Wolf Mug 8oz",
+    "w": "1333",
+    "h": "2000",
+    "tag": null,
+    "price": "$31.50",
+    "title": "Winter Little Wolf Mug 8oz"
+   },
+   {
+    "href": "/collections/shop/products/santa-paws",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_SantaPaws26_1512x.png?v=1796660582",
+    "alt": "Santa Paws",
+    "w": "1120",
+    "h": "1550",
+    "tag": "New",
+    "price": "From $20.50",
+    "title": "Santa Paws"
+   },
+   {
+    "href": "/collections/shop/products/oscar-osorio-henao",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_Oscar_1512x.png?v=1794854225",
+    "alt": "Oscar Osorio Henao",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $21.00",
+    "title": "Oscar Osorio Henao"
+   },
+   {
+    "href": "/collections/shop/products/benito-herminio-ortiz",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_Benito_1512x.png?v=1794854225",
+    "alt": "Benito Herminio Ortiz",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $17.50",
+    "title": "Benito Herminio Ortiz"
+   }
+  ],
+  "pagination": [
+   [
+    "SPAN",
+    "1",
+    null
+   ],
+   [
+    "SPAN",
+    "2",
+    null
+   ],
+   [
+    "A",
+    "2",
+    "/collections/shop?page=2"
+   ],
+   [
+    "SPAN",
+    "→",
+    null
+   ],
+   [
+    "A",
+    "→",
+    "/collections/shop?page=2"
+   ]
+  ]
+ },
+ "https://littlewolf.coffee/collections/subscriptions": {
+  "title": "Shop Subscriptions – Little Wolf Coffee",
+  "description": "",
+  "classes": "collection-products without-title without-price without-vendor align-center hover-opacity-70 no-padding",
+  "empty": "--5%\nSold\nOut",
+  "cards": [
+   {
+    "href": "/collections/subscriptions/products/roasters-choice-exclusive",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_Exclusive_1512x.png?v=1669654048",
+    "alt": "Roaster's Choice Subscription - Exclusive",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $23.00",
+    "title": "Roaster's Choice Subscription - Exclusive"
+   },
+   {
+    "href": "/collections/subscriptions/products/roasters-choice-variety",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_Variety_1512x.png?v=1669654083",
+    "alt": "Roaster's Choice - Variety",
+    "w": "1120",
+    "h": "1550",
+    "tag": "--5%",
+    "price": "From $19.50",
+    "title": "Roaster's Choice - Variety"
+   },
+   {
+    "href": "/collections/subscriptions/products/roasters-choice-comfort",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_Comfort_1512x.png?v=1669654064",
+    "alt": "Roaster's Choice - Comfort",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $18.00",
+    "title": "Roaster's Choice - Comfort"
+   },
+   {
+    "href": "/collections/subscriptions/products/roasters-choice-decaf",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_Decaf_1512x.png?v=1669654054",
+    "alt": "Roaster's Choice - Decaf",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $17.00",
+    "title": "Roaster's Choice - Decaf"
+   },
+   {
+    "href": "/collections/subscriptions/products/companion-blend-subscription",
+    "src": "https://littlewolf.coffee/cdn/shop/products/LW_CompanionNew_1512x.png?v=1669212797",
+    "alt": "Companion Blend",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $17.00",
+    "title": "Companion Blend"
+   },
+   {
+    "href": "/collections/subscriptions/products/mystery-lot",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_Mystery_1512x.png?v=1777903008",
+    "alt": "MYSTERY LOT",
+    "w": "1120",
+    "h": "1550",
+    "tag": "Sold<br>Out",
+    "price": "$23.00\n    \n    \n      \n      From $19.50",
+    "title": "MYSTERY LOT"
+   },
+   {
+    "href": "/collections/subscriptions/products/benito-herminio-ortiz",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_Benito_1512x.png?v=1794854225",
+    "alt": "Benito Herminio Ortiz",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $17.50",
+    "title": "Benito Herminio Ortiz"
+   },
+   {
+    "href": "/collections/subscriptions/products/decaf-tablon-de-gomez",
+    "src": "https://littlewolf.coffee/cdn/shop/files/LW_DecafTablon_1512x.png?v=1795536507",
+    "alt": "Decaf Tablon de Gomez",
+    "w": "1120",
+    "h": "1550",
+    "tag": null,
+    "price": "From $17.00",
+    "title": "Decaf Tablon de Gomez"
+   }
+  ],
+  "pagination": []
+ },
+ "https://littlewolf.coffee/collections/wholesale": {
+  "title": "Wholesale – Little Wolf Coffee",
+  "description": "",
+  "classes": "collection-products without-title without-price without-vendor align-center hover-opacity-70 no-padding",
+  "empty": "Sorry, there are currently no products available at this collection.",
+  "cards": [],
+  "pagination": []
+ }
+}

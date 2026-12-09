@@ -1,0 +1,18 @@
+main .table {
+  overflow-x: auto;
+}
+
+main .table table {
+  width: 100%;
+  margin: 0 0 20px;
+  border-collapse: collapse;
+  font-family: var(--lw-font-body);
+  font-size: 15px;
+  line-height: 28px;
+}
+
+main .table td {
+  padding: 5px 10px;
+  border: 1px solid var(--lw-blue);
+  vertical-align: top;
+}

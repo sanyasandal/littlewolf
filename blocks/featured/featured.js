@@ -44,8 +44,11 @@ export default function decorate(block) {
     const titleBox = el('div', 'feature-title');
     const buttonBox = el('div', 'feature-button');
     if (title) titleBox.append(title);
+    // merch variant: any further paragraph (the price) sits between title and button
+    const extra = [...copy.children].filter((c) => c !== linkP && c.textContent.trim());
+    const priceBox = extra.length ? el('div', 'feature-price', ...extra) : null;
     if (linkP) buttonBox.append(linkP);
-    copy.prepend(titleBox, buttonBox);
+    copy.prepend(...[titleBox, priceBox, buttonBox].filter(Boolean));
 
     if (link) {
       const rowLink = el('a', 'feature-link');

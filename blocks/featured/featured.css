@@ -151,3 +151,49 @@ main .featured .feature:hover .circle {
     line-height: 40px;
   }
 }
+
+/* merch variant: 50/50 columns, a price line, inset like every other band */
+main > .section.featured-container:has(.featured.merch) {
+  margin: 30px 30px 0;
+}
+
+main .featured.merch .feature-image p,
+main .featured.merch .feature-image picture {
+  width: 50%;
+}
+
+main .featured.merch .feature-copy > * {
+  width: 50%;
+  padding: 0 calc((50% - 500px) / 2);
+}
+
+main .featured.merch .feature-price p {
+  margin: 10px 0 0;
+  font-family: var(--lw-font-heading);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 55px;
+}
+
+@media (width <= 620px) {
+  main > .section.featured-container:has(.featured.merch) {
+    margin: 15px 15px 0;
+  }
+
+  main .featured.merch .feature-image p,
+  main .featured.merch .feature-image picture,
+  main .featured.merch .feature-copy > * {
+    width: 100%;
+    padding: 0;
+  }
+
+  main .featured.merch .feature-title :is(p, h1, h2, h3, h4, h5, h6) {
+    padding-bottom: 0;
+  }
+
+  main .featured.merch .feature-price p {
+    display: inline-block;
+    font-size: 30px;
+    line-height: 34px;
+  }
+}

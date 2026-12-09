@@ -1,0 +1,337 @@
+/* Little Wolf product detail — lifted from the theme (.content.product .item, buy box rows). */
+
+main > .section.product-container {
+  margin: 0 30px;
+  padding: 30px;
+}
+
+main .product .item {
+  display: flex;
+  padding-top: 60px;
+}
+
+main .product .left {
+  width: 50%;
+}
+
+main .product .product-image,
+main .product .product-image p,
+main .product .product-image picture {
+  display: block;
+  margin: 0;
+}
+
+main .product .product-image img {
+  width: 100%;
+  height: auto;
+}
+
+main .product .right {
+  width: 50%;
+  padding-left: 30px;
+}
+
+main .product .delivery-timer {
+  padding: 15px 20px;
+  border: 5px solid rgb(0 137 255);
+  background: rgb(0 137 255);
+  font-family: var(--lw-font-body);
+  font-size: 20px;
+  line-height: 23px;
+  color: var(--lw-white);
+  text-align: center;
+}
+
+main .product .delivery-timer .countdown {
+  color: rgb(255 178 197);
+}
+
+main .product .delivery-timer .seconds {
+  display: none;
+}
+
+main .product .title-row h1 {
+  font-family: var(--lw-font-display);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 51px;
+}
+
+main .product .price-row {
+  padding: 0 0 10px 5px;
+}
+
+main .product .price {
+  font-family: var(--lw-font-heading);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 41px;
+}
+
+main .product .price.striped {
+  display: inline-block;
+  margin-right: 10px;
+  text-decoration: line-through;
+}
+
+main .product .variant-index {
+  display: none;
+}
+
+main .product .variant-row {
+  margin: 20px 0 10px;
+}
+
+main .product .option-label {
+  display: block;
+  margin: 0 0 10px;
+  font-family: var(--lw-font-heading);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 25px;
+}
+
+main .product .variant-pills {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  line-height: 0;
+}
+
+main .product .variant-pills input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+main .product .variant-pills label {
+  display: inline-block;
+  margin: 0 5px 10px 0;
+  padding: 8px 18px;
+  border: 2px solid var(--lw-blue);
+  border-radius: 40px;
+  font-family: var(--lw-font-ui);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 25px;
+  color: var(--lw-blue);
+  text-align: center;
+  cursor: pointer;
+}
+
+main .product .variant-pills input:not(:checked) + label {
+  border-color: var(--lw-muted);
+  color: var(--lw-muted);
+}
+
+main .product .variant-pills input:focus-visible + label {
+  outline: 2px solid #005fcc;
+}
+
+main .product .variant-price {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+main .product .buy-row {
+  margin-top: 20px;
+}
+
+main .product .add-to-cart {
+  display: block;
+  width: calc(100% - 20px);
+  height: 50px;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: var(--lw-blue);
+  font-family: var(--lw-font-ui);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--lw-white);
+  cursor: pointer;
+}
+
+main .product .add-to-cart.unavailable {
+  cursor: not-allowed;
+  opacity: .5;
+}
+
+/* purchase options — the Skio plan picker as rendered on the source */
+main .product .plan-picker {
+  width: 500px;
+  max-width: 100%;
+  margin: 20px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+main .product .plan-group {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0 0 10px;
+  padding: 10px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  font-family: var(--lw-font-body);
+  font-size: 16px;
+  line-height: 18px;
+  color: var(--lw-blue);
+  cursor: pointer;
+}
+
+main .product .plan-group.selected {
+  border-color: var(--lw-blue);
+  background: var(--lw-blue);
+  color: var(--lw-white);
+}
+
+main .product .plan-group input {
+  position: absolute;
+  opacity: 0;
+}
+
+main .product .plan-dot {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+  border: 2px solid currentcolor;
+  border-radius: 50%;
+}
+
+main .product .plan-group.selected .plan-dot {
+  box-shadow: inset 0 0 0 3px var(--lw-blue), inset 0 0 0 10px currentcolor;
+}
+
+main .product .plan-name {
+  flex: 1;
+}
+
+main .product .plan-saving {
+  margin-right: auto;
+}
+
+main .product .plan-frequency {
+  display: none;
+  flex-basis: calc(100% - 30px);
+  margin: 8px 0 0 30px;
+  padding: 10px 15px;
+  border: 1px solid rgb(235 235 235);
+  border-radius: 3px;
+  background: rgb(247 247 247);
+  color: var(--lw-blue);
+}
+
+main .product .plan-group.selected .plan-frequency {
+  display: block;
+}
+
+main .product .plan-manage {
+  margin: 5px 0 0;
+  font-family: var(--lw-font-body);
+  font-size: 13px;
+}
+
+main .product .description {
+  margin: 20px 0 10px;
+}
+
+main .product .description p {
+  font-family: var(--lw-font-body);
+  font-size: 15px;
+  line-height: 21px;
+}
+
+main .product .tabs .accordion-item {
+  margin: 20px 0 10px;
+  border-top: 1px solid var(--lw-blue);
+  border-bottom: 1px solid var(--lw-blue);
+}
+
+main .product .tabs .accordion-item + .accordion-item {
+  margin-top: -10px;
+  border-top: 0;
+}
+
+main .product .tabs .accordion-header {
+  display: flex;
+  align-items: center;
+  padding: 15px 10px;
+  cursor: pointer;
+}
+
+main .product .tabs .icon-leaf,
+main .product .tabs .icon-box {
+  flex: 0 0 20px;
+  width: 20px;
+  height: 16px;
+  margin-right: 15px;
+
+  --icon: url('../../icons/leaf.svg');
+}
+
+main .product .tabs .icon-box {
+  --icon: url('../../icons/box.svg');
+}
+
+main .product .tabs .accordion-title {
+  flex-grow: 1;
+}
+
+main .product .tabs .accordion-title :is(h2, h3, h4, p),
+main .product .tabs .accordion-plus {
+  margin: 0;
+  font-family: var(--lw-font-heading);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 25px;
+}
+
+main .product .tabs .accordion-plus {
+  margin-left: 15px;
+  font-weight: 400;
+  transition: transform .4s cubic-bezier(.46, .01, .32, 1);
+}
+
+main .product .tabs .accordion-item.open .accordion-plus {
+  transform: rotate(45deg);
+}
+
+main .product .tabs .accordion-panel {
+  margin-top: -5px;
+  padding: 0 10px 15px;
+  font-family: var(--lw-font-body);
+  font-size: 15px;
+  line-height: 21px;
+}
+
+@media (width <= 620px) {
+  main > .section.product-container {
+    margin: 0 15px;
+    padding: 15px;
+  }
+
+  main .product .item {
+    display: block;
+  }
+
+  main .product .left {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  main .product .right {
+    width: 100%;
+    padding-left: 0;
+  }
+
+  main .product .description {
+    margin-top: 50px;
+  }
+}

@@ -1,0 +1,118 @@
+/* Little Wolf split hero — the Quiz Kit landing as rendered on the source. */
+
+main .split-hero {
+  display: flex;
+  min-height: 700px;
+  background: rgb(194 235 255);
+}
+
+main .split-hero .split-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: 50%;
+}
+
+main .split-hero .split-copy > div {
+  padding: 50px 50px 60px;
+}
+
+main .split-hero h1 {
+  margin: 0 0 20px;
+  font-family: var(--lw-font-heading);
+  font-size: 60px;
+  font-weight: 900;
+  line-height: 72px;
+}
+
+main .split-hero p {
+  margin: 0 0 20px;
+  font-family: var(--lw-font-ui);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+main .split-hero p.button-wrapper {
+  margin: 10px 0 0;
+}
+
+main .split-hero a.button:any-link {
+  display: inline-block;
+  width: 260px;
+  padding: 20px;
+  border: 3px solid var(--lw-blue);
+  border-radius: 100px;
+  background: var(--lw-blue);
+  font-family: var(--lw-font-heading);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 16.9px;
+  color: var(--lw-white);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+main .split-hero .split-media {
+  width: 50%;
+  line-height: 0;
+}
+
+main .split-hero .split-media > div,
+main .split-hero .split-media picture {
+  display: block;
+  height: 100%;
+}
+
+main .split-hero .split-media img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;
+}
+
+main .split-hero .split-media .mobile {
+  display: none;
+}
+
+@media (width <= 620px) {
+  main .split-hero {
+    flex-direction: column-reverse;
+    min-height: 0;
+  }
+
+  main .split-hero .split-copy,
+  main .split-hero .split-media {
+    width: 100%;
+  }
+
+  main .split-hero .split-copy {
+    justify-content: center;
+    min-height: 486px;
+    text-align: center;
+  }
+
+  main .split-hero .split-copy > div {
+    padding: 50px 20px 60px;
+  }
+
+  main .split-hero h1 {
+    font-size: 25px;
+    line-height: 30px;
+  }
+
+  main .split-hero p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  main .split-hero .split-media .desktop {
+    display: none;
+  }
+
+  main .split-hero .split-media .mobile {
+    display: block;
+  }
+
+  main .split-hero .split-media img {
+    height: 414px;
+  }
+}

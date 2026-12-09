@@ -233,3 +233,265 @@ main > .section.intro a.button:any-link {
     font-size: 16px;
   }
 }
+
+/* page body (static / form pages): the theme's .content.page .rte */
+main > .section.page-body {
+  padding: 30px;
+}
+
+main > .section.page-body > div {
+  max-width: 850px;
+  margin: 0 auto;
+  font-family: var(--lw-font-address);
+  font-size: 15px;
+  line-height: 28px;
+}
+
+main > .section.page-body h1 {
+  margin: 20px 0 10px;
+  font-family: var(--lw-font-display);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 51px;
+  text-align: center;
+}
+
+main > .section.page-body.big-title h1 {
+  font-size: 90px;
+  line-height: 100px;
+}
+
+main > .section.page-body h2 {
+  margin: 20px 0 10px;
+  font-family: var(--lw-font-display);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 40px;
+  text-align: center;
+}
+
+main > .section.page-body h3 {
+  margin: 20px 0 10px;
+  font-family: var(--lw-font-display);
+  font-size: 18.72px;
+  font-weight: 700;
+  line-height: 23px;
+}
+
+main > .section.page-body p,
+main > .section.page-body li {
+  margin: 0 0 20px;
+  font-family: var(--lw-font-body);
+  font-size: 15px;
+  line-height: 28px;
+}
+
+main > .section.page-body.centered p {
+  text-align: center;
+}
+
+main > .section.page-body :is(p, li) a:any-link {
+  overflow-wrap: anywhere;
+}
+
+main > .section.page-body.center-col p:has(> img) {
+  margin: 0;
+  line-height: normal;
+}
+
+/* about page: the theme's empty no-float row and btm-pad helper space the hero image */
+main > .section.page-body.big-title h1 + p:has(img) {
+  margin: 139px 0 75px;
+}
+
+main > .section.page-body img {
+  width: 100%;
+  height: auto;
+}
+
+main > .section.page-body.center-col img {
+  width: auto;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+main > .section.page-body ul {
+  margin: 0 0 20px 20px;
+  list-style: disc;
+}
+
+main > .section.page-body > div:last-child > p:last-child {
+  margin-bottom: 0;
+}
+
+/* the bands below style different sections; their selectors never target the same element */
+/* stylelint-disable no-descending-specificity */
+
+/* blog header band (blog index + articles) */
+main > .section.blog-header {
+  padding: 30px 30px 0;
+}
+
+main > .section.blog-header > div {
+  max-width: 850px;
+  height: 55px;
+  margin: 0 auto;
+}
+
+main > .section.blog-header h2,
+main > .section.blog-header p {
+  display: inline-block;
+  margin: 0 0 15px;
+  font-family: var(--lw-font-heading);
+  font-size: 29px;
+  font-weight: 700;
+  line-height: normal;
+}
+
+main > .section.blog-header a:any-link {
+  text-decoration: none;
+}
+
+main > .section.blog-header p a {
+  display: inline-block;
+  width: 20px;
+  height: 27px;
+  margin-left: 3px;
+  overflow: hidden;
+  font-size: 0;
+}
+
+main > .section.blog-header .icon {
+  width: 20px;
+  height: 20px;
+}
+
+.icon-rss { --icon: url('../icons/rss.svg'); }
+.icon-comment { --icon: url('../icons/comment.svg'); }
+.icon-tag { --icon: url('../icons/tag.svg'); }
+
+/* article (blog post) */
+main > .section.article {
+  padding: 0 30px 30px;
+}
+
+main > .section.article > div {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+main > .section.article h1 {
+  font-family: var(--lw-font-heading);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: normal;
+}
+
+main > .section.article h1 + h3 {
+  margin: 10px 0 0 2px;
+  font-family: var(--lw-font-heading);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+main > .section.article h1 + h3::after {
+  content: '';
+  display: block;
+  width: 70px;
+  height: 3px;
+  margin: 30px 0;
+  background: var(--lw-blue);
+}
+
+main > .section.article p {
+  margin: 0 0 20px;
+  font-family: var(--lw-font-body);
+  font-size: 15px;
+  line-height: 28px;
+}
+
+main > .section.article img {
+  width: 600px;
+  max-width: 100%;
+  height: auto;
+}
+
+main > .section.article p:has(> .icon-tag) {
+  margin: 20px 0 10px;
+  font-family: var(--lw-font-ui);
+  font-size: 15px;
+  line-height: normal;
+}
+
+main > .section.article p:has(> .icon-tag) a:any-link {
+  text-decoration: none;
+}
+
+main > .section.article p:has(> .icon-tag) .icon {
+  width: 22px;
+  height: 22px;
+  margin-right: 2px;
+  vertical-align: middle;
+}
+
+/* older / newer post links: the theme's .pagination row (padding 30px 0 10px) */
+main > .section.article h2 {
+  display: inline-block;
+  margin: 30px 0 10px;
+  font-family: var(--lw-font-heading);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: normal;
+}
+
+main > .section.article h2 a:any-link {
+  text-decoration: none;
+}
+
+main > .section.article h2.divider {
+  padding: 0 6px 0 8px;
+}
+
+main > .section.collection.empty {
+  margin: 0 30px;
+  padding: 30px;
+  text-align: center;
+}
+
+@media (width <= 960px) {
+  main > .section.article h1 {
+    font-size: 32px;
+  }
+}
+
+@media (width <= 620px) {
+  main > .section.page-body,
+  main > .section.blog-header {
+    padding: 15px 15px 0;
+  }
+
+  main > .section.page-body {
+    padding-bottom: 15px;
+  }
+
+  main > .section.page-body h1 {
+    font-size: 30px;
+    line-height: 38px;
+  }
+
+  main > .section.page-body.big-title h1 {
+    font-size: 48px;
+    line-height: 58px;
+  }
+
+  main > .section.page-body.big-title h1 + p:has(img) {
+    margin: 50px 0;
+  }
+
+  main > .section.article {
+    padding: 0 15px 15px;
+  }
+}
+
+/* stylelint-enable no-descending-specificity */

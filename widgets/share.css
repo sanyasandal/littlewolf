@@ -1,0 +1,25 @@
+.share .share-links {
+  height: 56px;
+  margin: 35px 0 0;
+}
+
+.share .share-link {
+  display: inline-block;
+  width: 36px;
+  height: 36px;
+  margin: 0 5px 0 0;
+  padding: 7px 0 0;
+  border-radius: 50%;
+  color: var(--lw-white);
+  text-align: center;
+  vertical-align: top;
+}
+
+.share .share-link.facebook { background: rgb(59 89 152); }
+.share .share-link.twitter { background: rgb(64 153 255); }
+
+.share .share-link .icon {
+  width: 28px;
+  height: 28px;
+  vertical-align: top;
+}
