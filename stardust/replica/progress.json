@@ -1,0 +1,32 @@
+{
+  "_provenance": { "writtenBy": "stardust:replica", "writtenAt": "2026-12-09T10:10:00Z", "track": "first-page" },
+  "types": {
+    "home": {
+      "archetype": "index",
+      "url": "https://littlewolf.coffee/",
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "css": ["stardust/prototypes/shared.css", "stardust/prototypes/index-proposed.css"],
+      "iterations": { "1440": 3, "360": 4 },
+      "gate": {
+        "1440": { "pixelPct": 0.84, "heightDelta": 0, "contentDiff": { "red": 0, "nothingLost": 0, "accepted": 12 }, "visualDiff": "2 advisory, justified (CONTENT GAP = source empty slide headings + Slick clones; FLUSH-LEFT = source clone at x -1360)", "chromeParity": "✓ (explicit regions .header/.footer — the live site has no <header>/<footer> element)", "chromeCrop": { "header": 0.32, "footer": 0.10 }, "clipped": 0, "overflow": "ok", "evidence": "stardust/replica/gates/index-1440/verdict-iter3.json" },
+        "360": { "pixelPct": 0.49, "heightDelta": 0, "contentDiff": { "red": 0, "nothingLost": 0, "accepted": 12 }, "visualDiff": "2 advisory, justified (as 1440)", "chromeParity": "✓ (explicit regions)", "chromeCrop": { "header": 0.02, "footer": 0.43 }, "clipped": 0, "overflow": "ok", "evidence": "stardust/replica/gates/index-360/verdict-iter3.json + iter4 pixel round" },
+        "capProbe": { "width": 2560, "verdict": "PASS", "rows": "5/5", "evidence": "stardust/replica/gates/index-2560/cap-iter.json" },
+        "prototypeRow": { "1440": 8.4, "360": 5.39, "evidence": "stardust/first-page/gates/prototypes-<w>/summary.json" }
+      },
+      "residuals": [
+        "360 used a 4th round (iter4) for a chrome-parity fix in the footer bottom row (flex column alignment); logged, not a pixel iteration.",
+        "gate-all prototype rows read 8.4% / 5.39%: the build autoplayed to slide 2 during gate-all's longer settle pass (the live stayed on slide 1); the timer-frozen gate.sh rounds measure slide 1 at 0.84% / 0.49%."
+      ],
+      "captureState": [
+        { "what": "hero slideshow", "freeze": "slide 1 at rest for the capture", "restoreAtDelivery": "autoplay every 5 s, slide transition 1200 ms, pause on hover/focus, arrows + dots (Slick config: data-autoplay true, data-speed 5, use-fade false)" },
+        { "what": "Google map", "freeze": "none — live Maps JS on both sides", "restoreAtDelivery": "Maps JS with the site's key + mapId 1814adab743a69f2, zoom 15, geocoded marker; the key must allow the EDS hosts" }
+      ],
+      "fonts": { "rehosted": ["Cardo 700", "Poppins 400/700", "Work Sans 400"], "notRehosted": ["Maison Regular (licensed body default; no visible text uses it on home)", "fortescue-bold (logo is an image)"], "icons": "FontColors theme glyphs exported to SVG (assets/icons)" },
+      "motion": {
+        "observed": ["header .scrolled (> top-banner height) / .solid (+50px) with 350ms opacity/left/right/width/background transitions", "slideshow transform 1200ms via arrows/dots/autoplay", "side-nav drawer: body.browsing pushes .header/.main 400px, 450ms"],
+        "implemented": ["header scroll morph", "slideshow (autoplay 5 s, pauseOnHover/Focus, arrows, dots)", "side-nav push drawer"],
+        "dead": ["logo h1 font-size transition (the logo is an image; the text size never paints)", "slick-active / slick-current class bookkeeping (build uses aria-selected)"]
+      }
+    }
+  }
+}

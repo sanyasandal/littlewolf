@@ -1,0 +1,242 @@
+measure  https://littlewolf.coffee/
+  widths 1440, 360 · 39 selector(s) · 24 props · first match
+
+@ 1440px
+  root  scrollWidth  1440  viewport 1440  scrollHeight   3468
+  body
+       x     0  y      0  w  1440  h  3468  vis  "Skip to content Coffee Merch Subscripti…"
+      display: flex; width: 1440px; height: 3468px; maxWidth: 2000px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  #delivery-topbar
+       x     0  y      0  w  1440  h     0  vis  ""
+      display: block; width: 1440px; height: 0px; backgroundColor: rgb(69, 139, 0); color: rgb(255, 255, 255); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: center; 
+  .header
+       x     0  y      0  w  1440  h   165  vis  "coffee merch subscriptions faq wholesal…"
+      display: block; position: relative; width: 1440px; height: 165px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .header .top-banner
+       x     0  y      0  w  1440  h    24  vis  ""
+      display: block; position: relative; width: 1440px; height: 24px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: center; 
+  .header .relative .bar
+       x     0  y     24  w  1440  h    83  vis  ""
+      display: block; position: relative; width: 1440px; height: 83px; padding: 17px 30px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .header .relative .bar .logo img
+       x   570  y     41  w   300  h    49  vis  ""  img 300×49 …/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png
+      display: block; width: 300px; height: 49px; maxWidth: 100%; color: rgb(24, 143, 251); fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 40px; fontWeight: 700; lineHeight: 40px; textAlign: center; 
+  .header .relative .bar .right a [1 of 3]
+       x  1311  y     39  w    30  h    30  vis  ""
+      display: block; width: 30px; height: 30px;  0px 0px 10px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: 0px; textAlign: right; 
+  .main-nav
+       x     0  y    107  w  1440  h    58  vis  "coffee merch subscriptions faq wholesal…"
+      display: block; position: relative; width: 1440px; height: 58px;  30px 10px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: center; 
+  .main-nav li a [1 of 8]
+       x   314  y    115  w    83  h    40  vis  "coffee"
+      display: inline-block; width: 82.625px; height: 40px; padding: 10px; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 18px; fontWeight: 400; lineHeight: 20px; letterSpacing: 1px; textTransform: lowercase; textAlign: center; 
+  .slideshow
+       x     0  y    195  w  1440  h   400  vis  "Previous Shop Merch Good Coffee & Compa…"
+      display: block; width: 1440px; height: 400px; margin: 30px 0px 0px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .slideshow .slick-current .slideshow-image
+       x     0  y    195  w  1440  h   400  vis  "Shop Coffee"
+      display: block; width: 1440px; height: 400px; backgroundImage: image-set(url(…/81148802_3419679761392252_8717916766220582912_n_1512x.jpg) 1dppx, url(…/81148802_3419679761392252_8717916766220582912_n_1512x@2x.jpg) 2dppx, url(…/81148802_3419679761392252_8717916766220582912_n_1512x@3x.jpg) 3dppx, url(…/81148802_3419679761392252_8717916766220582912_n.jpg) 4dppx); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: left; 
+  .slideshow .slick-current h1
+       x    80  y    365  w  1280  h     0  vis  ""
+      display: block; width: 1280px; height: 0px;  0px 10px; color: rgb(244, 242, 241); fontFamily: Cardo, serif; fontSize: 65px; fontWeight: 700; lineHeight: 66px; textAlign: left; 
+  .slick-dots
+       x     0  y    540  w  1440  h    25  vis  "123"
+      display: block; position: absolute; width: 1440px; height: 25px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: center; 
+  .slick-dots li button [1 of 3]
+       x   678  y    540  w    28  h    22  vis  "1"
+      display: inline-block; width: 28px; height: 22px;  4px; color: rgb(244, 242, 241); fontFamily: "Maison Regular", sans-serif; fontSize: 0px; fontWeight: 400; lineHeight: normal; textAlign: center; 
+  .slick-prev
+       x    20  y    375  w    40  h    40  vis  "Previous"
+      display: block; position: absolute; width: 40px; height: 40px; color: rgba(0, 0, 0, 0); fontFamily: "Maison Regular", sans-serif; fontSize: 0px; fontWeight: 400; lineHeight: 40px; textAlign: center; border: 0px none rgba(0, 0, 0, 0); 
+  .rich-text
+       x    30  y    595  w  1380  h   239  vis  "We source the highest quality coffee an…"
+      display: block; width: 1380px; height: 239px;  30px; padding: 30px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .rich-text .rte p
+       x   395  y    655  w   650  h    56  vis  "We source the highest quality coffee an…"
+      display: block; width: 650px; height: 56px;  0px 20px; color: rgb(24, 143, 251); fontFamily: Cardo, serif; fontSize: 20px; fontWeight: 400; lineHeight: 28px; textAlign: center; 
+  .rich-text .btn
+       x   667  y    731  w   107  h    43  vis  "About Us"
+      display: inline-block; width: 106.875px; height: 43px; padding: 8px 18px; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: center; border: 2px solid rgb(24, 143, 251); 
+  .featured-products
+       x    30  y    834  w  1380  h  1860  vis  "Coffee Shop now Subscribe Shop now Merc…"
+      display: block; width: 1380px; height: 1860px;  30px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .featured-product [1 of 3]
+       x    30  y    834  w  1380  h   600  vis  "Coffee Shop now"
+      display: block; position: relative; width: 1380px; height: 600px;  0px 30px; padding: 30px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .featured-product .image [1 of 3]
+       x    60  y    864  w  1320  h   540  vis  ""
+      display: block; width: 1320px; height: 540px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .featured-product .picture [1 of 3]
+       x   610  y    864  w   660  h   540  vis  ""
+      display: block; width: 660px; height: 540px; backgroundImage: image-set(url(…/dive_wolf_660x660.png) 1dppx, url(…/dive_wolf_660x660@2x.png) 2dppx, url(…/dive_wolf_660x660@3x.png) 3dppx, url(…/dive_wolf.png) 4dppx); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .featured-product .title [1 of 6]
+       x   250  y   1049  w   500  h    66  vis  "Coffee"
+      display: block; width: 500px; height: 66px; color: rgb(24, 143, 251); fontFamily: Cardo, serif; fontSize: 65px; fontWeight: 700; lineHeight: 66px; textAlign: left; 
+  .featured-product .btn.shape [1 of 3]
+       x   250  y   1145  w    70  h    70  vis  "Shop now"
+      display: table; width: 70px; height: 70px; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 500; lineHeight: 20px; textAlign: center; borderRadius: 50%; border: 2px solid rgb(24, 143, 251); 
+  .map
+       x    30  y   2724  w  1380  h   545  vis  "Keyboard shortcuts Map data ©2026 Googl…"
+      display: block; position: relative; width: 1380px; height: 545px; margin: 30px 30px 0px; padding: 30px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .map .info
+       x    90  y   2814  w   300  h   365  vis  "Our Cafe and Roastery 129 High Street I…"
+      display: block; position: relative; width: 300px; height: 365px; maxWidth: 300px; margin: 60px 30px; padding: 30px; backgroundColor: rgba(255, 255, 255, 0.85); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .map .info h1
+       x   120  y   2844  w   240  h   110  vis  "Our Cafe and Roastery"
+      display: block; width: 240px; height: 110px; color: rgb(24, 143, 251); fontFamily: Cardo, serif; fontSize: 40px; fontWeight: 700; lineHeight: normal; textAlign: start; 
+  .map .info p [1 of 5]
+       x   120  y   2964  w   240  h    25  vis  "129 High Street"
+      display: block; width: 240px; height: 25px; margin: 10px 0px 0px; color: rgb(24, 143, 251); fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 25px; textAlign: start; 
+  .map .info .btn
+       x   120  y   3109  w    71  h    40  vis  "Visit"
+      display: inline-block; width: 70.8125px; height: 40px; padding: 8px 18px; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 20px; textAlign: center; border: 2px solid rgb(24, 143, 251); 
+  .footer
+       x    30  y   3269  w  1380  h   199  vis  "Let's Talk! Wholesale Inquiry Contact U…"
+      display: block; width: 1380px; height: 199px; maxWidth: 1940px;  30px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .footer .top
+       x    30  y   3269  w  1380  h   151  vis  "Let's Talk! Wholesale Inquiry Contact U…"
+      display: block; width: 1380px; height: 151px; padding: 30px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .footer .col [1 of 3]
+       x    60  y   3299  w   440  h    91  vis  "Let's Talk! Wholesale Inquiry Contact Us"
+      display: block; width: 439.953px; height: 91px;  20px 0px 0px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .footer h1 [1 of 3]
+       x    60  y   3299  w   420  h    20  vis  "Let's Talk!"
+      display: block; width: 419.953px; height: 20px;  0px 15px; color: rgb(179, 179, 179); fontFamily: Cardo, serif; fontSize: 15px; fontWeight: 700; lineHeight: normal; textAlign: start; 
+  .footer li a [1 of 2]
+       x    60  y   3335  w   133  h    21  vis  "Wholesale Inquiry"
+      display: inline; width: auto; height: auto; color: rgb(179, 179, 179); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 24px; textAlign: start; 
+  .footer .connect a [1 of 3]
+       x   652  y   3352  w    34  h    21  vis  ""
+      display: inline; width: auto; height: auto;  0px 0px 5px; color: rgb(179, 179, 179); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 24px; textAlign: center; 
+  .footer input.text
+       x   940  y   3334  w   287  h    34  vis  ""
+      display: inline-block; width: 286.688px; height: 34px; padding: 6px 10px 5px; backgroundColor: rgb(255, 255, 255); color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .footer input.btn
+       x  1232  y   3334  w    58  h    35  vis  ""
+      display: inline-block; width: 58.3125px; height: 35px;  10px 0px 5px; padding: 6px 11px 5px; color: rgb(179, 179, 179); fontFamily: Poppins, sans-serif; fontSize: 17px; fontWeight: 700; lineHeight: 20px; textAlign: center; border: 2px solid rgb(179, 179, 179); 
+  .footer .bottom
+       x    30  y   3420  w  1380  h    48  vis  "© Copyright 2026, Little Wolf Coffee. P…"
+      display: flex; width: 1380px; height: 48px; padding: 15px 30px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .footer .bottom .text [1 of 2]
+       x    60  y   3435  w   715  h    18  vis  "© Copyright 2026, Little Wolf Coffee."
+      display: block; width: 715.234px; height: 18px; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 14px; fontWeight: 400; lineHeight: 18px; textAlign: left; 
+
+@ 360px
+  root  scrollWidth   360  viewport 360  scrollHeight   3820
+  body
+       x     0  y      0  w   360  h  3820  vis  "Skip to content Coffee Merch Subscripti…"
+      display: flex; width: 360px; height: 3819.62px; maxWidth: 2000px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  #delivery-topbar
+       x     0  y      0  w   360  h     0  vis  ""
+      display: block; width: 360px; height: 0px; backgroundColor: rgb(69, 139, 0); color: rgb(255, 255, 255); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: center; 
+  .header
+       x     0  y      0  w   360  h    90  vis  ""
+      display: block; position: relative; width: 360px; height: 90.3281px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .header .top-banner
+       x     0  y      0  w   360  h    24  vis  ""
+      display: block; position: relative; width: 360px; height: 24px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: center; 
+  .header .relative .bar
+       x     0  y     24  w   360  h    66  vis  ""
+      display: block; position: relative; width: 360px; height: 66.3281px; padding: 17px 15px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .header .relative .bar .logo img
+       x    81  y     41  w   198  h    32  vis  ""  img 300×49 …/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png
+      display: block; width: 198px; height: 32.3281px; maxWidth: 100%; color: rgb(24, 143, 251); fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 30px; fontWeight: 700; lineHeight: 30px; textAlign: center; 
+  .header .relative .bar .right a [1 of 3]
+       x     0  y      0  w     0  h     0  hid  ""
+      display: none; width: auto; height: auto;  0px 0px 10px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: 0px; textAlign: right; 
+  .main-nav
+       x     0  y      0  w     0  h     0  hid  ".header .nav ul li a { text-transform: …"
+      display: none; position: relative; width: auto; height: auto;  30px 10px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: center; 
+  .main-nav li a [1 of 8]
+       x     0  y      0  w     0  h     0  hid  "Coffee"
+      display: inline-block; width: auto; height: auto; padding: 10px; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 18px; fontWeight: 400; lineHeight: 20px; letterSpacing: 1px; textTransform: lowercase; textAlign: center; 
+  .slideshow
+       x     0  y    105  w   360  h   330  vis  "Previous Shop Merch Good Coffee & Compa…"
+      display: block; width: 360px; height: 330px; margin: 15px 0px 0px; padding: 15px 0px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .slideshow .slick-current .slideshow-image
+       x     0  y    120  w   360  h   300  vis  "Shop Coffee"
+      display: block; width: 360px; height: 300px; backgroundImage: image-set(url(…/81148802_3419679761392252_8717916766220582912_n_375x.jpg) 1dppx, url(…/81148802_3419679761392252_8717916766220582912_n_375x@2x.jpg) 2dppx, url(…/81148802_3419679761392252_8717916766220582912_n_375x@3x.jpg) 3dppx, url(…/81148802_3419679761392252_8717916766220582912_n.jpg) 4dppx); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: left; 
+  .slideshow .slick-current h1
+       x    30  y    240  w   300  h     0  vis  ""
+      display: block; width: 300px; height: 0px;  0px 10px; color: rgb(244, 242, 241); fontFamily: Cardo, serif; fontSize: 35px; fontWeight: 700; lineHeight: 40px; textAlign: left; 
+  .slick-dots
+       x     0  y    385  w   360  h    25  vis  "123"
+      display: block; position: absolute; width: 360px; height: 25px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: center; 
+  .slick-dots li button [1 of 3]
+       x   138  y    385  w    28  h    22  vis  "1"
+      display: inline-block; width: 28px; height: 22px;  4px; color: rgb(244, 242, 241); fontFamily: "Maison Regular", sans-serif; fontSize: 0px; fontWeight: 400; lineHeight: normal; textAlign: center; 
+  .slick-prev
+       x     0  y    250  w    40  h    40  vis  "Previous"
+      display: block; position: absolute; width: 40px; height: 40px; color: rgba(0, 0, 0, 0); fontFamily: "Maison Regular", sans-serif; fontSize: 0px; fontWeight: 400; lineHeight: 40px; textAlign: center; border: 0px none rgba(0, 0, 0, 0); 
+  .rich-text
+       x    15  y    435  w   330  h   265  vis  "We source the highest quality coffee an…"
+      display: block; width: 330px; height: 265px;  15px; padding: 15px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .rich-text .rte p
+       x    30  y    480  w   300  h   112  vis  "We source the highest quality coffee an…"
+      display: block; width: 300px; height: 112px;  0px 20px; color: rgb(24, 143, 251); fontFamily: Cardo, serif; fontSize: 16px; fontWeight: 400; lineHeight: 28px; textAlign: center; 
+  .rich-text .btn
+       x   127  y    612  w   107  h    43  vis  "About Us"
+      display: inline-block; width: 106.875px; height: 43px; padding: 8px 18px; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: center; border: 2px solid rgb(24, 143, 251); 
+  .featured-products
+       x    15  y    700  w   330  h  1916  vis  "Coffee Shop now Subscribe Shop now Merc…"
+      display: block; width: 330px; height: 1916.3px;  15px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .featured-product [1 of 3]
+       x    15  y    700  w   330  h   597  vis  "Coffee Shop now"
+      display: block; position: relative; width: 330px; height: 597.484px;  0px 20px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .featured-product .image [1 of 3]
+       x    15  y    700  w   330  h   386  vis  ""
+      display: block; width: 330px; height: 386.484px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .featured-product .picture [1 of 3]
+       x    15  y    700  w   330  h   386  vis  ""
+      display: block; width: 330px; height: 386.484px; backgroundImage: image-set(url(…/dive_wolf_375x.png) 1dppx, url(…/dive_wolf_375x@2x.png) 2dppx, url(…/dive_wolf_375x@3x.png) 3dppx, url(…/dive_wolf.png) 4dppx); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .featured-product .title [1 of 6]
+       x     0  y      0  w     0  h     0  hid  "Coffee"
+      display: none; width: auto; height: auto; color: rgb(24, 143, 251); fontFamily: Cardo, serif; fontSize: 36px; fontWeight: 700; lineHeight: 40px; textAlign: center; 
+  .featured-product .btn.shape [1 of 3]
+       x   145  y   1205  w    70  h    70  vis  "Shop now"
+      display: table; width: 70px; height: 70px; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 500; lineHeight: 20px; textAlign: center; borderRadius: 50%; border: 2px solid rgb(24, 143, 251); 
+  .map
+       x    15  y   2632  w   330  h   678  vis  "Map Data Terms Report a map error Our C…"
+      display: block; position: relative; width: 330px; height: 678px; margin: 15px 15px 0px; padding: 15px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .map .info
+       x    30  y   2962  w   300  h   333  vis  "Our Cafe and Roastery 129 High Street I…"
+      display: block; position: relative; width: 300px; height: 333px;  0px 15px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: center; 
+  .map .info h1
+       x    30  y   2962  w   300  h    88  vis  "Our Cafe and Roastery"
+      display: block; width: 300px; height: 88px; color: rgb(24, 143, 251); fontFamily: Cardo, serif; fontSize: 32px; fontWeight: 700; lineHeight: normal; textAlign: center; 
+  .map .info p [1 of 5]
+       x    30  y   3060  w   300  h    32  vis  "129 High Street"
+      display: block; width: 300px; height: 32px; margin: 10px 0px 0px; color: rgb(24, 143, 251); fontFamily: "Work Sans", sans-serif; fontSize: 22px; fontWeight: 400; lineHeight: 32px; textAlign: center; 
+  .map .info .btn
+       x   145  y   3240  w    71  h    40  vis  "Visit"
+      display: inline-block; width: 70.8125px; height: 40px; padding: 8px 18px; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 20px; textAlign: center; border: 2px solid rgb(24, 143, 251); 
+  .footer
+       x     0  y   3325  w   360  h   495  vis  "Let's Talk! Wholesale Inquiry Contact U…"
+      display: block; width: 360px; height: 495px; maxWidth: 1940px; margin: 15px 0px 0px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .footer .top
+       x     0  y   3325  w   360  h   425  vis  "Let's Talk! Wholesale Inquiry Contact U…"
+      display: block; width: 360px; height: 425px; padding: 60px 30px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .footer .col [1 of 3]
+       x    30  y   3385  w   300  h    99  vis  "Let's Talk! Wholesale Inquiry Contact Us"
+      display: block; width: 300px; height: 99px;  0px 30px; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .footer h1 [1 of 3]
+       x    30  y   3385  w   300  h    20  vis  "Let's Talk!"
+      display: block; width: 300px; height: 20px;  0px 15px; color: rgb(179, 179, 179); fontFamily: Cardo, serif; fontSize: 15px; fontWeight: 700; lineHeight: normal; textAlign: start; 
+  .footer li a [1 of 2]
+       x    30  y   3421  w   133  h    21  vis  "Wholesale Inquiry"
+      display: inline; width: auto; height: auto; color: rgb(179, 179, 179); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 24px; textAlign: start; 
+  .footer .connect a [1 of 3]
+       x   117  y   3567  w    34  h    21  vis  ""
+      display: inline; width: auto; height: auto;  5px 0px 0px; color: rgb(179, 179, 179); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 24px; textAlign: center; 
+  .footer input.text
+       x    30  y   3655  w   227  h    34  vis  ""
+      display: inline-block; width: 226.688px; height: 34px; padding: 6px 10px 5px; backgroundColor: rgb(255, 255, 255); color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .footer input.btn
+       x   262  y   3655  w    58  h    35  vis  ""
+      display: inline-block; width: 58.3125px; height: 35px;  10px 0px 5px; padding: 6px 11px 5px; color: rgb(179, 179, 179); fontFamily: Poppins, sans-serif; fontSize: 17px; fontWeight: 700; lineHeight: 20px; textAlign: center; border: 2px solid rgb(179, 179, 179); 
+  .footer .bottom
+       x     0  y   3750  w   360  h    70  vis  "© Copyright 2026, Little Wolf Coffee. P…"
+      display: flex; width: 360px; height: 70px; padding: 15px; backgroundColor: rgb(244, 242, 241); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; 
+  .footer .bottom .text [1 of 2]
+       x    15  y   3765  w   330  h    18  vis  "© Copyright 2026, Little Wolf Coffee."
+      display: block; width: 330px; height: 18px; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 14px; fontWeight: 400; lineHeight: 18px; textAlign: left; 

@@ -1,0 +1,835 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-09T09:41:53.505Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "products-little-wolf-baseball-hat",
+  "url": "https://littlewolf.coffee/products/little-wolf-baseball-hat",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-09T09:41:53.505Z",
+  "finalUrl": "https://littlewolf.coffee/products/little-wolf-baseball-hat",
+  "title": "Little Wolf Baseball Hat – Little Wolf Coffee",
+  "description": "Get ready for the Summer with our logo Little Wolf baseball hat. Made up in a soft, supremely comfortable, \"dad hat\" shape and sewn up in a washed blue, grey or forest green fabric you'll be wearing this one for years to come.   Finished with a one-size-fits-all adjustment strap and brass buckle.   ",
+  "og": {
+    "title": "Little Wolf Baseball Hat",
+    "description": "Get ready for the Summer with our logo Little Wolf baseball hat. Made up in a soft, supremely comfortable, \"dad hat\" shape and sewn up in a washed blue, grey or forest green fabric you'll be wearing this one for years to come.   Finished with a one-size-fits-all adjustment strap and brass buckle.   ",
+    "image": "http://littlewolf.coffee/cdn/shop/files/NavyHat.png?v=1765370878",
+    "type": "product"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Little Wolf Baseball Hat"
+    },
+    {
+      "tag": "h2",
+      "text": "$22.00"
+    },
+    {
+      "tag": "h3",
+      "text": "Farm Info"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h3",
+      "text": "Shipping and Fulfilment"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h2",
+      "text": "You may also like"
+    },
+    {
+      "tag": "h1",
+      "text": "Let's Talk!"
+    },
+    {
+      "tag": "h1",
+      "text": "Connect with us"
+    },
+    {
+      "tag": "h1",
+      "text": "Sign up to our mailing list"
+    }
+  ],
+  "body": [
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Sign in",
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Get ready for the Summer with our logo Little Wolf baseball hat. Made up in a soft, supremely comfortable, \"dad hat\" shape and sewn up in a washed blue, grey or forest green fabric you'll be wearing this one for years to come.",
+    "Finished with a one-size-fits-all adjustment strap and brass buckle.",
+    "Wholesale Inquiry",
+    "Contact Us"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Sign in",
+      "href": "/a/account/login"
+    },
+    {
+      "label": "0",
+      "href": "/cart"
+    },
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Add to cart",
+      "href": null
+    },
+    {
+      "label": "From $25.50 Little Wolf Pocket Tee Little Wolf Coffee",
+      "href": "/products/little-wolf-pocket-tee?pr_prod_strat=jac&pr_rec_id=2af7c6d1f&pr_rec_pid=9426810051&pr_ref_pid=1648207003694&pr_request_id=083ade92-f669-4617-a6d7-4c8e7bafc42f-1796809307&pr_seq=uniform"
+    },
+    {
+      "label": "$17.50 Little Wolf Toddler Shirt Little Wolf Coffee",
+      "href": "/products/little-wolf-toddler-shirt-1?pr_prod_strat=e5_desc&pr_rec_id=2af7c6d1f&pr_rec_pid=4380894199854&pr_ref_pid=1648207003694&pr_request_id=083ade92-f669-4617-a6d7-4c8e7bafc42f-1796809307&pr_seq=uniform"
+    },
+    {
+      "label": "From $57.50 Logo Hoodie Little Wolf Coffee",
+      "href": "/products/little-wolf-logo-hoodie?pr_prod_strat=jac&pr_rec_id=2af7c6d1f&pr_rec_pid=9426810883&pr_ref_pid=1648207003694&pr_request_id=083ade92-f669-4617-a6d7-4c8e7bafc42f-1796809307&pr_seq=uniform"
+    },
+    {
+      "label": "$17.50 Little Wolf Children's Shirt Little Wolf Coffee",
+      "href": "/products/little-wolf-toddler-shirt?pr_prod_strat=e5_desc&pr_rec_id=2af7c6d1f&pr_rec_pid=4378254016558&pr_ref_pid=1648207003694&pr_request_id=083ade92-f669-4617-a6d7-4c8e7bafc42f-1796809307&pr_seq=uniform"
+    },
+    {
+      "label": "Wholesale Inquiry",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/pages/contact"
+    },
+    {
+      "label": "Little Wolf Coffee",
+      "href": "/"
+    },
+    {
+      "label": "Powered by Shopify",
+      "href": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+    }
+  ],
+  "links": [
+    "https://littlewolf.coffee/products/little-wolf-baseball-hat#MainContent",
+    "https://littlewolf.coffee/collections/coffee",
+    "https://littlewolf.coffee/pages/merch",
+    "https://littlewolf.coffee/pages/subscriptions-1",
+    "https://littlewolf.coffee/pages/faq",
+    "https://littlewolf.coffee/pages/wholesale",
+    "https://littlewolf.coffee/pages/careers",
+    "https://littlewolf.coffee/pages/cafe",
+    "https://littlewolf.coffee/pages/about-us",
+    "https://littlewolf.coffee/a/account/login",
+    "https://www.facebook.com/LittleWolfCoffee/",
+    "https://www.twitter.com/lilwolfcoffee",
+    "https://instagram.com/lilwolfcoffee",
+    "https://apps.apple.com/us/app/id1287514760",
+    "https://littlewolf.coffee/search",
+    "https://littlewolf.coffee/cart",
+    "https://littlewolf.coffee/",
+    "https://littlewolf.coffee/products/little-wolf-baseball-hat#",
+    "https://littlewolf.coffee/cdn/shop/files/NavyHat_1024x1024.png?v=1765370878",
+    "https://littlewolf.coffee/cdn/shop/files/NavyHatRear_1024x1024.png?v=1765370878",
+    "https://littlewolf.coffee/cdn/shop/files/GrayHat_1024x1024.png?v=1765370878",
+    "https://littlewolf.coffee/cdn/shop/files/RedHat_1024x1024.png?v=1765370878",
+    "https://littlewolf.coffee/cdn/shop/files/YellowHat_1024x1024.png?v=1765370878",
+    "https://littlewolf.coffee/cdn/shop/files/BrightRedHat_1024x1024.png?v=1765370878",
+    "https://littlewolf.coffee/products/little-wolf-baseball-hat",
+    "https://littlewolf.coffee/products/little-wolf-pocket-tee?pr_prod_strat=jac&pr_rec_id=2af7c6d1f&pr_rec_pid=9426810051&pr_ref_pid=1648207003694&pr_request_id=083ade92-f669-4617-a6d7-4c8e7bafc42f-1796809307&pr_seq=uniform",
+    "https://littlewolf.coffee/products/little-wolf-toddler-shirt-1?pr_prod_strat=e5_desc&pr_rec_id=2af7c6d1f&pr_rec_pid=4380894199854&pr_ref_pid=1648207003694&pr_request_id=083ade92-f669-4617-a6d7-4c8e7bafc42f-1796809307&pr_seq=uniform",
+    "https://littlewolf.coffee/products/little-wolf-logo-hoodie?pr_prod_strat=jac&pr_rec_id=2af7c6d1f&pr_rec_pid=9426810883&pr_ref_pid=1648207003694&pr_request_id=083ade92-f669-4617-a6d7-4c8e7bafc42f-1796809307&pr_seq=uniform",
+    "https://littlewolf.coffee/products/little-wolf-toddler-shirt?pr_prod_strat=e5_desc&pr_rec_id=2af7c6d1f&pr_rec_pid=4378254016558&pr_ref_pid=1648207003694&pr_request_id=083ade92-f669-4617-a6d7-4c8e7bafc42f-1796809307&pr_seq=uniform",
+    "https://littlewolf.coffee/pages/contact",
+    "https://www.shopify.com/?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/NavyHat_720x720.png?v=1765370878",
+        "alt": "Little Wolf Baseball Hat",
+        "w": 520,
+        "h": 720
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/NavyHat_360x360.png?v=1765370878",
+        "alt": "Little Wolf Baseball Hat",
+        "w": 173,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/NavyHatRear_360x360.png?v=1765370878",
+        "alt": "Little Wolf Baseball Hat",
+        "w": 173,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/GrayHat_360x360.png?v=1765370878",
+        "alt": "Little Wolf Baseball Hat",
+        "w": 173,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/RedHat_360x360.png?v=1765370878",
+        "alt": "Little Wolf Baseball Hat",
+        "w": 173,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/YellowHat_360x360.png?v=1765370878",
+        "alt": "Little Wolf Baseball Hat",
+        "w": 173,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/BrightRedHat_360x360.png?v=1765370878",
+        "alt": "Little Wolf Baseball Hat",
+        "w": 173,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/newbluepockettee_1512x.png?v=1638905363",
+        "alt": "Little Wolf Pocket Tee",
+        "w": 1269,
+        "h": 1904
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_1512x.png?v=1575748716",
+        "alt": "Little Wolf Toddler Shirt",
+        "w": 1269,
+        "h": 1904
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_1512x.png?v=1763478720",
+        "alt": "Logo Hoodie",
+        "w": 1066,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_1512x.png?v=1575563574",
+        "alt": "Little Wolf Children's Shirt",
+        "w": 1269,
+        "h": 1904
+      }
+    ],
+    "allImgCount": 18,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 9,
+    "mainTextLen": 29082,
+    "realImageCount": 13,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "ro.boldapps.net",
+        "path": "/api_public/checkout_processing",
+        "query": [
+          "_",
+          "shop_url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ro.boldapps.net/api_public/checkout_processing",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/little-wolf-baseball-hat.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 1413,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/products/little-wolf-baseball-hat.js",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/api/collect",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/api/collect",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/recommendations/products",
+        "query": [
+          "limit",
+          "product_id",
+          "section_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 1158,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/recommendations/products",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/logs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 3,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/logs",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/metrics",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 5,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/monorail/unstable/produce_batch",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 8,
+        "example": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "chimpstatic.com",
+        "path": "/pixel/v1/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/xml",
+        "status": 201,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://chimpstatic.com/pixel/v1/track",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.skio.com",
+        "path": "/storefront-http/get-skio-info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 16,
+        "hits": 1,
+        "example": "https://api.skio.com/storefront-http/get-skio-info",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_remote_ip.json",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 63,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_remote_ip.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_geolocation_info.json",
+        "query": [
+          "product_id",
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 81,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_geolocation_info.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/browsing_context_suggestions.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/browsing_context_suggestions.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/view.json",
+        "query": [
+          "country_code",
+          "product_id",
+          "province",
+          "routes",
+          "shop",
+          "shop_locale",
+          "variant_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1344,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/view.json",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn.shopify.com",
+        "count": 21
+      },
+      {
+        "host": "mcjs.prd.a.intuit.com",
+        "count": 10
+      },
+      {
+        "host": "static.klaviyo.com",
+        "count": 8
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 3
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "code.jquery.com",
+        "count": 1
+      },
+      {
+        "host": "ro.boldapps.net",
+        "count": 1
+      },
+      {
+        "host": "cdn.skio.com",
+        "count": 1
+      },
+      {
+        "host": "shop.app",
+        "count": 1
+      },
+      {
+        "host": "chimpstatic.com",
+        "count": 1
+      },
+      {
+        "host": "shopify.covet.pics",
+        "count": 1
+      },
+      {
+        "host": "formbuilder.hulkapps.com",
+        "count": 1
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      },
+      {
+        "host": "www.powr.io",
+        "count": 1
+      },
+      {
+        "host": "pc-quiz.s3.us-east-2.amazonaws.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "apple-pay-shop-capabilities",
+        "type": "application/json",
+        "bytes": 525,
+        "topLevelKeys": [
+          "shopId",
+          "countryCode",
+          "currencyCode",
+          "merchantCapabilities",
+          "merchantId",
+          "merchantName",
+          "requiredBillingContactFields",
+          "requiredShippingContactFields",
+          "shippingType",
+          "supportedNetworks",
+          "total",
+          "shopifyPaymentsEnabled"
+        ]
+      },
+      {
+        "id": "shopify-features",
+        "type": "application/json",
+        "bytes": 179,
+        "topLevelKeys": [
+          "accessToken",
+          "betas",
+          "domain",
+          "predictiveSearch",
+          "shopId",
+          "locale"
+        ]
+      },
+      {
+        "id": "shop-js-analytics",
+        "type": "application/json",
+        "bytes": 22,
+        "topLevelKeys": [
+          "pageType"
+        ]
+      },
+      {
+        "id": "ProductJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 9613,
+        "topLevelKeys": [
+          "id",
+          "title",
+          "handle",
+          "description",
+          "published_at",
+          "created_at",
+          "vendor",
+          "type",
+          "tags",
+          "price",
+          "price_min",
+          "price_max"
+        ]
+      },
+      {
+        "id": "ModelJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 18,
+        "topLevelKeys": []
+      }
+    ],
+    "globalState": [
+      "Shopify"
+    ],
+    "frameworkHints": [
+      "shopify"
+    ],
+    "forms": [
+      {
+        "action": "https://littlewolf.coffee/cart/add",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 7,
+        "fieldNames": [
+          "color",
+          "id"
+        ],
+        "search": false
+      },
+      {
+        "action": "https://littlewolf.coffee/contact",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "contact[email]"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 5,
+      "thirdPartyEndpoints": 8,
+      "thirdPartyScriptHosts": 16,
+      "inlineDataBlobs": 5,
+      "forms": 2,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/products-little-wolf-baseball-hat.png",
+  "renderedHtml": "pages/products-little-wolf-baseball-hat.html",
+  "type": "program",
+  "template": "product",
+  "slots": {
+    "product-title": "Little Wolf Baseball Hat",
+    "price": "$22.00",
+    "compare-at-price": null,
+    "variant-options": [
+      {
+        "name": "color",
+        "value": "Navy"
+      },
+      {
+        "name": "color",
+        "value": "Green and Navy"
+      },
+      {
+        "name": "color",
+        "value": "Burgundy"
+      },
+      {
+        "name": "color",
+        "value": "Yellow"
+      },
+      {
+        "name": "color",
+        "value": "Gray"
+      },
+      {
+        "name": "color",
+        "value": "Red"
+      }
+    ],
+    "variants": [
+      {
+        "id": "31401861021742",
+        "label": "Navy - $22.00 USD"
+      },
+      {
+        "id": "\n                    Green and Navy - SoldOut\n                  ",
+        "label": "Green and Navy - SoldOut"
+      },
+      {
+        "id": "41165477347505",
+        "label": "Burgundy - $22.00 USD"
+      },
+      {
+        "id": "42770280743089",
+        "label": "Yellow - $22.00 USD"
+      },
+      {
+        "id": "42770313740465",
+        "label": "Gray - $22.00 USD"
+      },
+      {
+        "id": "\n                    Red - SoldOut\n                  ",
+        "label": "Red - SoldOut"
+      }
+    ],
+    "selling-plan": {
+      "vendor": "skio",
+      "present": true
+    },
+    "add-to-cart": {
+      "label": "Add to cart",
+      "action": "/cart/add"
+    },
+    "delivery-countdown": true,
+    "description": {
+      "headings": [],
+      "paragraphs": [
+        "Get ready for the Summer with our logo Little Wolf baseball hat. Made up in a soft, supremely comfortable, \"dad hat\" shape and sewn up in a washed blue, grey or forest green fabric you'll be wearing this one for years to come.",
+        "Finished with a one-size-fits-all adjustment strap and brass buckle."
+      ],
+      "images": [],
+      "links": []
+    },
+    "accordions": [
+      {
+        "title": "Farm Info",
+        "body": ""
+      },
+      {
+        "title": "Shipping and Fulfilment",
+        "body": ""
+      }
+    ],
+    "gallery": [
+      "//littlewolf.coffee/cdn/shop/files/NavyHat_1024x1024.png?v=1765370878",
+      "//littlewolf.coffee/cdn/shop/files/NavyHatRear_1024x1024.png?v=1765370878",
+      "//littlewolf.coffee/cdn/shop/files/GrayHat_1024x1024.png?v=1765370878",
+      "//littlewolf.coffee/cdn/shop/files/RedHat_1024x1024.png?v=1765370878",
+      "//littlewolf.coffee/cdn/shop/files/YellowHat_1024x1024.png?v=1765370878",
+      "//littlewolf.coffee/cdn/shop/files/BrightRedHat_1024x1024.png?v=1765370878",
+      "//littlewolf.coffee/cdn/shop/files/NavyHat_240x240.png?v=1765370878",
+      "//littlewolf.coffee/cdn/shop/files/NavyHatRear_240x240.png?v=1765370878",
+      "//littlewolf.coffee/cdn/shop/files/GrayHat_240x240.png?v=1765370878",
+      "//littlewolf.coffee/cdn/shop/files/RedHat_240x240.png?v=1765370878",
+      "//littlewolf.coffee/cdn/shop/files/YellowHat_240x240.png?v=1765370878",
+      "//littlewolf.coffee/cdn/shop/files/BrightRedHat_240x240.png?v=1765370878"
+    ],
+    "recommendations": [
+      {
+        "title": "Little Wolf Pocket Tee",
+        "price": "From $25.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/little-wolf-pocket-tee?pr_prod_strat=jac&pr_rec_id=2af7c6d1f&pr_rec_pid=9426810051&pr_ref_pid=1648207003694&pr_request_id=083ade92-f669-4617-a6d7-4c8e7bafc42f-1796809307&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/newbluepockettee_590x590.png?v=1638905363"
+      },
+      {
+        "title": "Little Wolf Toddler Shirt",
+        "price": "$17.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/little-wolf-toddler-shirt-1?pr_prod_strat=e5_desc&pr_rec_id=2af7c6d1f&pr_rec_pid=4380894199854&pr_ref_pid=1648207003694&pr_request_id=083ade92-f669-4617-a6d7-4c8e7bafc42f-1796809307&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_590x590.png?v=1575748716"
+      },
+      {
+        "title": "Logo Hoodie",
+        "price": "From $57.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/little-wolf-logo-hoodie?pr_prod_strat=jac&pr_rec_id=2af7c6d1f&pr_rec_pid=9426810883&pr_ref_pid=1648207003694&pr_request_id=083ade92-f669-4617-a6d7-4c8e7bafc42f-1796809307&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_590x590.png?v=1763478720"
+      },
+      {
+        "title": "Little Wolf Children's Shirt",
+        "price": "$17.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/little-wolf-toddler-shirt?pr_prod_strat=e5_desc&pr_rec_id=2af7c6d1f&pr_rec_pid=4378254016558&pr_ref_pid=1648207003694&pr_request_id=083ade92-f669-4617-a6d7-4c8e7bafc42f-1796809307&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_590x590.png?v=1575563574"
+      }
+    ]
+  }
+}

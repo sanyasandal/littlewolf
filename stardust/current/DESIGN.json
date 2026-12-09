@@ -1,0 +1,2175 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-09T10:03:04.602Z",
+    "stardustVersion": "0.10.0",
+    "track": "site-scope",
+    "readArtifacts": [
+      "stardust/current/_brand-extraction.json",
+      "stardust/current/_computed-styles.json",
+      "stardust/current/pages/*.html"
+    ]
+  },
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-09T10:03:04.602Z",
+  "title": "Design System: Little Wolf Coffee (current state)",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Little Wolf Blue",
+        "canonical": "#188ffb"
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Light Blue (hover)",
+        "canonical": "#7cc0fd"
+      },
+      "oat": {
+        "role": "neutral",
+        "displayName": "Oat (page ground)",
+        "canonical": "#f4f2f1"
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff"
+      },
+      "grey-inactive": {
+        "role": "neutral",
+        "displayName": "Inactive Grey",
+        "canonical": "#b3b3b3"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#333333"
+      },
+      "countdown-blue": {
+        "role": "accent",
+        "displayName": "Countdown Blue",
+        "canonical": "#0089ff"
+      },
+      "countdown-pink": {
+        "role": "accent",
+        "displayName": "Countdown Pink",
+        "canonical": "#ffb2c5"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display (fortescue-bold)",
+        "purpose": "feature-row titles, about hero"
+      },
+      "headline": {
+        "displayName": "Headline (Cardo 700)",
+        "purpose": "h1–h3 everywhere"
+      },
+      "body": {
+        "displayName": "Body (Maison Regular)",
+        "purpose": "running text 15px"
+      },
+      "button": {
+        "displayName": "Button (Poppins)",
+        "purpose": "buttons and inputs"
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-soft",
+        "value": "rgba(23,24,24,0.05) 0px 0px 5px 0px, rgba(0,0,0,0.07) 0px 1px 2px 0px",
+        "purpose": "subscription plan cards (20 instances)"
+      },
+      {
+        "name": "map-control",
+        "value": "rgba(0,0,0,0.3) 0px 1px 4px -1px",
+        "purpose": "Google Maps controls (vendor)"
+      }
+    ],
+    "motion": [
+      {
+        "name": "slideshow",
+        "value": "slick carousel slide",
+        "purpose": "home hero"
+      }
+    ],
+    "componentStyle": {
+      "buttons": "outlined 2px #188ffb, transparent, Poppins 15px, padding 8px 18px, radius 0; hover → #7cc0fd",
+      "variantPills": "40px radius pills, inactive #b3b3b3",
+      "accordions": "<details> with + marker, Cardo 18px titles"
+    },
+    "motifs": [
+      "hand-drawn blue wolf illustrations",
+      "single-hue blue on oat ground",
+      "outlined buttons",
+      "countdown banner"
+    ],
+    "voice": {
+      "heroHeadline": "Good Coffee & Companions",
+      "heroLede": "We source the highest quality coffee and roast it with care, but believe a cup can only be as good as the company you share it with."
+    },
+    "pageTypes": {
+      "landing": {
+        "archetype": "https://littlewolf.coffee/",
+        "count": 1
+      },
+      "program": {
+        "archetype": "https://littlewolf.coffee/products/kercha",
+        "count": 40,
+        "note": "Shopify product template"
+      },
+      "listing": {
+        "archetype": "https://littlewolf.coffee/collections/coffee",
+        "count": 10,
+        "note": "9 collections + blog index (sub-template rep https://littlewolf.coffee/blogs/blog)"
+      },
+      "article": {
+        "archetype": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+        "count": 4
+      },
+      "static": {
+        "archetype": "https://littlewolf.coffee/pages/about-us",
+        "count": 6
+      },
+      "form": {
+        "archetype": "https://littlewolf.coffee/pages/wholesale",
+        "count": 2
+      },
+      "unique": {
+        "archetype": null,
+        "count": 3,
+        "pages": [
+          "https://littlewolf.coffee/pages/merch",
+          "https://littlewolf.coffee/pages/subscribe",
+          "https://littlewolf.coffee/pages/subscriptions-1"
+        ]
+      }
+    },
+    "modules": [
+      {
+        "id": "candidate-site-header",
+        "name": "site-header",
+        "slots": [
+          {
+            "name": "logo",
+            "type": "image",
+            "required": true
+          },
+          {
+            "name": "nav-links",
+            "type": "link[]",
+            "required": true
+          },
+          {
+            "name": "account-link",
+            "type": "link",
+            "required": false
+          },
+          {
+            "name": "search-toggle",
+            "type": "control",
+            "required": false
+          },
+          {
+            "name": "cart-link+count",
+            "type": "link",
+            "required": false
+          },
+          {
+            "name": "side-nav-drawer",
+            "type": "nav+social+app-link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "blogs-blog-lorem-ipsum-1",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "blogs-blog-lorem-ipsum-2",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "blogs-blog-lorem-ipsum-3",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "blogs-blog-lorem-ipsum",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "blogs-blog",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "collections-all",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "collections-canal-products",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "collections-coffee",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "collections-equipment",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "collections-gift-subscription",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "collections-merch",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "collections-shop",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "collections-subscriptions",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "collections-wholesale",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "index",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "pages-about-us",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "pages-cafe",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "pages-careers",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "pages-contact",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "pages-faq",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "pages-good-coffee-companions",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "pages-merch",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "pages-privacy",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "pages-subscribe",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "pages-subscriptions-1",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "pages-wholesale",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-banko-chelchele",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-benito-herminio-ortiz",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-carlos-amaya",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-companion-blend-subscription",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-companion",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-crewneck-sweater",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-decaf-tablon-de-gomez",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-gift-subscription",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-halloween-tee",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-halloween-tote",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-illustration-tote-bag",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-instant-coffee-companion-blend",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-instant-coffee-decaf-el-nevado",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-kercha",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-la-josefina-1",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-la-joya-lot-7-auction",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-little-wolf-baby-onesie",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-little-wolf-baseball-hat",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-little-wolf-candle",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-little-wolf-carter-mug",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-little-wolf-gas-station-tee",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-little-wolf-logo-hoodie",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-little-wolf-mug",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-little-wolf-online-gift-card",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-little-wolf-pocket-tee",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-little-wolf-toddler-shirt-1",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-little-wolf-toddler-shirt",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-logo-ornament",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-mystery-lot",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-office-coffee",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-oscar-osorio-henao",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-roasters-choice-comfort",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-roasters-choice-decaf",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-roasters-choice-ethiopia",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-roasters-choice-exclusive",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-roasters-choice-variety",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-santa-paws",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-sticker-sheet",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-winter-little-wolf-mug-8oz",
+            "selector": "#shopify-section-header"
+          },
+          {
+            "slug": "products-xbloom-studio",
+            "selector": "#shopify-section-header"
+          }
+        ],
+        "instanceCount": 66,
+        "pageTypes": [
+          "article",
+          "listing",
+          "landing",
+          "static",
+          "form",
+          "unique",
+          "program"
+        ],
+        "confidence": "high (signals 1+2: identical nav CTA labels on 66/66, one DOM hash)",
+        "status": "candidate",
+        "notes": "chrome; one variant site-wide; hover/active underline; drawer + search overlay + side-cart are behaviours (header contract)"
+      },
+      {
+        "id": "candidate-site-footer",
+        "name": "site-footer",
+        "slots": [
+          {
+            "name": "contact-links",
+            "type": "link[]",
+            "required": true
+          },
+          {
+            "name": "social-links",
+            "type": "link[]",
+            "required": false
+          },
+          {
+            "name": "newsletter-form",
+            "type": "form",
+            "required": true
+          },
+          {
+            "name": "copyright",
+            "type": "text",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "blogs-blog-lorem-ipsum-1",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "blogs-blog-lorem-ipsum-2",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "blogs-blog-lorem-ipsum-3",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "blogs-blog-lorem-ipsum",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "blogs-blog",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "collections-all",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "collections-canal-products",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "collections-coffee",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "collections-equipment",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "collections-gift-subscription",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "collections-merch",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "collections-shop",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "collections-subscriptions",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "collections-wholesale",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "index",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "pages-about-us",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "pages-cafe",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "pages-careers",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "pages-contact",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "pages-faq",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "pages-good-coffee-companions",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "pages-merch",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "pages-privacy",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "pages-subscribe",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "pages-subscriptions-1",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "pages-wholesale",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-banko-chelchele",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-benito-herminio-ortiz",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-carlos-amaya",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-companion-blend-subscription",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-companion",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-crewneck-sweater",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-decaf-tablon-de-gomez",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-gift-subscription",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-halloween-tee",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-halloween-tote",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-illustration-tote-bag",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-instant-coffee-companion-blend",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-instant-coffee-decaf-el-nevado",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-kercha",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-la-josefina-1",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-la-joya-lot-7-auction",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-little-wolf-baby-onesie",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-little-wolf-baseball-hat",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-little-wolf-candle",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-little-wolf-carter-mug",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-little-wolf-gas-station-tee",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-little-wolf-logo-hoodie",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-little-wolf-mug",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-little-wolf-online-gift-card",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-little-wolf-pocket-tee",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-little-wolf-toddler-shirt-1",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-little-wolf-toddler-shirt",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-logo-ornament",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-mystery-lot",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-office-coffee",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-oscar-osorio-henao",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-roasters-choice-comfort",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-roasters-choice-decaf",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-roasters-choice-ethiopia",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-roasters-choice-exclusive",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-roasters-choice-variety",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-santa-paws",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-sticker-sheet",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-winter-little-wolf-mug-8oz",
+            "selector": "#shopify-section-footer"
+          },
+          {
+            "slug": "products-xbloom-studio",
+            "selector": "#shopify-section-footer"
+          }
+        ],
+        "instanceCount": 66,
+        "pageTypes": [
+          "article",
+          "listing",
+          "landing",
+          "static",
+          "form",
+          "unique",
+          "program"
+        ],
+        "confidence": "high (headings Let's Talk! / Connect with us / Sign up to our mailing list on 66/66; form action /contact on 66)",
+        "status": "candidate",
+        "notes": "chrome; newsletter = Shopify customer form (contact[email], tags newsletter)"
+      },
+      {
+        "id": "candidate-faq-accordion",
+        "name": "faq-accordion",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "items",
+            "type": "{q,a}[]",
+            "required": true
+          }
+        ],
+        "instances": [
+          {
+            "slug": "pages-about-us",
+            "selector": ".content.faq"
+          },
+          {
+            "slug": "pages-cafe",
+            "selector": ".content.faq"
+          },
+          {
+            "slug": "pages-careers",
+            "selector": ".content.faq"
+          },
+          {
+            "slug": "pages-contact",
+            "selector": ".content.faq"
+          },
+          {
+            "slug": "pages-faq",
+            "selector": ".content.faq"
+          },
+          {
+            "slug": "pages-good-coffee-companions",
+            "selector": ".content.faq"
+          },
+          {
+            "slug": "pages-privacy",
+            "selector": ".content.faq"
+          },
+          {
+            "slug": "pages-wholesale",
+            "selector": ".content.faq"
+          }
+        ],
+        "instanceCount": 8,
+        "pageTypes": [
+          "static",
+          "form"
+        ],
+        "confidence": "high (5 identical headings on 8 pages)",
+        "status": "candidate",
+        "notes": "trailing section of the Shopify page template; <details>/<summary> with + marker; same accordion pattern as product-detail tabs"
+      },
+      {
+        "id": "candidate-product-detail",
+        "name": "product-detail (buy box)",
+        "slots": [
+          {
+            "name": "gallery",
+            "type": "image[]",
+            "required": true
+          },
+          {
+            "name": "product-title",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "price",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "compare-at-price",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "variant-options",
+            "type": "radio-pill[]",
+            "required": false
+          },
+          {
+            "name": "selling-plan",
+            "type": "skio plan picker",
+            "required": false
+          },
+          {
+            "name": "add-to-cart",
+            "type": "button",
+            "required": true
+          },
+          {
+            "name": "delivery-countdown",
+            "type": "banner",
+            "required": false
+          },
+          {
+            "name": "description",
+            "type": "rte",
+            "required": true
+          },
+          {
+            "name": "accordions",
+            "type": "{title,body}[] (Farm Info, Shipping and Fulfilment)",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "products-banko-chelchele",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-benito-herminio-ortiz",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-carlos-amaya",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-companion-blend-subscription",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-companion",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-crewneck-sweater",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-decaf-tablon-de-gomez",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-gift-subscription",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-halloween-tee",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-halloween-tote",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-illustration-tote-bag",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-instant-coffee-companion-blend",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-instant-coffee-decaf-el-nevado",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-kercha",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-la-josefina-1",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-la-joya-lot-7-auction",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-little-wolf-baby-onesie",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-little-wolf-baseball-hat",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-little-wolf-candle",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-little-wolf-carter-mug",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-little-wolf-gas-station-tee",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-little-wolf-logo-hoodie",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-little-wolf-mug",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-little-wolf-online-gift-card",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-little-wolf-pocket-tee",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-little-wolf-toddler-shirt-1",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-little-wolf-toddler-shirt",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-logo-ornament",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-mystery-lot",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-office-coffee",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-oscar-osorio-henao",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-roasters-choice-comfort",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-roasters-choice-decaf",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-roasters-choice-ethiopia",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-roasters-choice-exclusive",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-roasters-choice-variety",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-santa-paws",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-sticker-sheet",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-winter-little-wolf-mug-8oz",
+            "selector": "[id$=__main] .content.product"
+          },
+          {
+            "slug": "products-xbloom-studio",
+            "selector": "[id$=__main] .content.product"
+          }
+        ],
+        "instanceCount": 40,
+        "pageTypes": [
+          "program"
+        ],
+        "confidence": "high (template id shared by 40/40, form action /cart/add)",
+        "status": "candidate",
+        "notes": "two gallery variants: single image (coffee) vs thumbnail rail (merch); sold-out = 'Unavailable' button, no countdown"
+      },
+      {
+        "id": "candidate-product-card",
+        "name": "product-card",
+        "slots": [
+          {
+            "name": "image",
+            "type": "image",
+            "required": true
+          },
+          {
+            "name": "title",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "price",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "vendor",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "tag",
+            "type": "badge (New)",
+            "required": false
+          },
+          {
+            "name": "href",
+            "type": "link",
+            "required": true
+          }
+        ],
+        "instances": [
+          {
+            "slug": "collections-all",
+            "selector": "a.collection-product"
+          },
+          {
+            "slug": "collections-coffee",
+            "selector": "a.collection-product"
+          },
+          {
+            "slug": "collections-gift-subscription",
+            "selector": "a.collection-product"
+          },
+          {
+            "slug": "collections-merch",
+            "selector": "a.collection-product"
+          },
+          {
+            "slug": "collections-shop",
+            "selector": "a.collection-product"
+          },
+          {
+            "slug": "collections-subscriptions",
+            "selector": "a.collection-product"
+          },
+          {
+            "slug": "products-banko-chelchele",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-benito-herminio-ortiz",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-carlos-amaya",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-companion-blend-subscription",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-companion",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-crewneck-sweater",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-decaf-tablon-de-gomez",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-gift-subscription",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-halloween-tee",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-halloween-tote",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-illustration-tote-bag",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-instant-coffee-companion-blend",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-instant-coffee-decaf-el-nevado",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-kercha",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-la-josefina-1",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-la-joya-lot-7-auction",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-little-wolf-baby-onesie",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-little-wolf-baseball-hat",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-little-wolf-candle",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-little-wolf-carter-mug",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-little-wolf-gas-station-tee",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-little-wolf-logo-hoodie",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-little-wolf-mug",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-little-wolf-online-gift-card",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-little-wolf-pocket-tee",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-little-wolf-toddler-shirt-1",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-little-wolf-toddler-shirt",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-logo-ornament",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-mystery-lot",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-office-coffee",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-oscar-osorio-henao",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-roasters-choice-comfort",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-roasters-choice-decaf",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-roasters-choice-ethiopia",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-roasters-choice-exclusive",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-roasters-choice-variety",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-santa-paws",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-sticker-sheet",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-winter-little-wolf-mug-8oz",
+            "selector": ".product-related-products a.collection-product"
+          },
+          {
+            "slug": "products-xbloom-studio",
+            "selector": ".product-related-products a.collection-product"
+          }
+        ],
+        "instanceCount": 46,
+        "pageTypes": [
+          "listing",
+          "program"
+        ],
+        "confidence": "high (a.collection-product on collections + recommendations)",
+        "status": "candidate",
+        "notes": "4-up grid; live 'No image' placeholders appear on some tiles"
+      },
+      {
+        "id": "candidate-product-recommendations",
+        "name": "product-recommendations",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "cards",
+            "type": "product-card[]",
+            "required": true
+          }
+        ],
+        "instances": [
+          {
+            "slug": "products-banko-chelchele",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-benito-herminio-ortiz",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-carlos-amaya",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-companion-blend-subscription",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-companion",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-crewneck-sweater",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-decaf-tablon-de-gomez",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-gift-subscription",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-halloween-tee",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-halloween-tote",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-illustration-tote-bag",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-instant-coffee-companion-blend",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-instant-coffee-decaf-el-nevado",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-kercha",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-la-josefina-1",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-la-joya-lot-7-auction",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-little-wolf-baby-onesie",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-little-wolf-baseball-hat",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-little-wolf-candle",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-little-wolf-carter-mug",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-little-wolf-gas-station-tee",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-little-wolf-logo-hoodie",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-little-wolf-mug",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-little-wolf-online-gift-card",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-little-wolf-pocket-tee",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-little-wolf-toddler-shirt-1",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-little-wolf-toddler-shirt",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-logo-ornament",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-mystery-lot",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-office-coffee",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-oscar-osorio-henao",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-roasters-choice-comfort",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-roasters-choice-decaf",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-roasters-choice-ethiopia",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-roasters-choice-exclusive",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-roasters-choice-variety",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-santa-paws",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-sticker-sheet",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-winter-little-wolf-mug-8oz",
+            "selector": ".section-related-products"
+          },
+          {
+            "slug": "products-xbloom-studio",
+            "selector": ".section-related-products"
+          }
+        ],
+        "instanceCount": 40,
+        "pageTypes": [
+          "program"
+        ],
+        "confidence": "high (heading 'You may also like' on 40/40)",
+        "status": "candidate",
+        "notes": "Shopify recommendations, client-loaded (4 cards)"
+      },
+      {
+        "id": "candidate-collection-grid",
+        "name": "collection-grid",
+        "slots": [
+          {
+            "name": "cards",
+            "type": "product-card[]",
+            "required": false
+          },
+          {
+            "name": "pagination",
+            "type": "pager",
+            "required": false
+          },
+          {
+            "name": "empty-state",
+            "type": "text",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "collections-all",
+            "selector": "[id*=__main-collection]"
+          },
+          {
+            "slug": "collections-canal-products",
+            "selector": "[id*=__main-collection]"
+          },
+          {
+            "slug": "collections-coffee",
+            "selector": "[id*=__main-collection]"
+          },
+          {
+            "slug": "collections-equipment",
+            "selector": "[id*=__main-collection]"
+          },
+          {
+            "slug": "collections-gift-subscription",
+            "selector": "[id*=__main-collection]"
+          },
+          {
+            "slug": "collections-merch",
+            "selector": "[id*=__main-collection]"
+          },
+          {
+            "slug": "collections-shop",
+            "selector": "[id*=__main-collection]"
+          },
+          {
+            "slug": "collections-subscriptions",
+            "selector": "[id*=__main-collection]"
+          },
+          {
+            "slug": "collections-wholesale",
+            "selector": "[id*=__main-collection]"
+          }
+        ],
+        "instanceCount": 9,
+        "pageTypes": [
+          "listing"
+        ],
+        "confidence": "high (main-collection section on 9/9)",
+        "status": "candidate",
+        "notes": "no visible heading; /collections/all and /shop paginate (page 2 not captured); 3 collections empty on the live site"
+      },
+      {
+        "id": "candidate-featured-row",
+        "name": "featured-product-row",
+        "slots": [
+          {
+            "name": "image",
+            "type": "image (css background)",
+            "required": true
+          },
+          {
+            "name": "title",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "price",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link 'Shop now'",
+            "required": true
+          }
+        ],
+        "instances": [
+          {
+            "slug": "index",
+            "selector": "[id*=__featured-products] .featured-product"
+          },
+          {
+            "slug": "pages-merch",
+            "selector": ".featured-product"
+          }
+        ],
+        "instanceCount": 2,
+        "pageTypes": [
+          "landing",
+          "unique"
+        ],
+        "confidence": "high (.featured-product on index x3 and pages-merch x16)",
+        "status": "candidate",
+        "notes": "home: illustrated rows (Coffee/Subscribe/Merch, fortescue-bold titles); merch page: product photo rows"
+      },
+      {
+        "id": "candidate-rte-page-body",
+        "name": "page-body (rte)",
+        "slots": [
+          {
+            "name": "headings",
+            "type": "text[]",
+            "required": false
+          },
+          {
+            "name": "paragraphs",
+            "type": "rte",
+            "required": true
+          },
+          {
+            "name": "images",
+            "type": "image[]",
+            "required": false
+          },
+          {
+            "name": "links",
+            "type": "link[]",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "pages-about-us",
+            "selector": "[id$=__main] .content.page .rte"
+          },
+          {
+            "slug": "pages-cafe",
+            "selector": "[id$=__main] .content.page .rte"
+          },
+          {
+            "slug": "pages-contact",
+            "selector": "[id$=__main] .content.page .rte"
+          },
+          {
+            "slug": "pages-privacy",
+            "selector": "[id$=__main] .content.page .rte"
+          },
+          {
+            "slug": "pages-wholesale",
+            "selector": "[id$=__main] .content.page .rte"
+          }
+        ],
+        "instanceCount": 5,
+        "pageTypes": [
+          "static",
+          "form"
+        ],
+        "confidence": "medium (page template main section)",
+        "status": "candidate",
+        "notes": "free-form RTE incl. inline <style> overrides on about-us/contact/wholesale; careers/faq/good-coffee-companions have an empty body"
+      },
+      {
+        "id": "candidate-blog-post",
+        "name": "blog-post (excerpt + article)",
+        "slots": [
+          {
+            "name": "title",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "date",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "lead-image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "body",
+            "type": "rte",
+            "required": true
+          },
+          {
+            "name": "comments",
+            "type": "list",
+            "required": false
+          },
+          {
+            "name": "comment-form",
+            "type": "form",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "blogs-blog",
+            "selector": ".post"
+          },
+          {
+            "slug": "blogs-blog-lorem-ipsum",
+            "selector": "[id*=__main] .content.blog"
+          },
+          {
+            "slug": "blogs-blog-lorem-ipsum-1",
+            "selector": "[id*=__main] .content.blog"
+          },
+          {
+            "slug": "blogs-blog-lorem-ipsum-2",
+            "selector": "[id*=__main] .content.blog"
+          },
+          {
+            "slug": "blogs-blog-lorem-ipsum-3",
+            "selector": "[id*=__main] .content.blog"
+          }
+        ],
+        "instanceCount": 5,
+        "pageTypes": [
+          "listing",
+          "article"
+        ],
+        "confidence": "medium (template ids blog/article; placeholder copy)",
+        "status": "candidate",
+        "notes": "all four posts are 2016 lorem-ipsum placeholders"
+      },
+      {
+        "id": "candidate-embed-form",
+        "name": "third-party form embed",
+        "slots": [
+          {
+            "name": "vendor",
+            "type": "embed",
+            "required": true
+          },
+          {
+            "name": "form-id",
+            "type": "text",
+            "required": true
+          }
+        ],
+        "instances": [
+          {
+            "slug": "pages-wholesale",
+            "selector": ".hbspt-form"
+          },
+          {
+            "slug": "pages-careers",
+            "selector": ".pxFormGenerator"
+          }
+        ],
+        "instanceCount": 2,
+        "pageTypes": [
+          "form"
+        ],
+        "confidence": "medium",
+        "status": "candidate",
+        "notes": "HubSpot (wholesale inquiry) and HulkApps form builder (careers); iframe content not in the capture"
+      },
+      {
+        "id": "candidate-hero-slideshow",
+        "name": "hero-slideshow",
+        "slots": [
+          {
+            "name": "slides",
+            "type": "{image,heading,cta}[]",
+            "required": true
+          }
+        ],
+        "instances": [
+          {
+            "slug": "index",
+            "selector": ".content.slideshow"
+          }
+        ],
+        "instanceCount": 1,
+        "pageTypes": [
+          "landing"
+        ],
+        "confidence": "single-instance (home only)",
+        "status": "candidate",
+        "notes": "slick carousel, 3 slides, dots + arrows"
+      },
+      {
+        "id": "candidate-map-band",
+        "name": "map-band",
+        "slots": [
+          {
+            "name": "map",
+            "type": "Google Maps embed",
+            "required": true
+          },
+          {
+            "name": "info-card",
+            "type": "{heading,address,hours,cta}",
+            "required": true
+          }
+        ],
+        "instances": [
+          {
+            "slug": "index",
+            "selector": "[id*=__map]"
+          }
+        ],
+        "instanceCount": 1,
+        "pageTypes": [
+          "landing"
+        ],
+        "confidence": "single-instance (home only)",
+        "status": "candidate",
+        "notes": "Google Maps JS API (maps.googleapis.com)"
+      }
+    ],
+    "breakpoints": {
+      "containerMaxWidth": "2000px",
+      "probeWidth": 2560,
+      "shellMaxWidth": "2000px",
+      "caps": [
+        {
+          "kind": "shell",
+          "px": 2000,
+          "via": "max-width",
+          "selector": "#little-wolf-coffee-roasters",
+          "pages": [
+            "https://littlewolf.coffee/",
+            "https://littlewolf.coffee/products/kercha",
+            "https://littlewolf.coffee/collections/coffee",
+            "https://littlewolf.coffee/blogs/blog",
+            "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+            "https://littlewolf.coffee/pages/about-us",
+            "https://littlewolf.coffee/pages/wholesale",
+            "https://littlewolf.coffee/pages/merch",
+            "https://littlewolf.coffee/pages/subscribe",
+            "https://littlewolf.coffee/pages/subscriptions-1"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1940,
+          "via": "other",
+          "selector": "div.inner.small > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-cloned",
+          "pages": [
+            "https://littlewolf.coffee/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1100,
+          "via": "max-width",
+          "selector": "div.content.featured-products > div.featured-product.with-overlap > a.info > div.container",
+          "pages": [
+            "https://littlewolf.coffee/",
+            "https://littlewolf.coffee/pages/merch"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 950,
+          "via": "max-width",
+          "selector": "div.layout > div.shopify-section > div.content.faq > div.inner.with-layout-options",
+          "pages": [
+            "https://littlewolf.coffee/pages/about-us",
+            "https://littlewolf.coffee/pages/wholesale"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 850,
+          "via": "max-width",
+          "selector": "div.layout > div.shopify-section > div.content.blog > div.inner.with-layout-options",
+          "pages": [
+            "https://littlewolf.coffee/blogs/blog",
+            "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+            "https://littlewolf.coffee/pages/about-us",
+            "https://littlewolf.coffee/pages/wholesale",
+            "https://littlewolf.coffee/pages/subscribe"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 650,
+          "via": "max-width",
+          "selector": "div.layout > div.shopify-section.section-rich-text > div.content.rich-text > div.inner.with-layout-options",
+          "pages": [
+            "https://littlewolf.coffee/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 550,
+          "via": "fixed",
+          "selector": "div.featured-product > a.info > div.container > div.left",
+          "pages": [
+            "https://littlewolf.coffee/pages/merch",
+            "https://littlewolf.coffee/pages/subscribe"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 500,
+          "via": "max-width",
+          "selector": "a.info > div.container > div.left > div.table",
+          "pages": [
+            "https://littlewolf.coffee/",
+            "https://littlewolf.coffee/pages/merch",
+            "https://littlewolf.coffee/pages/subscribe"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 434,
+          "via": "fixed",
+          "selector": "#ss1 > div.options > a",
+          "pages": [
+            "https://littlewolf.coffee/pages/subscribe"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 400,
+          "via": "max-width",
+          "selector": "#shopify-section-header > div.nav.side-nav > div.inner",
+          "pages": [
+            "https://littlewolf.coffee/",
+            "https://littlewolf.coffee/products/kercha",
+            "https://littlewolf.coffee/collections/coffee",
+            "https://littlewolf.coffee/blogs/blog",
+            "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+            "https://littlewolf.coffee/pages/about-us",
+            "https://littlewolf.coffee/pages/wholesale",
+            "https://littlewolf.coffee/pages/merch",
+            "https://littlewolf.coffee/pages/subscribe",
+            "https://littlewolf.coffee/pages/subscriptions-1"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 300,
+          "via": "fixed",
+          "selector": "div.bar > div.center > div > a.logo",
+          "pages": [
+            "https://littlewolf.coffee/",
+            "https://littlewolf.coffee/products/kercha",
+            "https://littlewolf.coffee/collections/coffee",
+            "https://littlewolf.coffee/blogs/blog",
+            "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+            "https://littlewolf.coffee/pages/about-us",
+            "https://littlewolf.coffee/pages/wholesale",
+            "https://littlewolf.coffee/pages/merch",
+            "https://littlewolf.coffee/pages/subscribe",
+            "https://littlewolf.coffee/pages/subscriptions-1"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 242,
+          "via": "fixed",
+          "selector": "div.menu > ul.root > li > a",
+          "pages": [
+            "https://littlewolf.coffee/",
+            "https://littlewolf.coffee/products/kercha",
+            "https://littlewolf.coffee/collections/coffee",
+            "https://littlewolf.coffee/blogs/blog",
+            "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+            "https://littlewolf.coffee/pages/about-us",
+            "https://littlewolf.coffee/pages/wholesale",
+            "https://littlewolf.coffee/pages/merch",
+            "https://littlewolf.coffee/pages/subscribe",
+            "https://littlewolf.coffee/pages/subscriptions-1"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "url": "https://littlewolf.coffee/",
+          "section": 0,
+          "selector": "#little-wolf-coffee-roasters > a.skip-link",
+          "px": null
+        },
+        {
+          "url": "https://littlewolf.coffee/",
+          "section": 1,
+          "selector": "#shopify-section-header",
+          "px": 400
+        },
+        {
+          "url": "https://littlewolf.coffee/",
+          "section": 2,
+          "selector": "#MainContent",
+          "px": 1940
+        },
+        {
+          "url": "https://littlewolf.coffee/products/kercha",
+          "section": 0,
+          "selector": "#kercha > a.skip-link",
+          "px": null
+        },
+        {
+          "url": "https://littlewolf.coffee/products/kercha",
+          "section": 1,
+          "selector": "#shopify-section-header",
+          "px": 400
+        },
+        {
+          "url": "https://littlewolf.coffee/products/kercha",
+          "section": 2,
+          "selector": "#MainContent",
+          "px": null
+        },
+        {
+          "url": "https://littlewolf.coffee/collections/coffee",
+          "section": 0,
+          "selector": "#shop-coffee > a.skip-link",
+          "px": null
+        },
+        {
+          "url": "https://littlewolf.coffee/collections/coffee",
+          "section": 1,
+          "selector": "#shopify-section-header",
+          "px": 400
+        },
+        {
+          "url": "https://littlewolf.coffee/collections/coffee",
+          "section": 2,
+          "selector": "#MainContent",
+          "px": null
+        },
+        {
+          "url": "https://littlewolf.coffee/blogs/blog",
+          "section": 0,
+          "selector": "#blog > a.skip-link",
+          "px": null
+        },
+        {
+          "url": "https://littlewolf.coffee/blogs/blog",
+          "section": 1,
+          "selector": "#shopify-section-header",
+          "px": 400
+        },
+        {
+          "url": "https://littlewolf.coffee/blogs/blog",
+          "section": 2,
+          "selector": "#MainContent",
+          "px": 850
+        },
+        {
+          "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+          "section": 0,
+          "selector": "#lorem-ipsum > a.skip-link",
+          "px": null
+        },
+        {
+          "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+          "section": 1,
+          "selector": "#shopify-section-header",
+          "px": 400
+        },
+        {
+          "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+          "section": 2,
+          "selector": "#MainContent",
+          "px": 850
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/about-us",
+          "section": 0,
+          "selector": "#about-us > a.skip-link",
+          "px": null
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/about-us",
+          "section": 1,
+          "selector": "#shopify-section-header",
+          "px": 400
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/about-us",
+          "section": 2,
+          "selector": "#MainContent",
+          "px": 950
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/wholesale",
+          "section": 0,
+          "selector": "#wholesale > a.skip-link",
+          "px": null
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/wholesale",
+          "section": 1,
+          "selector": "#shopify-section-header",
+          "px": 400
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/wholesale",
+          "section": 2,
+          "selector": "#MainContent",
+          "px": 950
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/merch",
+          "section": 0,
+          "selector": "#merch > a.skip-link",
+          "px": null
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/merch",
+          "section": 1,
+          "selector": "#shopify-section-header",
+          "px": 400
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/merch",
+          "section": 2,
+          "selector": "#MainContent",
+          "px": 1100
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/subscribe",
+          "section": 0,
+          "selector": "#subscribe > a.skip-link",
+          "px": null
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/subscribe",
+          "section": 1,
+          "selector": "#shopify-section-header",
+          "px": 400
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/subscribe",
+          "section": 2,
+          "selector": "#MainContent",
+          "px": 868
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/subscriptions-1",
+          "section": 0,
+          "selector": "#subscriptions > a.skip-link",
+          "px": null
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/subscriptions-1",
+          "section": 1,
+          "selector": "#shopify-section-header",
+          "px": 400
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/subscriptions-1",
+          "section": 2,
+          "selector": "#MainContent",
+          "px": 260
+        }
+      ],
+      "capRegister": [
+        "module cap 1940px on a single section (div.inner.small > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-cloned, https://littlewolf.coffee/) — intent or mistake? register it"
+      ],
+      "capProvenance": {
+        "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+        "writtenAt": "2026-12-09T10:03:13.998Z",
+        "baseWidth": 1440,
+        "urls": [
+          "https://littlewolf.coffee/",
+          "https://littlewolf.coffee/products/kercha",
+          "https://littlewolf.coffee/collections/coffee",
+          "https://littlewolf.coffee/blogs/blog",
+          "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+          "https://littlewolf.coffee/pages/about-us",
+          "https://littlewolf.coffee/pages/wholesale",
+          "https://littlewolf.coffee/pages/merch",
+          "https://littlewolf.coffee/pages/subscribe",
+          "https://littlewolf.coffee/pages/subscriptions-1"
+        ]
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Outlined Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Primary CTA (About Us, Shop now).",
+      "html": "<a class=\"btn\">About Us</a>",
+      "css": ".btn{display:inline-block;border:2px solid #188ffb;color:#188ffb;background:transparent;font:400 15px Poppins,sans-serif;padding:8px 18px;border-radius:0}.btn:hover{color:#7cc0fd;border-color:#7cc0fd}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Good Coffee & Companions",
+    "overview": "A warm, hand-made specialty roaster storefront: one bright blue on an oat ground, serif headlines and hand-drawn wolf illustrations.",
+    "keyCharacteristics": [
+      "single brand hue",
+      "illustration-led",
+      "outlined buttons",
+      "serif display"
+    ],
+    "dos": [
+      "Keep everything in Little Wolf Blue on oat"
+    ],
+    "donts": [
+      "Don't introduce a second brand hue"
+    ]
+  }
+}

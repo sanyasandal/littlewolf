@@ -1,0 +1,242 @@
+measure  https://littlewolf.coffee/
+  widths 1440, 360 · 39 selector(s) · 24 props · first match
+
+@ 1440px
+  root  scrollWidth  1440  viewport 1440  scrollHeight   3468
+  body
+       x     0  y      0  w  1440  h  3468  vis  "Skip to content Coffee Merch Subscripti…"
+      display: flex; position: static; boxSizing: border-box; width: 1440px; height: 3468px; maxWidth: 2000px; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  #delivery-topbar
+       x     0  y      0  w  1440  h     0  vis  ""
+      display: block; position: static; boxSizing: border-box; width: 1440px; height: 0px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgb(69, 139, 0); backgroundImage: none; color: rgb(255, 255, 255); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(255, 255, 255); boxShadow: none; opacity: 1; objectFit: fill
+  .header
+       x     0  y      0  w  1440  h   165  vis  "coffee merch subscriptions faq wholesal…"
+      display: block; position: relative; boxSizing: border-box; width: 1440px; height: 165px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .header .top-banner
+       x     0  y      0  w  1440  h    24  vis  ""
+      display: block; position: relative; boxSizing: border-box; width: 1440px; height: 24px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .header .relative .bar
+       x     0  y     24  w  1440  h    83  vis  ""
+      display: block; position: relative; boxSizing: border-box; width: 1440px; height: 83px; maxWidth: none; margin: 0px; padding: 17px 30px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .header .relative .bar .logo img
+       x   570  y     41  w   300  h    49  vis  ""  img 300×49 …/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png
+      display: block; position: static; boxSizing: border-box; width: 300px; height: 49px; maxWidth: 100%; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 40px; fontWeight: 700; lineHeight: 40px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .header .relative .bar .right a [1 of 3]
+       x  1311  y     39  w    30  h    30  vis  ""
+      display: block; position: static; boxSizing: border-box; width: 30px; height: 30px; maxWidth: none; margin: 0px 0px 0px 10px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: 0px; letterSpacing: normal; textTransform: none; textAlign: right; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .main-nav
+       x     0  y    107  w  1440  h    58  vis  "coffee merch subscriptions faq wholesal…"
+      display: block; position: relative; boxSizing: border-box; width: 1440px; height: 58px; maxWidth: none; margin: 0px; padding: 0px 30px 10px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .main-nav li a [1 of 8]
+       x   314  y    115  w    83  h    40  vis  "coffee"
+      display: inline-block; position: static; boxSizing: border-box; width: 82.625px; height: 40px; maxWidth: none; margin: 0px; padding: 10px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 18px; fontWeight: 400; lineHeight: 20px; letterSpacing: 1px; textTransform: lowercase; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .slideshow
+       x     0  y    195  w  1440  h   400  vis  "Previous Shop Merch Good Coffee & Compa…"
+      display: block; position: static; boxSizing: border-box; width: 1440px; height: 400px; maxWidth: none; margin: 30px 0px 0px; padding: 0px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .slideshow .slick-current .slideshow-image
+       x     0  y    195  w  1440  h   400  vis  "Shop Coffee"
+      display: block; position: static; boxSizing: border-box; width: 1440px; height: 400px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: image-set(url(…/81148802_3419679761392252_8717916766220582912_n_1512x.jpg) 1dppx, url(…/81148802_3419679761392252_8717916766220582912_n_1512x@2x.jpg) 2dppx, url(…/81148802_3419679761392252_8717916766220582912_n_1512x@3x.jpg) 3dppx, url(…/81148802_3419679761392252_8717916766220582912_n.jpg) 4dppx); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: left; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .slideshow .slick-current h1
+       x    80  y    365  w  1280  h     0  vis  ""
+      display: block; position: static; boxSizing: border-box; width: 1280px; height: 0px; maxWidth: none; margin: 0px 0px 10px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(244, 242, 241); fontFamily: Cardo, serif; fontSize: 65px; fontWeight: 700; lineHeight: 66px; letterSpacing: normal; textTransform: none; textAlign: left; borderRadius: 0px; border: 0px none rgb(244, 242, 241); boxShadow: none; opacity: 1; objectFit: fill
+  .slick-dots
+       x     0  y    540  w  1440  h    25  vis  "123"
+      display: block; position: absolute; boxSizing: border-box; width: 1440px; height: 25px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .slick-dots li button [1 of 3]
+       x   678  y    540  w    28  h    22  vis  "1"
+      display: inline-block; position: static; boxSizing: border-box; width: 28px; height: 22px; maxWidth: none; margin: 0px; padding: 0px 4px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(244, 242, 241); fontFamily: "Maison Regular", sans-serif; fontSize: 0px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(244, 242, 241); boxShadow: none; opacity: 1; objectFit: fill
+  .slick-prev
+       x    20  y    375  w    40  h    40  vis  "Previous"
+      display: block; position: absolute; boxSizing: border-box; width: 40px; height: 40px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgba(0, 0, 0, 0); fontFamily: "Maison Regular", sans-serif; fontSize: 0px; fontWeight: 400; lineHeight: 40px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgba(0, 0, 0, 0); boxShadow: none; opacity: 1; objectFit: fill
+  .rich-text
+       x    30  y    595  w  1380  h   239  vis  "We source the highest quality coffee an…"
+      display: block; position: static; boxSizing: border-box; width: 1380px; height: 239px; maxWidth: none; margin: 0px 30px; padding: 30px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .rich-text .rte p
+       x   395  y    655  w   650  h    56  vis  "We source the highest quality coffee an…"
+      display: block; position: static; boxSizing: border-box; width: 650px; height: 56px; maxWidth: none; margin: 0px 0px 20px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Cardo, serif; fontSize: 20px; fontWeight: 400; lineHeight: 28px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .rich-text .btn
+       x   667  y    731  w   107  h    43  vis  "About Us"
+      display: inline-block; position: static; boxSizing: border-box; width: 106.875px; height: 43px; maxWidth: none; margin: 0px; padding: 8px 18px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 2px solid rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .featured-products
+       x    30  y    834  w  1380  h  1860  vis  "Coffee Shop now Subscribe Shop now Merc…"
+      display: block; position: static; boxSizing: border-box; width: 1380px; height: 1860px; maxWidth: none; margin: 0px 30px; padding: 0px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .featured-product [1 of 3]
+       x    30  y    834  w  1380  h   600  vis  "Coffee Shop now"
+      display: block; position: relative; boxSizing: border-box; width: 1380px; height: 600px; maxWidth: none; margin: 0px 0px 30px; padding: 30px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .featured-product .image [1 of 3]
+       x    60  y    864  w  1320  h   540  vis  ""
+      display: block; position: static; boxSizing: border-box; width: 1320px; height: 540px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .featured-product .picture [1 of 3]
+       x   610  y    864  w   660  h   540  vis  ""
+      display: block; position: static; boxSizing: border-box; width: 660px; height: 540px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: image-set(url(…/dive_wolf_660x660.png) 1dppx, url(…/dive_wolf_660x660@2x.png) 2dppx, url(…/dive_wolf_660x660@3x.png) 3dppx, url(…/dive_wolf.png) 4dppx); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .featured-product .title [1 of 6]
+       x   250  y   1049  w   500  h    66  vis  "Coffee"
+      display: block; position: static; boxSizing: border-box; width: 500px; height: 66px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Cardo, serif; fontSize: 65px; fontWeight: 700; lineHeight: 66px; letterSpacing: normal; textTransform: none; textAlign: left; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .featured-product .btn.shape [1 of 3]
+       x   250  y   1145  w    70  h    70  vis  "Shop now"
+      display: table; position: static; boxSizing: border-box; width: 70px; height: 70px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 500; lineHeight: 20px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 50%; border: 2px solid rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .map
+       x    30  y   2724  w  1380  h   545  vis  "Keyboard shortcuts Map data ©2026 Googl…"
+      display: block; position: relative; boxSizing: border-box; width: 1380px; height: 545px; maxWidth: none; margin: 30px 30px 0px; padding: 30px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .map .info
+       x    90  y   2814  w   300  h   365  vis  "Our Cafe and Roastery 129 High Street I…"
+      display: block; position: relative; boxSizing: border-box; width: 300px; height: 365px; maxWidth: 300px; margin: 60px 30px; padding: 30px; gap: normal; backgroundColor: rgba(255, 255, 255, 0.85); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .map .info h1
+       x   120  y   2844  w   240  h   110  vis  "Our Cafe and Roastery"
+      display: block; position: static; boxSizing: border-box; width: 240px; height: 110px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Cardo, serif; fontSize: 40px; fontWeight: 700; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .map .info p [1 of 5]
+       x   120  y   2964  w   240  h    25  vis  "129 High Street"
+      display: block; position: static; boxSizing: border-box; width: 240px; height: 25px; maxWidth: none; margin: 10px 0px 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 25px; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .map .info .btn
+       x   120  y   3109  w    71  h    40  vis  "Visit"
+      display: inline-block; position: static; boxSizing: border-box; width: 70.8125px; height: 40px; maxWidth: none; margin: 0px; padding: 8px 18px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 20px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 2px solid rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .footer
+       x    30  y   3269  w  1380  h   199  vis  "Let's Talk! Wholesale Inquiry Contact U…"
+      display: block; position: static; boxSizing: border-box; width: 1380px; height: 199px; maxWidth: 1940px; margin: 0px 30px; padding: 0px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .footer .top
+       x    30  y   3269  w  1380  h   151  vis  "Let's Talk! Wholesale Inquiry Contact U…"
+      display: block; position: static; boxSizing: border-box; width: 1380px; height: 151px; maxWidth: none; margin: 0px; padding: 30px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .footer .col [1 of 3]
+       x    60  y   3299  w   440  h    91  vis  "Let's Talk! Wholesale Inquiry Contact Us"
+      display: block; position: static; boxSizing: border-box; width: 439.953px; height: 91px; maxWidth: none; margin: 0px; padding: 0px 20px 0px 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .footer h1 [1 of 3]
+       x    60  y   3299  w   420  h    20  vis  "Let's Talk!"
+      display: block; position: static; boxSizing: border-box; width: 419.953px; height: 20px; maxWidth: none; margin: 0px 0px 15px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(179, 179, 179); fontFamily: Cardo, serif; fontSize: 15px; fontWeight: 700; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(179, 179, 179); boxShadow: none; opacity: 1; objectFit: fill
+  .footer li a [1 of 2]
+       x    60  y   3335  w   133  h    21  vis  "Wholesale Inquiry"
+      display: inline; position: static; boxSizing: border-box; width: auto; height: auto; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(179, 179, 179); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 24px; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(179, 179, 179); boxShadow: none; opacity: 1; objectFit: fill
+  .footer .connect a [1 of 3]
+       x   652  y   3352  w    34  h    21  vis  ""
+      display: inline; position: static; boxSizing: border-box; width: auto; height: auto; maxWidth: none; margin: 0px 0px 0px 5px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(179, 179, 179); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 24px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(179, 179, 179); boxShadow: none; opacity: 1; objectFit: fill
+  .footer input.text
+       x   940  y   3334  w   287  h    34  vis  ""
+      display: inline-block; position: static; boxSizing: border-box; width: 286.688px; height: 34px; maxWidth: none; margin: 0px; padding: 6px 10px 5px; gap: normal; backgroundColor: rgb(255, 255, 255); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .footer input.btn
+       x  1232  y   3334  w    58  h    35  vis  ""
+      display: inline-block; position: static; boxSizing: border-box; width: 58.3125px; height: 35px; maxWidth: none; margin: 0px 10px 0px 5px; padding: 6px 11px 5px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(179, 179, 179); fontFamily: Poppins, sans-serif; fontSize: 17px; fontWeight: 700; lineHeight: 20px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 2px solid rgb(179, 179, 179); boxShadow: none; opacity: 1; objectFit: fill
+  .footer .bottom
+       x    30  y   3420  w  1380  h    48  vis  "© Copyright 2026, Little Wolf Coffee. P…"
+      display: flex; position: static; boxSizing: border-box; width: 1380px; height: 48px; maxWidth: none; margin: 0px; padding: 15px 30px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .footer .bottom .text [1 of 2]
+       x    60  y   3435  w   715  h    18  vis  "© Copyright 2026, Little Wolf Coffee."
+      display: block; position: static; boxSizing: border-box; width: 715.234px; height: 18px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 14px; fontWeight: 400; lineHeight: 18px; letterSpacing: normal; textTransform: none; textAlign: left; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+
+@ 360px
+  root  scrollWidth   360  viewport 360  scrollHeight   3820
+  body
+       x     0  y      0  w   360  h  3820  vis  "Skip to content Coffee Merch Subscripti…"
+      display: flex; position: static; boxSizing: border-box; width: 360px; height: 3819.62px; maxWidth: 2000px; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  #delivery-topbar
+       x     0  y      0  w   360  h     0  vis  ""
+      display: block; position: static; boxSizing: border-box; width: 360px; height: 0px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgb(69, 139, 0); backgroundImage: none; color: rgb(255, 255, 255); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(255, 255, 255); boxShadow: none; opacity: 1; objectFit: fill
+  .header
+       x     0  y      0  w   360  h    90  vis  ""
+      display: block; position: relative; boxSizing: border-box; width: 360px; height: 90.3281px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .header .top-banner
+       x     0  y      0  w   360  h    24  vis  ""
+      display: block; position: relative; boxSizing: border-box; width: 360px; height: 24px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .header .relative .bar
+       x     0  y     24  w   360  h    66  vis  ""
+      display: block; position: relative; boxSizing: border-box; width: 360px; height: 66.3281px; maxWidth: none; margin: 0px; padding: 17px 15px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .header .relative .bar .logo img
+       x    81  y     41  w   198  h    32  vis  ""  img 300×49 …/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png
+      display: block; position: static; boxSizing: border-box; width: 198px; height: 32.3281px; maxWidth: 100%; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 30px; fontWeight: 700; lineHeight: 30px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .header .relative .bar .right a [1 of 3]
+       x     0  y      0  w     0  h     0  hid  ""
+      display: none; position: static; boxSizing: border-box; width: auto; height: auto; maxWidth: none; margin: 0px 0px 0px 10px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: 0px; letterSpacing: normal; textTransform: none; textAlign: right; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .main-nav
+       x     0  y      0  w     0  h     0  hid  ".header .nav ul li a { text-transform: …"
+      display: none; position: relative; boxSizing: border-box; width: auto; height: auto; maxWidth: none; margin: 0px; padding: 0px 30px 10px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .main-nav li a [1 of 8]
+       x     0  y      0  w     0  h     0  hid  "Coffee"
+      display: inline-block; position: static; boxSizing: border-box; width: auto; height: auto; maxWidth: none; margin: 0px; padding: 10px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 18px; fontWeight: 400; lineHeight: 20px; letterSpacing: 1px; textTransform: lowercase; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .slideshow
+       x     0  y    105  w   360  h   330  vis  "Previous Shop Merch Good Coffee & Compa…"
+      display: block; position: static; boxSizing: border-box; width: 360px; height: 330px; maxWidth: none; margin: 15px 0px 0px; padding: 15px 0px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .slideshow .slick-current .slideshow-image
+       x     0  y    120  w   360  h   300  vis  "Shop Coffee"
+      display: block; position: static; boxSizing: border-box; width: 360px; height: 300px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: image-set(url(…/81148802_3419679761392252_8717916766220582912_n_375x.jpg) 1dppx, url(…/81148802_3419679761392252_8717916766220582912_n_375x@2x.jpg) 2dppx, url(…/81148802_3419679761392252_8717916766220582912_n_375x@3x.jpg) 3dppx, url(…/81148802_3419679761392252_8717916766220582912_n.jpg) 4dppx); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: left; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .slideshow .slick-current h1
+       x    30  y    240  w   300  h     0  vis  ""
+      display: block; position: static; boxSizing: border-box; width: 300px; height: 0px; maxWidth: none; margin: 0px 0px 10px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(244, 242, 241); fontFamily: Cardo, serif; fontSize: 35px; fontWeight: 700; lineHeight: 40px; letterSpacing: normal; textTransform: none; textAlign: left; borderRadius: 0px; border: 0px none rgb(244, 242, 241); boxShadow: none; opacity: 1; objectFit: fill
+  .slick-dots
+       x     0  y    385  w   360  h    25  vis  "123"
+      display: block; position: absolute; boxSizing: border-box; width: 360px; height: 25px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .slick-dots li button [1 of 3]
+       x   138  y    385  w    28  h    22  vis  "1"
+      display: inline-block; position: static; boxSizing: border-box; width: 28px; height: 22px; maxWidth: none; margin: 0px; padding: 0px 4px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(244, 242, 241); fontFamily: "Maison Regular", sans-serif; fontSize: 0px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(244, 242, 241); boxShadow: none; opacity: 1; objectFit: fill
+  .slick-prev
+       x     0  y    250  w    40  h    40  vis  "Previous"
+      display: block; position: absolute; boxSizing: border-box; width: 40px; height: 40px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgba(0, 0, 0, 0); fontFamily: "Maison Regular", sans-serif; fontSize: 0px; fontWeight: 400; lineHeight: 40px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgba(0, 0, 0, 0); boxShadow: none; opacity: 1; objectFit: fill
+  .rich-text
+       x    15  y    435  w   330  h   265  vis  "We source the highest quality coffee an…"
+      display: block; position: static; boxSizing: border-box; width: 330px; height: 265px; maxWidth: none; margin: 0px 15px; padding: 15px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .rich-text .rte p
+       x    30  y    480  w   300  h   112  vis  "We source the highest quality coffee an…"
+      display: block; position: static; boxSizing: border-box; width: 300px; height: 112px; maxWidth: none; margin: 0px 0px 20px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Cardo, serif; fontSize: 16px; fontWeight: 400; lineHeight: 28px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .rich-text .btn
+       x   127  y    612  w   107  h    43  vis  "About Us"
+      display: inline-block; position: static; boxSizing: border-box; width: 106.875px; height: 43px; maxWidth: none; margin: 0px; padding: 8px 18px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 2px solid rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .featured-products
+       x    15  y    700  w   330  h  1916  vis  "Coffee Shop now Subscribe Shop now Merc…"
+      display: block; position: static; boxSizing: border-box; width: 330px; height: 1916.3px; maxWidth: none; margin: 0px 15px; padding: 0px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .featured-product [1 of 3]
+       x    15  y    700  w   330  h   597  vis  "Coffee Shop now"
+      display: block; position: relative; boxSizing: border-box; width: 330px; height: 597.484px; maxWidth: none; margin: 0px 0px 20px; padding: 0px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .featured-product .image [1 of 3]
+       x    15  y    700  w   330  h   386  vis  ""
+      display: block; position: static; boxSizing: border-box; width: 330px; height: 386.484px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .featured-product .picture [1 of 3]
+       x    15  y    700  w   330  h   386  vis  ""
+      display: block; position: static; boxSizing: border-box; width: 330px; height: 386.484px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: image-set(url(…/dive_wolf_375x.png) 1dppx, url(…/dive_wolf_375x@2x.png) 2dppx, url(…/dive_wolf_375x@3x.png) 3dppx, url(…/dive_wolf.png) 4dppx); color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .featured-product .title [1 of 6]
+       x     0  y      0  w     0  h     0  hid  "Coffee"
+      display: none; position: static; boxSizing: border-box; width: auto; height: auto; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Cardo, serif; fontSize: 36px; fontWeight: 700; lineHeight: 40px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .featured-product .btn.shape [1 of 3]
+       x   145  y   1205  w    70  h    70  vis  "Shop now"
+      display: table; position: static; boxSizing: border-box; width: 70px; height: 70px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 500; lineHeight: 20px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 50%; border: 2px solid rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .map
+       x    15  y   2632  w   330  h   678  vis  "Map Data Terms Report a map error Our C…"
+      display: block; position: relative; boxSizing: border-box; width: 330px; height: 678px; maxWidth: none; margin: 15px 15px 0px; padding: 15px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .map .info
+       x    30  y   2962  w   300  h   333  vis  "Our Cafe and Roastery 129 High Street I…"
+      display: block; position: relative; boxSizing: border-box; width: 300px; height: 333px; maxWidth: none; margin: 0px; padding: 0px 0px 15px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .map .info h1
+       x    30  y   2962  w   300  h    88  vis  "Our Cafe and Roastery"
+      display: block; position: static; boxSizing: border-box; width: 300px; height: 88px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Cardo, serif; fontSize: 32px; fontWeight: 700; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .map .info p [1 of 5]
+       x    30  y   3060  w   300  h    32  vis  "129 High Street"
+      display: block; position: static; boxSizing: border-box; width: 300px; height: 32px; maxWidth: none; margin: 10px 0px 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Work Sans", sans-serif; fontSize: 22px; fontWeight: 400; lineHeight: 32px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .map .info .btn
+       x   145  y   3240  w    71  h    40  vis  "Visit"
+      display: inline-block; position: static; boxSizing: border-box; width: 70.8125px; height: 40px; maxWidth: none; margin: 0px; padding: 8px 18px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 20px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 2px solid rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .footer
+       x     0  y   3325  w   360  h   495  vis  "Let's Talk! Wholesale Inquiry Contact U…"
+      display: block; position: static; boxSizing: border-box; width: 360px; height: 495px; maxWidth: 1940px; margin: 15px 0px 0px; padding: 0px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .footer .top
+       x     0  y   3325  w   360  h   425  vis  "Let's Talk! Wholesale Inquiry Contact U…"
+      display: block; position: static; boxSizing: border-box; width: 360px; height: 425px; maxWidth: none; margin: 0px; padding: 60px 30px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .footer .col [1 of 3]
+       x    30  y   3385  w   300  h    99  vis  "Let's Talk! Wholesale Inquiry Contact Us"
+      display: block; position: static; boxSizing: border-box; width: 300px; height: 99px; maxWidth: none; margin: 0px 0px 30px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .footer h1 [1 of 3]
+       x    30  y   3385  w   300  h    20  vis  "Let's Talk!"
+      display: block; position: static; boxSizing: border-box; width: 300px; height: 20px; maxWidth: none; margin: 0px 0px 15px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(179, 179, 179); fontFamily: Cardo, serif; fontSize: 15px; fontWeight: 700; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(179, 179, 179); boxShadow: none; opacity: 1; objectFit: fill
+  .footer li a [1 of 2]
+       x    30  y   3421  w   133  h    21  vis  "Wholesale Inquiry"
+      display: inline; position: static; boxSizing: border-box; width: auto; height: auto; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(179, 179, 179); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 24px; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(179, 179, 179); boxShadow: none; opacity: 1; objectFit: fill
+  .footer .connect a [1 of 3]
+       x   117  y   3567  w    34  h    21  vis  ""
+      display: inline; position: static; boxSizing: border-box; width: auto; height: auto; maxWidth: none; margin: 0px 5px 0px 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(179, 179, 179); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 24px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 0px none rgb(179, 179, 179); boxShadow: none; opacity: 1; objectFit: fill
+  .footer input.text
+       x    30  y   3655  w   227  h    34  vis  ""
+      display: inline-block; position: static; boxSizing: border-box; width: 226.688px; height: 34px; maxWidth: none; margin: 0px; padding: 6px 10px 5px; gap: normal; backgroundColor: rgb(255, 255, 255); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .footer input.btn
+       x   262  y   3655  w    58  h    35  vis  ""
+      display: inline-block; position: static; boxSizing: border-box; width: 58.3125px; height: 35px; maxWidth: none; margin: 0px 10px 0px 5px; padding: 6px 11px 5px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(179, 179, 179); fontFamily: Poppins, sans-serif; fontSize: 17px; fontWeight: 700; lineHeight: 20px; letterSpacing: normal; textTransform: none; textAlign: center; borderRadius: 0px; border: 2px solid rgb(179, 179, 179); boxShadow: none; opacity: 1; objectFit: fill
+  .footer .bottom
+       x     0  y   3750  w   360  h    70  vis  "© Copyright 2026, Little Wolf Coffee. P…"
+      display: flex; position: static; boxSizing: border-box; width: 360px; height: 70px; maxWidth: none; margin: 0px; padding: 15px; gap: normal; backgroundColor: rgb(244, 242, 241); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; letterSpacing: normal; textTransform: none; textAlign: start; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill
+  .footer .bottom .text [1 of 2]
+       x    15  y   3765  w   330  h    18  vis  "© Copyright 2026, Little Wolf Coffee."
+      display: block; position: static; boxSizing: border-box; width: 330px; height: 18px; maxWidth: none; margin: 0px; padding: 0px; gap: normal; backgroundColor: rgba(0, 0, 0, 0); backgroundImage: none; color: rgb(24, 143, 251); fontFamily: Poppins, sans-serif; fontSize: 14px; fontWeight: 400; lineHeight: 18px; letterSpacing: normal; textTransform: none; textAlign: left; borderRadius: 0px; border: 0px none rgb(24, 143, 251); boxShadow: none; opacity: 1; objectFit: fill

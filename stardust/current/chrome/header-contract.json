@@ -1,0 +1,490 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://littlewolf.coffee/",
+ "at": "2026-12-09T10:07:35.287Z",
+ "shots": "stardust/current/chrome/shots",
+ "widths": {
+  "390": {
+   "root": "#shopify-section-header",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>a",
+     "href": "https://apps.apple.com/us/app/id1287514760",
+     "expanded": null,
+     "rect": [
+      0,
+      0,
+      390,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Search",
+     "key": "search",
+     "role": "link",
+     "kind": "search",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>a:nth-of-type(2)",
+     "href": "https://littlewolf.coffee/search",
+     "expanded": null,
+     "rect": [
+      340,
+      39,
+      30,
+      30
+     ],
+     "actions": {}
+    },
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>div>a",
+     "href": "https://littlewolf.coffee/",
+     "expanded": null,
+     "rect": [
+      87,
+      41,
+      216,
+      35
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 93,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 93,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 93,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 93,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 0,
+   "truncated": null,
+   "loads": 2
+  },
+  "1440": {
+   "root": "#shopify-section-header",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>a",
+     "href": "https://apps.apple.com/us/app/id1287514760",
+     "expanded": null,
+     "rect": [
+      0,
+      0,
+      1440,
+      24
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 1,
+       "panel": {
+        "links": [
+         {
+          "text": "Shop Merch",
+          "href": "https://littlewolf.coffee/collections/merch"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         195,
+         1440,
+         400
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-001-link-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "leave": false
+     },
+     "children": []
+    },
+    {
+     "name": "Sign in",
+     "key": "sign in",
+     "role": "link",
+     "kind": "account",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>a:nth-of-type(1)",
+     "href": "https://littlewolf.coffee/a/account/login",
+     "expanded": null,
+     "rect": [
+      1311,
+      39,
+      30,
+      30
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Open this area in Google Maps (opens a new window)",
+          "href": "https://maps.google.com/maps?ll=42.689547,-70.850515&z=15&t=m&hl=en-US&gl=US&mapclient=apiv3"
+         },
+         {
+          "text": "Terms",
+          "href": "https://www.google.com/intl/en-US_US/help/terms_maps.html"
+         },
+         {
+          "text": "Report a map error",
+          "href": "https://www.google.com/maps/@42.6895469,-70.8505151,15z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3"
+         }
+        ],
+        "headings": [],
+        "images": 3,
+        "inputs": [],
+        "buttons": [
+         "Zoom in",
+         "Zoom out",
+         "Keyboard shortcuts"
+        ],
+        "options": 0,
+        "rect": [
+         35,
+         3164,
+         1369,
+         -2264
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [],
+       "shot": null
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "leave": false
+     },
+     "children": []
+    },
+    {
+     "name": "Search",
+     "key": "search",
+     "role": "link",
+     "kind": "search",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>a:nth-of-type(2)",
+     "href": "https://littlewolf.coffee/search",
+     "expanded": null,
+     "rect": [
+      1351,
+      39,
+      30,
+      30
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Open this area in Google Maps (opens a new window)",
+          "href": "https://maps.google.com/maps?ll=42.689547,-70.850515&z=15&t=m&hl=en-US&gl=US&mapclient=apiv3"
+         },
+         {
+          "text": "Terms",
+          "href": "https://www.google.com/intl/en-US_US/help/terms_maps.html"
+         },
+         {
+          "text": "Report a map error",
+          "href": "https://www.google.com/maps/@42.6895469,-70.8505151,15z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3"
+         }
+        ],
+        "headings": [],
+        "images": 15,
+        "inputs": [],
+        "buttons": [
+         "Zoom in",
+         "Zoom out",
+         "Keyboard shortcuts"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         2710,
+         1440,
+         -1809
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "linear",
+         "target": "div"
+        }
+       ],
+       "shot": null
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Your Cart",
+     "key": "your cart",
+     "role": "link",
+     "kind": "cart",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>a:nth-of-type(3)",
+     "href": "https://littlewolf.coffee/cart",
+     "expanded": null,
+     "rect": [
+      1391,
+      39,
+      30,
+      30
+     ],
+     "actions": {}
+    },
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>div>a",
+     "href": "https://littlewolf.coffee/",
+     "expanded": null,
+     "rect": [
+      570,
+      41,
+      300,
+      49
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Coffee",
+     "key": "coffee",
+     "role": "link",
+     "kind": "link",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>ul>li:nth-of-type(1)>a",
+     "href": "https://littlewolf.coffee/collections/coffee",
+     "expanded": null,
+     "rect": [
+      314,
+      115,
+      83,
+      40
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Merch",
+     "key": "merch",
+     "role": "link",
+     "kind": "link",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>ul>li:nth-of-type(2)>a",
+     "href": "https://littlewolf.coffee/pages/merch",
+     "expanded": null,
+     "rect": [
+      402,
+      115,
+      84,
+      40
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Subscriptions",
+     "key": "subscriptions",
+     "role": "link",
+     "kind": "link",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>ul>li:nth-of-type(3)>a",
+     "href": "https://littlewolf.coffee/pages/subscriptions-1",
+     "expanded": null,
+     "rect": [
+      490,
+      115,
+      153,
+      40
+     ],
+     "actions": {}
+    },
+    {
+     "name": "FAQ",
+     "key": "faq",
+     "role": "link",
+     "kind": "link",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>ul>li:nth-of-type(4)>a",
+     "href": "https://littlewolf.coffee/pages/faq",
+     "expanded": null,
+     "rect": [
+      648,
+      115,
+      53,
+      40
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Wholesale",
+     "key": "wholesale",
+     "role": "link",
+     "kind": "link",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>ul>li:nth-of-type(5)>a",
+     "href": "https://littlewolf.coffee/pages/wholesale",
+     "expanded": null,
+     "rect": [
+      706,
+      115,
+      120,
+      40
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Careers",
+     "key": "careers",
+     "role": "link",
+     "kind": "link",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>ul>li:nth-of-type(6)>a",
+     "href": "https://littlewolf.coffee/pages/careers",
+     "expanded": null,
+     "rect": [
+      831,
+      115,
+      95,
+      40
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Locations",
+     "key": "locations",
+     "role": "link",
+     "kind": "link",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>ul>li:nth-of-type(7)>a",
+     "href": "https://littlewolf.coffee/pages/cafe",
+     "expanded": null,
+     "rect": [
+      931,
+      115,
+      111,
+      40
+     ],
+     "actions": {}
+    },
+    {
+     "name": "About",
+     "key": "about",
+     "role": "link",
+     "kind": "link",
+     "sel": "#shopify-section-header>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>ul>li:nth-of-type(8)>a",
+     "href": "https://littlewolf.coffee/pages/about-us",
+     "expanded": null,
+     "rect": [
+      1047,
+      115,
+      79,
+      40
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 165,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 165,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 165,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 165,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 3,
+   "truncated": null,
+   "loads": 14
+  }
+ },
+ "probe": "coffee"
+}

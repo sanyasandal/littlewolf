@@ -1,0 +1,758 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-09T09:42:18.274Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "products-roasters-choice-comfort",
+  "url": "https://littlewolf.coffee/products/roasters-choice-comfort",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-09T09:42:18.274Z",
+  "finalUrl": "https://littlewolf.coffee/products/roasters-choice-comfort",
+  "title": "Roaster's Choice - Comfort – Little Wolf Coffee",
+  "description": "Indecisive? We'll pick our favorite, fresh offerings for you each subscription period. This variant will specifically be a lower acidity, fuller bodied offering whenever possible.  *Coffees are roasted every Monday and shipped Tuesday.  ** There is a minimum 2 order requirement before you are able to cancel your subscr",
+  "og": {
+    "title": "Roaster's Choice - Comfort",
+    "description": "Indecisive? We'll pick our favorite, fresh offerings for you each subscription period. This variant will specifically be a lower acidity, fuller bodied offering whenever possible.  *Coffees are roasted every Monday and shipped Tuesday.  ** There is a minimum 2 order requirement before you are able to cancel your subscr",
+    "image": "http://littlewolf.coffee/cdn/shop/products/LW_Comfort.png?v=1669654064",
+    "type": "product"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Roaster's Choice - Comfort"
+    },
+    {
+      "tag": "h2",
+      "text": "$18.00"
+    },
+    {
+      "tag": "h3",
+      "text": "Farm Info"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h3",
+      "text": "Shipping and Fulfilment"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h2",
+      "text": "You may also like"
+    },
+    {
+      "tag": "h1",
+      "text": "Let's Talk!"
+    },
+    {
+      "tag": "h1",
+      "text": "Connect with us"
+    },
+    {
+      "tag": "h1",
+      "text": "Sign up to our mailing list"
+    }
+  ],
+  "body": [
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Sign in",
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Get exclusive deals Subscribe for unique discounts",
+    "Get exclusive deals",
+    "Edit your subscription anytime Edit products, delivery schedule and more",
+    "Edit your subscription anytime",
+    "No commitment Easy to cancel if it’s not for you",
+    "No commitment",
+    "Indecisive? We'll pick our favorite, fresh offerings for you each subscription period. This variant will specifically be a lower acidity, fuller bodied offering whenever possible.",
+    "*Coffees are roasted every Monday and shipped Tuesday.",
+    "** There is a minimum 2 order requirement before you are able to cancel your subscription.",
+    "Wholesale Inquiry",
+    "Contact Us"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Sign in",
+      "href": "/a/account/login"
+    },
+    {
+      "label": "0",
+      "href": "/cart"
+    },
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Manage subscriptions",
+      "href": "/a/account/login"
+    },
+    {
+      "label": "Powered by",
+      "href": "https://skio.com/?utm_source=Little Wolf Coffee&utm_medium=details_popover"
+    },
+    {
+      "label": "Add to cart",
+      "href": null
+    },
+    {
+      "label": "From $17.00 Roaster's Choice - Decaf Little Wolf Coffee",
+      "href": "/products/roasters-choice-decaf?pr_prod_strat=jac&pr_rec_id=163a8f83d&pr_rec_pid=7159673487537&pr_ref_pid=7159655104689&pr_request_id=256f2c16-6f15-4f10-a774-f63e0b5b4d61-1796809332&pr_seq=uniform"
+    },
+    {
+      "label": "From $19.50 Roaster's Choice - Variety Little Wolf Coffee --5%",
+      "href": "/products/roasters-choice-variety?pr_prod_strat=e5_desc&pr_rec_id=163a8f83d&pr_rec_pid=7386403799217&pr_ref_pid=7159655104689&pr_request_id=256f2c16-6f15-4f10-a774-f63e0b5b4d61-1796809332&pr_seq=uniform"
+    },
+    {
+      "label": "From $23.00 Roaster's Choice Subscription - Exclusive Little Wolf Coffee",
+      "href": "/products/roasters-choice-exclusive?pr_prod_strat=e5_desc&pr_rec_id=163a8f83d&pr_rec_pid=7386433093809&pr_ref_pid=7159655104689&pr_request_id=256f2c16-6f15-4f10-a774-f63e0b5b4d61-1796809332&pr_seq=uniform"
+    },
+    {
+      "label": "From $17.50 Benito Herminio Ortiz Little Wolf Coffee",
+      "href": "/products/benito-herminio-ortiz?pr_prod_strat=jac&pr_rec_id=163a8f83d&pr_rec_pid=9213941317809&pr_ref_pid=7159655104689&pr_request_id=256f2c16-6f15-4f10-a774-f63e0b5b4d61-1796809332&pr_seq=uniform"
+    },
+    {
+      "label": "Wholesale Inquiry",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/pages/contact"
+    },
+    {
+      "label": "Little Wolf Coffee",
+      "href": "/"
+    },
+    {
+      "label": "Powered by Shopify",
+      "href": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+    }
+  ],
+  "links": [
+    "https://littlewolf.coffee/products/roasters-choice-comfort#MainContent",
+    "https://littlewolf.coffee/collections/coffee",
+    "https://littlewolf.coffee/pages/merch",
+    "https://littlewolf.coffee/pages/subscriptions-1",
+    "https://littlewolf.coffee/pages/faq",
+    "https://littlewolf.coffee/pages/wholesale",
+    "https://littlewolf.coffee/pages/careers",
+    "https://littlewolf.coffee/pages/cafe",
+    "https://littlewolf.coffee/pages/about-us",
+    "https://littlewolf.coffee/a/account/login",
+    "https://www.facebook.com/LittleWolfCoffee/",
+    "https://www.twitter.com/lilwolfcoffee",
+    "https://instagram.com/lilwolfcoffee",
+    "https://apps.apple.com/us/app/id1287514760",
+    "https://littlewolf.coffee/search",
+    "https://littlewolf.coffee/cart",
+    "https://littlewolf.coffee/",
+    "https://littlewolf.coffee/products/roasters-choice-comfort#",
+    "https://littlewolf.coffee/products/roasters-choice-comfort",
+    "https://skio.com/?utm_source=Little%20Wolf%20Coffee&utm_medium=details_popover",
+    "https://littlewolf.coffee/products/roasters-choice-decaf?pr_prod_strat=jac&pr_rec_id=163a8f83d&pr_rec_pid=7159673487537&pr_ref_pid=7159655104689&pr_request_id=256f2c16-6f15-4f10-a774-f63e0b5b4d61-1796809332&pr_seq=uniform",
+    "https://littlewolf.coffee/products/roasters-choice-variety?pr_prod_strat=e5_desc&pr_rec_id=163a8f83d&pr_rec_pid=7386403799217&pr_ref_pid=7159655104689&pr_request_id=256f2c16-6f15-4f10-a774-f63e0b5b4d61-1796809332&pr_seq=uniform",
+    "https://littlewolf.coffee/products/roasters-choice-exclusive?pr_prod_strat=e5_desc&pr_rec_id=163a8f83d&pr_rec_pid=7386433093809&pr_ref_pid=7159655104689&pr_request_id=256f2c16-6f15-4f10-a774-f63e0b5b4d61-1796809332&pr_seq=uniform",
+    "https://littlewolf.coffee/products/benito-herminio-ortiz?pr_prod_strat=jac&pr_rec_id=163a8f83d&pr_rec_pid=9213941317809&pr_ref_pid=7159655104689&pr_request_id=256f2c16-6f15-4f10-a774-f63e0b5b4d61-1796809332&pr_seq=uniform",
+    "https://littlewolf.coffee/pages/contact",
+    "https://www.shopify.com/?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/LW_Comfort_720x720.png?v=1669654064",
+        "alt": "Roaster's Choice - Comfort",
+        "w": 520,
+        "h": 720
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/LW_Decaf_1512x.png?v=1669654054",
+        "alt": "Roaster's Choice - Decaf",
+        "w": 1066,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/LW_Variety_1512x.png?v=1669654083",
+        "alt": "Roaster's Choice - Variety",
+        "w": 1066,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/LW_Exclusive_1512x.png?v=1669654048",
+        "alt": "Roaster's Choice Subscription - Exclusive",
+        "w": 1066,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LW_Benito_1512x.png?v=1794854225",
+        "alt": "Benito Herminio Ortiz",
+        "w": 1066,
+        "h": 1476
+      }
+    ],
+    "allImgCount": 7,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 9,
+    "mainTextLen": 34574,
+    "realImageCount": 7,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "ro.boldapps.net",
+        "path": "/api_public/checkout_processing",
+        "query": [
+          "_",
+          "shop_url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ro.boldapps.net/api_public/checkout_processing",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/roasters-choice-comfort.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 1411,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/products/roasters-choice-comfort.js",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/api/collect",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/api/collect",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/recommendations/products",
+        "query": [
+          "limit",
+          "product_id",
+          "section_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 1171,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/recommendations/products",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/logs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 3,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/logs",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/metrics",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 3,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/monorail/unstable/produce_batch",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 8,
+        "example": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "chimpstatic.com",
+        "path": "/pixel/v1/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/xml",
+        "status": 201,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://chimpstatic.com/pixel/v1/track",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.skio.com",
+        "path": "/storefront-http/get-skio-info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 16,
+        "hits": 1,
+        "example": "https://api.skio.com/storefront-http/get-skio-info",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_remote_ip.json",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 63,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_remote_ip.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_geolocation_info.json",
+        "query": [
+          "product_id",
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 81,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_geolocation_info.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/browsing_context_suggestions.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/browsing_context_suggestions.json",
+        "sameSite": true
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn.shopify.com",
+        "count": 21
+      },
+      {
+        "host": "mcjs.prd.a.intuit.com",
+        "count": 10
+      },
+      {
+        "host": "static.klaviyo.com",
+        "count": 8
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 4
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "count": 3
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "code.jquery.com",
+        "count": 1
+      },
+      {
+        "host": "ro.boldapps.net",
+        "count": 1
+      },
+      {
+        "host": "cdn.skio.com",
+        "count": 1
+      },
+      {
+        "host": "shop.app",
+        "count": 1
+      },
+      {
+        "host": "chimpstatic.com",
+        "count": 1
+      },
+      {
+        "host": "shopify.covet.pics",
+        "count": 1
+      },
+      {
+        "host": "formbuilder.hulkapps.com",
+        "count": 1
+      },
+      {
+        "host": "www.powr.io",
+        "count": 1
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      },
+      {
+        "host": "deliverytimer.herokuapp.com",
+        "count": 1
+      },
+      {
+        "host": "pc-quiz.s3.us-east-2.amazonaws.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "apple-pay-shop-capabilities",
+        "type": "application/json",
+        "bytes": 525,
+        "topLevelKeys": [
+          "shopId",
+          "countryCode",
+          "currencyCode",
+          "merchantCapabilities",
+          "merchantId",
+          "merchantName",
+          "requiredBillingContactFields",
+          "requiredShippingContactFields",
+          "shippingType",
+          "supportedNetworks",
+          "total",
+          "shopifyPaymentsEnabled"
+        ]
+      },
+      {
+        "id": "shopify-features",
+        "type": "application/json",
+        "bytes": 179,
+        "topLevelKeys": [
+          "accessToken",
+          "betas",
+          "domain",
+          "predictiveSearch",
+          "shopId",
+          "locale"
+        ]
+      },
+      {
+        "id": "shop-js-analytics",
+        "type": "application/json",
+        "bytes": 22,
+        "topLevelKeys": [
+          "pageType"
+        ]
+      },
+      {
+        "id": "ProductJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 11623,
+        "topLevelKeys": [
+          "id",
+          "title",
+          "handle",
+          "description",
+          "published_at",
+          "created_at",
+          "vendor",
+          "type",
+          "tags",
+          "price",
+          "price_min",
+          "price_max"
+        ]
+      },
+      {
+        "id": "ModelJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 18,
+        "topLevelKeys": []
+      }
+    ],
+    "globalState": [
+      "Shopify"
+    ],
+    "frameworkHints": [
+      "shopify"
+    ],
+    "forms": [
+      {
+        "action": "https://littlewolf.coffee/cart/add",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 4,
+        "fieldNames": [
+          "size",
+          "id"
+        ],
+        "search": false
+      },
+      {
+        "action": "https://littlewolf.coffee/contact",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "contact[email]"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 5,
+      "thirdPartyEndpoints": 7,
+      "thirdPartyScriptHosts": 17,
+      "inlineDataBlobs": 5,
+      "forms": 2,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/products-roasters-choice-comfort.png",
+  "renderedHtml": "pages/products-roasters-choice-comfort.html",
+  "type": "program",
+  "template": "product",
+  "slots": {
+    "product-title": "Roaster's Choice - Comfort",
+    "price": "$18.00",
+    "compare-at-price": null,
+    "variant-options": [
+      {
+        "name": "size",
+        "value": "8oz"
+      },
+      {
+        "name": "size",
+        "value": "2lb"
+      },
+      {
+        "name": "size",
+        "value": "5lb"
+      }
+    ],
+    "variants": [
+      {
+        "id": "41528476238001",
+        "label": "8oz - $18.00 USD"
+      },
+      {
+        "id": "41528476270769",
+        "label": "2lb - $56.00 USD"
+      },
+      {
+        "id": "41528476303537",
+        "label": "5lb - $125.00 USD"
+      }
+    ],
+    "selling-plan": {
+      "vendor": "skio",
+      "present": true
+    },
+    "add-to-cart": {
+      "label": "Add to cart",
+      "action": "/cart/add"
+    },
+    "delivery-countdown": false,
+    "description": {
+      "headings": [],
+      "paragraphs": [
+        "Indecisive? We'll pick our favorite, fresh offerings for you each subscription period. This variant will specifically be a lower acidity, fuller bodied offering whenever possible.",
+        "*Coffees are roasted every Monday and shipped Tuesday.",
+        "** There is a minimum 2 order requirement before you are able to cancel your subscription."
+      ],
+      "images": [],
+      "links": []
+    },
+    "accordions": [
+      {
+        "title": "Farm Info",
+        "body": ""
+      },
+      {
+        "title": "Shipping and Fulfilment",
+        "body": ""
+      }
+    ],
+    "gallery": [
+      "//littlewolf.coffee/cdn/shop/products/LW_Comfort_1024x1024.png?v=1669654064"
+    ],
+    "recommendations": [
+      {
+        "title": "Roaster's Choice - Decaf",
+        "price": "From $17.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/roasters-choice-decaf?pr_prod_strat=jac&pr_rec_id=163a8f83d&pr_rec_pid=7159673487537&pr_ref_pid=7159655104689&pr_request_id=256f2c16-6f15-4f10-a774-f63e0b5b4d61-1796809332&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/LW_Decaf_590x590.png?v=1669654054"
+      },
+      {
+        "title": "Roaster's Choice - Variety",
+        "price": "From $19.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": "--5%",
+        "href": "/products/roasters-choice-variety?pr_prod_strat=e5_desc&pr_rec_id=163a8f83d&pr_rec_pid=7386403799217&pr_ref_pid=7159655104689&pr_request_id=256f2c16-6f15-4f10-a774-f63e0b5b4d61-1796809332&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/LW_Variety_590x590.png?v=1669654083"
+      },
+      {
+        "title": "Roaster's Choice Subscription - Exclusive",
+        "price": "From $23.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/roasters-choice-exclusive?pr_prod_strat=e5_desc&pr_rec_id=163a8f83d&pr_rec_pid=7386433093809&pr_ref_pid=7159655104689&pr_request_id=256f2c16-6f15-4f10-a774-f63e0b5b4d61-1796809332&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/LW_Exclusive_590x590.png?v=1669654048"
+      },
+      {
+        "title": "Benito Herminio Ortiz",
+        "price": "From $17.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/benito-herminio-ortiz?pr_prod_strat=jac&pr_rec_id=163a8f83d&pr_rec_pid=9213941317809&pr_ref_pid=7159655104689&pr_request_id=256f2c16-6f15-4f10-a774-f63e0b5b4d61-1796809332&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/files/LW_Benito_590x590.png?v=1794854225"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1200 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-09T10:02:07.037Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/pages/*.json (66)",
+      "stardust/current/pages/*.html (66)",
+      "https://littlewolf.coffee/cdn/shop/t/31/assets/colors.css",
+      "https://littlewolf.coffee/cdn/shop/t/31/assets/customFonts.css"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.10.0",
+    "track": "site-scope",
+    "notes": [
+      "Shopify theme assets under /cdn/shop/t/31 (style.css, colors.css, customFonts.css, bold.css, bold-custom.css).",
+      "Cross-page radius mode 40px (variant pills on product pages) differs from area mode 3px (buttons/inputs); the home page carries no 40px pills."
+    ]
+  },
+  "site": {
+    "name": "Little Wolf Coffee",
+    "tagline": "Good Coffee & Companions",
+    "originUrl": "https://littlewolf.coffee",
+    "platform": "Shopify"
+  },
+  "origins": [
+    {
+      "origin": "https://littlewolf.coffee",
+      "role": "primary",
+      "pages": 66
+    }
+  ],
+  "logo": {
+    "kind": "raster",
+    "file": "stardust/current/assets/logo.png",
+    "format": "png",
+    "intrinsic": "441x72 (2x of the 300px slot)",
+    "sourceSelector": "#shopify-section-header a.logo img",
+    "url": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x@2x.png?v=1613662133",
+    "alt": "Little Wolf Coffee",
+    "variantsCaptured": [
+      "blue wordmark PNG (1x/2x/3x srcset)"
+    ],
+    "variantsNotCaptured": [
+      "SVG",
+      "monochrome / inverse"
+    ],
+    "censusLogo": {
+      "source": "none",
+      "url": null,
+      "selector": null
+    }
+  },
+  "favicon": {
+    "file": "stardust/current/assets/favicon.png",
+    "url": "https://littlewolf.coffee/cdn/shop/files/symbol_3x_compact_76498f14-9297-41eb-85be-3d463b0eae97_32x32.png?v=1646229005"
+  },
+  "palette": [
+    {
+      "value": "#188ffb",
+      "role": "primary",
+      "occurrences": 6620,
+      "bgArea": 47065330,
+      "usedAs": [
+        "text",
+        "border",
+        "link",
+        "background",
+        "button-border",
+        "button-text",
+        "button-background",
+        "heading"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/pages/privacy",
+          "selector": "#shopify-section-header > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > ul > li:nth-of-type(1) > a > span",
+          "prop": "text"
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/privacy",
+          "selector": "#MainContent > div:nth-of-type(1) > div:nth-of-type(1) > div > div > div > p:nth-of-type(1)",
+          "prop": "text"
+        },
+        {
+          "url": "https://littlewolf.coffee/pages/privacy",
+          "selector": "div:nth-of-type(1) > div > div > div > table:nth-of-type(1) > tbody > tr:nth-of-type(1) > td:nth-of-type(1)",
+          "prop": "border"
+        }
+      ]
+    },
+    {
+      "value": "#ffffff",
+      "role": "surface / on-primary",
+      "occurrences": 2764,
+      "bgArea": 3860956,
+      "usedAs": [
+        "text",
+        "link",
+        "background",
+        "button-text"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/collections/shop",
+          "selector": "#shopify-section-header > div:nth-of-type(1) > div > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://littlewolf.coffee/collections/coffee",
+          "selector": "#shopify-section-header > div:nth-of-type(1) > div > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://littlewolf.coffee/collections/merch",
+          "selector": "#shopify-section-header > div:nth-of-type(1) > div > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#f4f2f1",
+      "role": "background",
+      "occurrences": 1355,
+      "bgArea": 432711870,
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/pages/merch",
+          "selector": null,
+          "prop": "background"
+        },
+        {
+          "url": "https://littlewolf.coffee/",
+          "selector": null,
+          "prop": "background"
+        },
+        {
+          "url": "https://littlewolf.coffee/products/xbloom-studio",
+          "selector": null,
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "value": "#b3b3b3",
+      "role": "text-secondary (inactive variant pills, borders)",
+      "occurrences": 2090,
+      "bgArea": 64753,
+      "usedAs": [
+        "text",
+        "border",
+        "background",
+        "link",
+        "button-border",
+        "button-text",
+        "heading"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/products/xbloom-studio",
+          "selector": "#ProductSelect-option-0 > label:nth-of-type(2)",
+          "prop": "text"
+        },
+        {
+          "url": "https://littlewolf.coffee/products/little-wolf-online-gift-card",
+          "selector": "#ProductSelect-option-0 > label:nth-of-type(2)",
+          "prop": "text"
+        },
+        {
+          "url": "https://littlewolf.coffee/products/crewneck-sweater",
+          "selector": "#ProductSelect-option-0 > label:nth-of-type(2)",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#333333",
+      "role": "text-body (accordion copy)",
+      "occurrences": 140,
+      "bgArea": 0,
+      "usedAs": [
+        "text",
+        "link"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/products/companion",
+          "selector": "form > div:nth-of-type(5) > details > div > ul > li:nth-of-type(1) > div:nth-of-type(2) > p",
+          "prop": "text"
+        },
+        {
+          "url": "https://littlewolf.coffee/products/companion-blend-subscription",
+          "selector": "form > div:nth-of-type(5) > details > div > ul > li:nth-of-type(1) > div:nth-of-type(2) > p",
+          "prop": "text"
+        },
+        {
+          "url": "https://littlewolf.coffee/products/gift-subscription",
+          "selector": "form > div:nth-of-type(5) > details > div > ul > li:nth-of-type(1) > div:nth-of-type(2) > p",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#ffffff80",
+      "role": "unclassified",
+      "occurrences": 132,
+      "bgArea": 0,
+      "usedAs": [
+        "border"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/",
+          "selector": "#shopify-section-header > div:nth-of-type(1) > div > div:nth-of-type(2) > p",
+          "prop": "border"
+        },
+        {
+          "url": "https://littlewolf.coffee/blogs/blog",
+          "selector": "#shopify-section-header > div:nth-of-type(1) > div > div:nth-of-type(2) > p",
+          "prop": "border"
+        },
+        {
+          "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum",
+          "selector": "#shopify-section-header > div:nth-of-type(1) > div > div:nth-of-type(2) > p",
+          "prop": "border"
+        }
+      ]
+    },
+    {
+      "value": "#0089ff",
+      "role": "accent (delivery-countdown banner ground)",
+      "occurrences": 128,
+      "bgArea": 3000960,
+      "usedAs": [
+        "background",
+        "border"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/products/banko-chelchele",
+          "selector": "#delivery_timer_wrapper1",
+          "prop": "background"
+        },
+        {
+          "url": "https://littlewolf.coffee/products/benito-herminio-ortiz",
+          "selector": "#delivery_timer_wrapper1",
+          "prop": "background"
+        },
+        {
+          "url": "https://littlewolf.coffee/products/carlos-amaya",
+          "selector": "#delivery_timer_wrapper1",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "value": "#ffb2c5",
+      "role": "accent-pink (countdown digits)",
+      "occurrences": 128,
+      "bgArea": 0,
+      "usedAs": [
+        "text"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/products/banko-chelchele",
+          "selector": "#delivery_timer_wrapper1 > b > i > span",
+          "prop": "text"
+        },
+        {
+          "url": "https://littlewolf.coffee/products/benito-herminio-ortiz",
+          "selector": "#delivery_timer_wrapper1 > b > i > span",
+          "prop": "text"
+        },
+        {
+          "url": "https://littlewolf.coffee/products/carlos-amaya",
+          "selector": "#delivery_timer_wrapper1 > b > i > span",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#888888",
+      "role": "text-muted",
+      "occurrences": 60,
+      "bgArea": 0,
+      "usedAs": [
+        "text"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/products/companion",
+          "selector": "form > div:nth-of-type(5) > details > div > ul > li:nth-of-type(1) > div:nth-of-type(2) > small",
+          "prop": "text"
+        },
+        {
+          "url": "https://littlewolf.coffee/products/companion-blend-subscription",
+          "selector": "form > div:nth-of-type(5) > details > div > ul > li:nth-of-type(1) > div:nth-of-type(2) > small",
+          "prop": "text"
+        },
+        {
+          "url": "https://littlewolf.coffee/products/gift-subscription",
+          "selector": "form > div:nth-of-type(5) > details > div > ul > li:nth-of-type(1) > div:nth-of-type(2) > small",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#7cc0fd",
+      "role": "primary-hover",
+      "occurrences": 24,
+      "bgArea": 0,
+      "usedAs": [
+        "border"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum",
+          "selector": "#comment-author",
+          "prop": "border"
+        },
+        {
+          "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+          "selector": "#comment-author",
+          "prop": "border"
+        },
+        {
+          "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-2",
+          "selector": "#comment-author",
+          "prop": "border"
+        }
+      ]
+    },
+    {
+      "value": "#000000",
+      "role": "black",
+      "occurrences": 11,
+      "bgArea": 0,
+      "usedAs": [
+        "text",
+        "link"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/",
+          "selector": "div > div:nth-of-type(3) > div:nth-of-type(15) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > button",
+          "prop": "text"
+        },
+        {
+          "url": "https://littlewolf.coffee/",
+          "selector": "div > div:nth-of-type(3) > div:nth-of-type(15) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > button",
+          "prop": "text"
+        },
+        {
+          "url": "https://littlewolf.coffee/",
+          "selector": "div > div > div:nth-of-type(3) > div:nth-of-type(15) > div > div:nth-of-type(4) > div:nth-of-type(2) > a",
+          "prop": "link"
+        }
+      ]
+    },
+    {
+      "value": "#3b5998",
+      "role": "facebook (social brand)",
+      "occurrences": 8,
+      "bgArea": 10368,
+      "usedAs": [
+        "background"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum",
+          "selector": "div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1)",
+          "prop": "background"
+        },
+        {
+          "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+          "selector": "div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1)",
+          "prop": "background"
+        },
+        {
+          "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-2",
+          "selector": "div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1)",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "value": "#4099ff",
+      "role": "twitter (social brand)",
+      "occurrences": 8,
+      "bgArea": 10368,
+      "usedAs": [
+        "background"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum",
+          "selector": "div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(2)",
+          "prop": "background"
+        },
+        {
+          "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+          "selector": "div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(2)",
+          "prop": "background"
+        },
+        {
+          "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-2",
+          "selector": "div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(2)",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "value": "#c2ebff",
+      "role": "map water (Google Maps tiles)",
+      "occurrences": 4,
+      "bgArea": 2010960,
+      "usedAs": [
+        "background"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/pages/subscriptions-1",
+          "selector": "#quiz-kit-content",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "value": "#ff2a00",
+      "role": "alert (exclusive-subscription warning copy)",
+      "occurrences": 4,
+      "bgArea": 0,
+      "usedAs": [
+        "text"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/products/roasters-choice-exclusive",
+          "selector": "div:nth-of-type(2) > form > div:nth-of-type(6) > div:nth-of-type(2) > div > h2 > span > strong",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#e5e3df",
+      "role": "map land (Google Maps tiles)",
+      "occurrences": 2,
+      "bgArea": 842100,
+      "usedAs": [
+        "background"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/",
+          "selector": "#MainContent > div:nth-of-type(1) > div:nth-of-type(4) > div > div:nth-of-type(1) > div > div",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "value": "#ffffffd9",
+      "role": "unclassified",
+      "occurrences": 1,
+      "bgArea": 109500,
+      "usedAs": [
+        "background"
+      ],
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/",
+          "selector": "#MainContent > div:nth-of-type(1) > div:nth-of-type(4) > div > div:nth-of-type(2)",
+          "prop": "background"
+        }
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": "Cardo",
+    "bodyFamily": "Maison Regular",
+    "families": [
+      {
+        "family": "Cardo",
+        "count": 968,
+        "headings": 964,
+        "text": 2,
+        "buttons": 2,
+        "role": "headings (700) — h1 40px, h2 29px, h3 18px"
+      },
+      {
+        "family": "Maison Regular",
+        "count": 454,
+        "headings": 0,
+        "text": 454,
+        "buttons": 0,
+        "role": "body text (15px)"
+      },
+      {
+        "family": "fortescue-bold",
+        "count": 276,
+        "headings": 276,
+        "text": 0,
+        "buttons": 0,
+        "role": "display titles (feature rows, about hero)"
+      },
+      {
+        "family": "Poppins",
+        "count": 146,
+        "headings": 0,
+        "text": 2,
+        "buttons": 144,
+        "role": "buttons (17px)"
+      },
+      {
+        "family": "Work Sans",
+        "count": 16,
+        "headings": 16,
+        "text": 0,
+        "buttons": 0,
+        "role": "minor headings"
+      }
+    ],
+    "files": [
+      {
+        "family": "Cardo",
+        "weight": 700,
+        "file": "assets/fonts/cardo_n7.d1764502b55968f897125797ed59f6abd5dc8593.woff2",
+        "licence": "OFL (Google Fonts, served from the Shopify font CDN)"
+      },
+      {
+        "family": "Maison Regular",
+        "file": "assets/fonts/MaisonWEB-Regular.woff2",
+        "licence": "commercial (Milieu Grotesque) — self-hosting needs the owner's web licence"
+      },
+      {
+        "family": "fortescue-bold",
+        "file": "assets/fonts/fortescue-bold.woff2",
+        "licence": "commercial / unknown — owner to confirm"
+      },
+      {
+        "family": "Poppins",
+        "weights": [
+          400,
+          700
+        ],
+        "file": "assets/fonts/poppins_n4.*.woff2, poppins_n7.*.woff2",
+        "licence": "OFL"
+      },
+      {
+        "family": "Work Sans",
+        "weights": [
+          "400",
+          "400i",
+          "700",
+          "700i"
+        ],
+        "file": "assets/fonts/worksans_*.woff2",
+        "licence": "OFL"
+      }
+    ],
+    "sizes": [
+      {
+        "px": 90,
+        "count": 3,
+        "headings": 3,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 60,
+        "count": 1,
+        "headings": 1,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 48,
+        "count": 2,
+        "headings": 2,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 43.2,
+        "count": 1,
+        "headings": 1,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 40,
+        "count": 115,
+        "headings": 115,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 32,
+        "count": 36,
+        "headings": 36,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 30,
+        "count": 93,
+        "headings": 93,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 29,
+        "count": 90,
+        "headings": 90,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 28,
+        "count": 4,
+        "headings": 4,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 25,
+        "count": 1,
+        "headings": 1,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 24,
+        "count": 2,
+        "headings": 2,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 22,
+        "count": 2,
+        "headings": 2,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 20,
+        "count": 2,
+        "headings": 0,
+        "text": 2,
+        "buttons": 0
+      },
+      {
+        "px": 18.72,
+        "count": 136,
+        "headings": 136,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 18,
+        "count": 362,
+        "headings": 362,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 17,
+        "count": 134,
+        "headings": 2,
+        "text": 0,
+        "buttons": 132
+      },
+      {
+        "px": 16,
+        "count": 10,
+        "headings": 8,
+        "text": 2,
+        "buttons": 0
+      },
+      {
+        "px": 15,
+        "count": 844,
+        "headings": 398,
+        "text": 434,
+        "buttons": 12
+      },
+      {
+        "px": 14.4,
+        "count": 20,
+        "headings": 0,
+        "text": 20,
+        "buttons": 0
+      },
+      {
+        "px": 13,
+        "count": 2,
+        "headings": 0,
+        "text": 0,
+        "buttons": 2
+      }
+    ],
+    "levels": {
+      "h1": {
+        "fontSize": 40,
+        "fontWeight": "700",
+        "count": 115,
+        "score": 750.67
+      },
+      "h2": {
+        "fontSize": 29,
+        "fontWeight": "700",
+        "count": 90,
+        "score": 481.46
+      },
+      "h3": {
+        "fontSize": 18,
+        "fontWeight": "700",
+        "count": 160,
+        "score": 398.45
+      },
+      "h4": {
+        "fontSize": 16,
+        "fontWeight": "400",
+        "count": 8,
+        "score": 45.25
+      },
+      "h5": {
+        "fontSize": 15,
+        "fontWeight": "400",
+        "count": 2,
+        "score": 21.21
+      }
+    },
+    "weights": [
+      {
+        "weight": "700",
+        "count": 1142,
+        "headings": 1010,
+        "text": 0,
+        "buttons": 132
+      },
+      {
+        "weight": "400",
+        "count": 712,
+        "headings": 242,
+        "text": 458,
+        "buttons": 12
+      },
+      {
+        "weight": "500",
+        "count": 2,
+        "headings": 2,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "weight": "600",
+        "count": 2,
+        "headings": 0,
+        "text": 0,
+        "buttons": 2
+      },
+      {
+        "weight": "900",
+        "count": 2,
+        "headings": 2,
+        "text": 0,
+        "buttons": 0
+      }
+    ],
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "sizes": [
+        90,
+        60,
+        48,
+        40,
+        32,
+        30,
+        29,
+        18.72,
+        18,
+        17,
+        15,
+        14.4
+      ],
+      "note": "no consistent ratio (h1 40 → h2 29 → h3 18; one-off 90/60/48 display sizes)"
+    }
+  },
+  "spacing": {
+    "baseUnit": null,
+    "note": "not measured by the census"
+  },
+  "motifs": {
+    "borderRadius": {
+      "mode": "40px",
+      "areaMode": "3px",
+      "pill": "50%",
+      "occurrences": [
+        {
+          "value": "40px",
+          "count": 248,
+          "sources": [
+            {
+              "url": "https://littlewolf.coffee/products/banko-chelchele",
+              "selector": "#ProductSelect-option-0 > label:nth-of-type(1)"
+            },
+            {
+              "url": "https://littlewolf.coffee/products/banko-chelchele",
+              "selector": "#ProductSelect-option-0 > label:nth-of-type(2)"
+            },
+            {
+              "url": "https://littlewolf.coffee/products/banko-chelchele",
+              "selector": "#ProductSelect-option-0 > label:nth-of-type(3)"
+            }
+          ]
+        },
+        {
+          "value": "50%",
+          "count": 110,
+          "sources": [
+            {
+              "url": "https://littlewolf.coffee/",
+              "selector": "a > div > div > div > div > div:nth-of-type(2) > div > span"
+            },
+            {
+              "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum",
+              "selector": "div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum",
+              "selector": "div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(2)"
+            }
+          ]
+        },
+        {
+          "value": "3px",
+          "count": 80,
+          "sources": [
+            {
+              "url": "https://littlewolf.coffee/products/banko-chelchele",
+              "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > form > div:nth-of-type(6) > div:nth-of-type(1) > button"
+            },
+            {
+              "url": "https://littlewolf.coffee/products/benito-herminio-ortiz",
+              "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > form > div:nth-of-type(6) > div:nth-of-type(1) > button"
+            },
+            {
+              "url": "https://littlewolf.coffee/products/carlos-amaya",
+              "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > form > div:nth-of-type(6) > div:nth-of-type(1) > button"
+            }
+          ]
+        },
+        {
+          "value": "100%",
+          "count": 60,
+          "sources": [
+            {
+              "url": "https://littlewolf.coffee/products/companion",
+              "selector": "div:nth-of-type(2) > form > div:nth-of-type(5) > details > div > ul > li:nth-of-type(1) > div:nth-of-type(1)"
+            },
+            {
+              "url": "https://littlewolf.coffee/products/companion",
+              "selector": "div:nth-of-type(2) > form > div:nth-of-type(5) > details > div > ul > li:nth-of-type(2) > div:nth-of-type(1)"
+            },
+            {
+              "url": "https://littlewolf.coffee/products/companion",
+              "selector": "div:nth-of-type(2) > form > div:nth-of-type(5) > details > div > ul > li:nth-of-type(3) > div:nth-of-type(1)"
+            }
+          ]
+        },
+        {
+          "value": "5px",
+          "count": 20,
+          "sources": [
+            {
+              "url": "https://littlewolf.coffee/products/companion",
+              "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > form > div:nth-of-type(5) > details > div"
+            },
+            {
+              "url": "https://littlewolf.coffee/products/companion-blend-subscription",
+              "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > form > div:nth-of-type(5) > details > div"
+            },
+            {
+              "url": "https://littlewolf.coffee/products/gift-subscription",
+              "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > form > div:nth-of-type(5) > details > div"
+            }
+          ]
+        },
+        {
+          "value": "100px",
+          "count": 2,
+          "sources": [
+            {
+              "url": "https://littlewolf.coffee/pages/subscriptions-1",
+              "selector": "#quiz-kit-intro-button"
+            }
+          ]
+        },
+        {
+          "value": "2px",
+          "count": 2,
+          "sources": [
+            {
+              "url": "https://littlewolf.coffee/",
+              "selector": "div:nth-of-type(1) > div > div > div:nth-of-type(3) > div:nth-of-type(12) > div > div > div"
+            }
+          ]
+        }
+      ]
+    },
+    "shadows": [
+      {
+        "value": "rgba(23, 24, 24, 0.05) 0px 0px 5px 0px, rgba(0, 0, 0, 0.07) 0px 1px 2px 0px",
+        "count": 20,
+        "sources": [
+          {
+            "url": "https://littlewolf.coffee/products/companion",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > form > div:nth-of-type(5) > details > div"
+          },
+          {
+            "url": "https://littlewolf.coffee/products/companion-blend-subscription",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > form > div:nth-of-type(5) > details > div"
+          },
+          {
+            "url": "https://littlewolf.coffee/products/gift-subscription",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > form > div:nth-of-type(5) > details > div"
+          }
+        ]
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.3) 0px 1px 4px -1px",
+        "count": 2,
+        "sources": [
+          {
+            "url": "https://littlewolf.coffee/",
+            "selector": "div:nth-of-type(1) > div > div > div:nth-of-type(3) > div:nth-of-type(12) > div > div > div"
+          }
+        ]
+      }
+    ],
+    "gradients": [],
+    "patterns": [
+      "hand-drawn single-colour blue wolf illustrations on feature rows",
+      "outlined blue buttons with transparent ground",
+      "40px rounded-pill variant selectors",
+      "<details> accordions with a + marker",
+      "full-width blue delivery-countdown banner (product pages)",
+      "Google map band with white info card (home)"
+    ]
+  },
+  "hover": [
+    {
+      "kind": "link",
+      "count": 8,
+      "from": {
+        "color": "rgb(24, 143, 251)"
+      },
+      "to": {
+        "color": "rgb(124, 192, 253)"
+      },
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/collections/canal-products",
+          "selector": "#shopify-section-footer > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a"
+        },
+        {
+          "url": "https://littlewolf.coffee/collections/equipment",
+          "selector": "#shopify-section-footer > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a"
+        },
+        {
+          "url": "https://littlewolf.coffee/collections/wholesale",
+          "selector": "#shopify-section-footer > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a"
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "count": 4,
+      "from": {
+        "color": "rgb(24, 143, 251)",
+        "borderColor": "rgb(24, 143, 251)"
+      },
+      "to": {
+        "color": "rgb(124, 192, 253)",
+        "borderColor": "rgb(124, 192, 253)"
+      },
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/",
+          "selector": "#MainContent > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > a"
+        },
+        {
+          "url": "https://littlewolf.coffee/",
+          "selector": "#MainContent > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > a"
+        },
+        {
+          "url": "https://littlewolf.coffee/blogs/blog",
+          "selector": "#MainContent > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > a"
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "count": 1,
+      "from": {
+        "backgroundColor": "rgb(24, 143, 251)",
+        "color": "rgb(255, 255, 255)"
+      },
+      "to": {
+        "backgroundColor": "rgb(255, 255, 255)",
+        "color": "rgb(24, 143, 251)"
+      },
+      "sources": [
+        {
+          "url": "https://littlewolf.coffee/pages/subscriptions-1",
+          "selector": "#quiz-kit-intro-button"
+        }
+      ]
+    }
+  ],
+  "componentStyle": {
+    "buttons": "outlined: #188ffb border and text, transparent ground; hover → #7cc0fd (census hover[])",
+    "links": "#188ffb; hover #7cc0fd",
+    "forms": "footer newsletter email input + Join button"
+  },
+  "systemComponents": [
+    {
+      "kind": "header",
+      "occurrences": 66,
+      "variants": 1,
+      "ctaLabels": [
+        "Coffee",
+        "Merch",
+        "Subscriptions",
+        "FAQ",
+        "Wholesale",
+        "Careers",
+        "Locations",
+        "About",
+        "Sign in",
+        "Search",
+        "Cart"
+      ],
+      "notes": "hamburger side-nav drawer (nav, social, App Store link), centred logo, account/search/cart icons, nav row with active underline, search overlay form → /search, side-cart drawer"
+    },
+    {
+      "kind": "footer",
+      "occurrences": 66,
+      "variants": 1,
+      "headingSequence": [
+        "Let's Talk!",
+        "Connect with us",
+        "Sign up to our mailing list"
+      ],
+      "ctaLabels": [
+        "Wholesale Inquiry",
+        "Contact Us"
+      ],
+      "notes": "3 columns + newsletter form (Shopify customer form posting to /contact#newsletterFooter), copyright, Powered by Shopify"
+    },
+    {
+      "kind": "faq-accordion",
+      "occurrences": 8,
+      "headingSequence": [
+        "FAQ",
+        "When are orders roasted/shipped?",
+        "What about if I place an order during the day on Wednesday?",
+        "Tell me more about the Exclusive Subscription (ex. when does it ship).",
+        "What time are pickup orders ready?"
+      ],
+      "notes": "trailing section of the Shopify page template on every /pages/* page except merch, subscribe, subscriptions-1"
+    },
+    {
+      "kind": "product-recommendations",
+      "occurrences": 40,
+      "headingSequence": [
+        "You may also like"
+      ]
+    }
+  ],
+  "iconFont": null,
+  "voice": {
+    "heroHeadline": "Good Coffee & Companions",
+    "heroLede": "We source the highest quality coffee and roast it with care, but believe a cup can only be as good as the company you share it with.",
+    "tagline": "Little Wolf Coffee Roasters is a specialty coffee roaster based out of Ipswich, MA dedicated to helping you fall in love with coffee all over again. We roast small, micro, batches of coffee from the best micro-lots and farms across the world. All of our coffee is seasonal and roasted with artisan care.",
+    "ctaSamples": [
+      "Shop now",
+      "Shop Coffee",
+      "Shop Merch",
+      "About Us",
+      "Add to cart"
+    ],
+    "heroImage": {
+      "url": "https://littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709",
+      "source": "home slideshow slide 1 (css background on .slideshow-image-*)"
+    },
+    "heroMedium": null,
+    "heroMediumNote": "slick carousel of 3 still photos — not a moving medium"
+  },
+  "voiceTable": {
+    "ctaFrequency": [
+      [
+        "Add to cart",
+        32
+      ],
+      [
+        "Unavailable",
+        8
+      ],
+      [
+        "Send",
+        4
+      ],
+      [
+        "Shop now",
+        2
+      ],
+      [
+        "Shop Coffee",
+        1
+      ],
+      [
+        "Shop Merch",
+        1
+      ],
+      [
+        "read entire article",
+        1
+      ]
+    ],
+    "ctaFrequencyNote": "in-content buttons, distinct pages; chrome labels (nav, Wholesale Inquiry, Contact Us, Sign in) are on all 66",
+    "headingFrequency": [
+      [
+        "Let's Talk!",
+        66
+      ],
+      [
+        "Connect with us",
+        66
+      ],
+      [
+        "Sign up to our mailing list",
+        66
+      ],
+      [
+        "Farm Info",
+        40
+      ],
+      [
+        "Shipping and Fulfilment",
+        40
+      ],
+      [
+        "You may also like",
+        40
+      ],
+      [
+        "FAQ",
+        8
+      ]
+    ],
+    "headingsUppercasePercent": 0,
+    "imgAltEmptyPercent": 8,
+    "imgAltGeneric": 0,
+    "contentFreeLinks": {
+      "here": [
+        "pages-subscriptions-1",
+        "pages-wholesale"
+      ]
+    }
+  },
+  "crossPromo": {
+    "detected": false
+  },
+  "embedDominance": [
+    {
+      "slug": "pages-careers",
+      "host": "formbuilder.hulkapps.com",
+      "dominated": true
+    },
+    {
+      "slug": "pages-subscriptions-1",
+      "host": "Quiz Kit (d38jc50suw8dg3.cloudfront.net)",
+      "dominated": true
+    },
+    {
+      "slug": "pages-subscribe",
+      "host": "Smartrr app section",
+      "dominated": true
+    }
+  ],
+  "register": "brand"
+}

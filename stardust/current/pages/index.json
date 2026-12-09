@@ -1,0 +1,949 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-09T09:40:51.091Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "index",
+  "url": "https://littlewolf.coffee/",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-09T09:40:51.091Z",
+  "finalUrl": "https://littlewolf.coffee/",
+  "title": "Little Wolf Coffee Roasters",
+  "description": "Little Wolf Coffee Roasters is a specialty coffee roaster based out of Ipswich, MA dedicated to helping you fall in love with coffee all over again. We roast small, micro, batches of coffee from the best micro-lots and farms across the world. All of our coffee is seasonal and roasted with artisan care.",
+  "og": {
+    "title": "Little Wolf Coffee Roasters",
+    "description": "Little Wolf Coffee Roasters is a specialty coffee roaster based out of Ipswich, MA dedicated to helping you fall in love with coffee all over again. We roast small, micro, batches of coffee from the best micro-lots and farms across the world. All of our coffee is seasonal and roasted with artisan care.",
+    "image": "http://littlewolf.coffee/cdn/shop/files/Wolf_Motorcycle.png?v=1613727898",
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Good Coffee & Companions"
+    },
+    {
+      "tag": "h1",
+      "text": "Our Cafe and Roastery"
+    },
+    {
+      "tag": "h1",
+      "text": "Let's Talk!"
+    },
+    {
+      "tag": "h1",
+      "text": "Connect with us"
+    },
+    {
+      "tag": "h1",
+      "text": "Sign up to our mailing list"
+    }
+  ],
+  "body": [
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Sign in",
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "We source the highest quality coffee and roast it with care, but believe a cup can only be as good as the company you share it with.",
+    "129 High Street",
+    "Ipswich, MA 01938",
+    "978-517-2975",
+    "Mon - Fri, 7am - 3pm",
+    "Sat - Sun 8am - 3pm",
+    "Wholesale Inquiry",
+    "Contact Us"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Sign in",
+      "href": "/a/account/login"
+    },
+    {
+      "label": "0",
+      "href": "/cart"
+    },
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Previous",
+      "href": null
+    },
+    {
+      "label": "Next",
+      "href": null
+    },
+    {
+      "label": "1",
+      "href": null
+    },
+    {
+      "label": "2",
+      "href": null
+    },
+    {
+      "label": "3",
+      "href": null
+    },
+    {
+      "label": "About Us",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "#image-template--16036021862577__featured-products-product-0 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/dive_wolf_660x660.png?v=1646225204); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/dive_wolf_660x660.png?v=1646225204') 1x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf_660x660@2x.png?v=1646225204') 2x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf_660x660@3x.png?v=1646225204') 3x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf.png?v=1646225204') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021862577__featured-products-product-0 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/dive_wolf_512x.png?v=1646225204); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/dive_wolf_512x.png?v=1646225204') 1x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf_512x@2x.png?v=1646225204') 2x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf_512x@3x.png?v=1646225204') 3x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf.png?v=1646225204') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021862577__featured-products-product-0 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/dive_wolf_384x.png?v=1646225204); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/dive_wolf_384x.png?v=1646225204') 1x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf_384x@2x.png?v=1646225204') 2x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf_384x@3x.png?v=1646225204') 3x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf.png?v=1646225204') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021862577__featured-products-product-0 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/dive_wolf_620x.png?v=1646225204); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/dive_wolf_620x.png?v=1646225204') 1x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf_620x@2x.png?v=1646225204') 2x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf_620x@3x.png?v=1646225204') 3x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf.png?v=1646225204') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021862577__featured-products-product-0 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/dive_wolf_512x.png?v=1646225204); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/dive_wolf_512x.png?v=1646225204') 1x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf_512x@2x.png?v=1646225204') 2x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf_512x@3x.png?v=1646225204') 3x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf.png?v=1646225204') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021862577__featured-products-product-0 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/dive_wolf_375x.png?v=1646225204); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/dive_wolf_375x.png?v=1646225204') 1x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf_375x@2x.png?v=1646225204') 2x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf_375x@3x.png?v=1646225204') 3x, url('//littlewolf.coffee/cdn/shop/files/dive_wolf.png?v=1646225204') 4x ); } } @media (max-width: 620px){ #image-template--16036021862577__featured-products-product-0{ height: calc((100vw - 30px) * 1.1711899791231732); } }",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Coffee Coffee Shopnow",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "#image-template--16036021862577__featured-products-product-1 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/juggle_wolf_660x660.png?v=1646225367); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_660x660.png?v=1646225367') 1x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_660x660@2x.png?v=1646225367') 2x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_660x660@3x.png?v=1646225367') 3x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf.png?v=1646225367') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021862577__featured-products-product-1 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x.png?v=1646225367); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x.png?v=1646225367') 1x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x@2x.png?v=1646225367') 2x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x@3x.png?v=1646225367') 3x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf.png?v=1646225367') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021862577__featured-products-product-1 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/juggle_wolf_384x.png?v=1646225367); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_384x.png?v=1646225367') 1x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_384x@2x.png?v=1646225367') 2x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_384x@3x.png?v=1646225367') 3x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf.png?v=1646225367') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021862577__featured-products-product-1 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/juggle_wolf_620x.png?v=1646225367); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_620x.png?v=1646225367') 1x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_620x@2x.png?v=1646225367') 2x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_620x@3x.png?v=1646225367') 3x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf.png?v=1646225367') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021862577__featured-products-product-1 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x.png?v=1646225367); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x.png?v=1646225367') 1x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x@2x.png?v=1646225367') 2x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x@3x.png?v=1646225367') 3x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf.png?v=1646225367') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021862577__featured-products-product-1 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/juggle_wolf_375x.png?v=1646225367); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_375x.png?v=1646225367') 1x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_375x@2x.png?v=1646225367') 2x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_375x@3x.png?v=1646225367') 3x, url('//littlewolf.coffee/cdn/shop/files/juggle_wolf.png?v=1646225367') 4x ); } } @media (max-width: 620px){ #image-template--16036021862577__featured-products-product-1{ height: calc((100vw - 30px) * 1.6195652173913044); } }",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "Subscribe Subscribe Shopnow",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "#image-template--16036021862577__featured-products-f07362de-912a-4d37-8259-5d355492418c .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_660x660.png?v=1646225430); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_660x660.png?v=1646225430') 1x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_660x660@2x.png?v=1646225430') 2x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_660x660@3x.png?v=1646225430') 3x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf.png?v=1646225430') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021862577__featured-products-f07362de-912a-4d37-8259-5d355492418c .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x.png?v=1646225430); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x.png?v=1646225430') 1x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x@2x.png?v=1646225430') 2x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x@3x.png?v=1646225430') 3x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf.png?v=1646225430') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021862577__featured-products-f07362de-912a-4d37-8259-5d355492418c .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_384x.png?v=1646225430); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_384x.png?v=1646225430') 1x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_384x@2x.png?v=1646225430') 2x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_384x@3x.png?v=1646225430') 3x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf.png?v=1646225430') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021862577__featured-products-f07362de-912a-4d37-8259-5d355492418c .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_620x.png?v=1646225430); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_620x.png?v=1646225430') 1x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_620x@2x.png?v=1646225430') 2x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_620x@3x.png?v=1646225430') 3x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf.png?v=1646225430') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021862577__featured-products-f07362de-912a-4d37-8259-5d355492418c .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x.png?v=1646225430); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x.png?v=1646225430') 1x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x@2x.png?v=1646225430') 2x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x@3x.png?v=1646225430') 3x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf.png?v=1646225430') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021862577__featured-products-f07362de-912a-4d37-8259-5d355492418c .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_375x.png?v=1646225430); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_375x.png?v=1646225430') 1x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_375x@2x.png?v=1646225430') 2x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_375x@3x.png?v=1646225430') 3x, url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf.png?v=1646225430') 4x ); } } @media (max-width: 620px){ #image-template--16036021862577__featured-products-f07362de-912a-4d37-8259-5d355492418c{ height: calc((100vw - 30px) * 0.976890756302521); } }",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Merch Merch Shopnow",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Keyboard shortcuts",
+      "href": null
+    },
+    {
+      "label": "Terms",
+      "href": "https://www.google.com/intl/en-US_US/help/terms_maps.html"
+    },
+    {
+      "label": "Report a map error",
+      "href": "https://www.google.com/maps/@42.6895469,-70.8505151,15z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3"
+    },
+    {
+      "label": "Visit",
+      "href": "https://maps.google.com?daddr=125A High Street Ipswich, MA 01938"
+    },
+    {
+      "label": "Wholesale Inquiry",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/pages/contact"
+    },
+    {
+      "label": "Little Wolf Coffee",
+      "href": "/"
+    },
+    {
+      "label": "Powered by Shopify",
+      "href": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+    }
+  ],
+  "links": [
+    "https://littlewolf.coffee/#MainContent",
+    "https://littlewolf.coffee/collections/coffee",
+    "https://littlewolf.coffee/pages/merch",
+    "https://littlewolf.coffee/pages/subscriptions-1",
+    "https://littlewolf.coffee/pages/faq",
+    "https://littlewolf.coffee/pages/wholesale",
+    "https://littlewolf.coffee/pages/careers",
+    "https://littlewolf.coffee/pages/cafe",
+    "https://littlewolf.coffee/pages/about-us",
+    "https://littlewolf.coffee/a/account/login",
+    "https://www.facebook.com/LittleWolfCoffee/",
+    "https://www.twitter.com/lilwolfcoffee",
+    "https://instagram.com/lilwolfcoffee",
+    "https://apps.apple.com/us/app/id1287514760",
+    "https://littlewolf.coffee/search",
+    "https://littlewolf.coffee/cart",
+    "https://littlewolf.coffee/",
+    "https://littlewolf.coffee/#",
+    "https://littlewolf.coffee/collections/merch",
+    "https://maps.google.com/maps?ll=42.689547,-70.850515&z=15&t=m&hl=en-US&gl=US&mapclient=apiv3",
+    "https://www.google.com/intl/en-US_US/help/terms_maps.html",
+    "https://www.google.com/maps/@42.6895469,-70.8505151,15z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3",
+    "https://maps.google.com/?daddr=125A%20High%20Street%20Ipswich,%20MA%2001938",
+    "https://littlewolf.coffee/pages/contact",
+    "https://www.shopify.com/?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://maps.gstatic.com/mapfiles/api-3/images/spotlight-poi3.png",
+        "alt": "",
+        "w": 26,
+        "h": 37
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9934!3i12079!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9934!3i12080!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9934!3i12078!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9935!3i12078!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9936!3i12078!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9936!3i12079!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9935!3i12079!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9933!3i12080!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9933!3i12079!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9932!3i12079!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9937!3i12079!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9932!3i12080!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9932!3i12078!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9936!3i12080!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9935!3i12080!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9933!3i12078!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9937!3i12078!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      },
+      {
+        "src": "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1814adab743a69f2&version=sdk-16555643999593093355&pb=!1m5!1m4!1i15!2i9937!3i12080!4i256!2m3!1e0!2sm!3i806573290!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
+        "alt": "",
+        "w": 256,
+        "h": 256
+      }
+    ],
+    "allImgCount": 34,
+    "cssBackgrounds": [
+      "https://littlewolf.coffee/cdn/shop/files/IMG_6806_1512x.jpg?v=1669667344",
+      "https://littlewolf.coffee/cdn/shop/files/7B4A3342_1512x.jpg?v=1646243709",
+      "https://littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1512x.jpg?v=1646243133",
+      "https://littlewolf.coffee/cdn/shop/files/dive_wolf_660x660.png?v=1646225204",
+      "https://littlewolf.coffee/cdn/shop/files/juggle_wolf_660x660.png?v=1646225367",
+      "https://littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_660x660.png?v=1646225430"
+    ],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 5,
+    "mainTextLen": 55189,
+    "realImageCount": 21,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json",
+        "query": [],
+        "resourceType": "other",
+        "contentType": "application/speculationrules+json",
+        "status": 200,
+        "bytes": 578,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "ro.boldapps.net",
+        "path": "/api_public/checkout_processing",
+        "query": [
+          "_",
+          "shop_url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ro.boldapps.net/api_public/checkout_processing",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/api/collect",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/api/collect",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "api.skio.com",
+        "path": "/storefront-http/get-skio-info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 16,
+        "hits": 1,
+        "example": "https://api.skio.com/storefront-http/get-skio-info",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "shop.app",
+        "path": "/pay/session",
+        "query": [
+          "shop_id",
+          "token",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 18,
+        "hits": 1,
+        "example": "https://shop.app/pay/session",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/metrics",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 6,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "maps.googleapis.com",
+        "path": "/maps/api/mapsjs/gen_204",
+        "query": [
+          "csp_test"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 23,
+        "hits": 1,
+        "example": "https://maps.googleapis.com/maps/api/mapsjs/gen_204",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/g/collect",
+        "query": [
+          "_ee",
+          "_fv",
+          "_nsi",
+          "_p",
+          "_s",
+          "_ss",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "frm",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "ngs",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://www.google-analytics.com/g/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/monorail/unstable/produce_batch",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 7,
+        "example": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/shopify_pay/accelerated_checkout",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/shopify_pay/accelerated_checkout",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "maps.googleapis.com",
+        "path": "/maps/api/mapsjs/mapConfigs:batchGet",
+        "query": [
+          "alt",
+          "language",
+          "major_version",
+          "map_ids",
+          "map_type",
+          "minor_version",
+          "region"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json+protobuf",
+        "status": 200,
+        "bytes": 2418,
+        "hits": 1,
+        "example": "https://maps.googleapis.com/maps/api/mapsjs/mapConfigs:batchGet",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/logs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 1,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/logs",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_remote_ip.json",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 63,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_remote_ip.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "maps.googleapis.com",
+        "path": "/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json+protobuf",
+        "status": 200,
+        "bytes": 6128,
+        "hits": 1,
+        "example": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_geolocation_info.json",
+        "query": [
+          "product_id",
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 81,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_geolocation_info.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/browsing_context_suggestions.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/browsing_context_suggestions.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/view.json",
+        "query": [
+          "country_code",
+          "product_id",
+          "province",
+          "routes",
+          "shop",
+          "shop_locale",
+          "variant_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 92,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/view.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "chimpstatic.com",
+        "path": "/pixel/v1/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/xml",
+        "status": 201,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://chimpstatic.com/pixel/v1/track",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn.shopify.com",
+        "count": 21
+      },
+      {
+        "host": "maps.googleapis.com",
+        "count": 11
+      },
+      {
+        "host": "mcjs.prd.a.intuit.com",
+        "count": 10
+      },
+      {
+        "host": "static.klaviyo.com",
+        "count": 8
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 3
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "code.jquery.com",
+        "count": 1
+      },
+      {
+        "host": "ro.boldapps.net",
+        "count": 1
+      },
+      {
+        "host": "cdn.skio.com",
+        "count": 1
+      },
+      {
+        "host": "shop.app",
+        "count": 1
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      },
+      {
+        "host": "shopify.covet.pics",
+        "count": 1
+      },
+      {
+        "host": "formbuilder.hulkapps.com",
+        "count": 1
+      },
+      {
+        "host": "www.powr.io",
+        "count": 1
+      },
+      {
+        "host": "chimpstatic.com",
+        "count": 1
+      },
+      {
+        "host": "pc-quiz.s3.us-east-2.amazonaws.com",
+        "count": 1
+      },
+      {
+        "host": "deliverytimer.herokuapp.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "apple-pay-shop-capabilities",
+        "type": "application/json",
+        "bytes": 525,
+        "topLevelKeys": [
+          "shopId",
+          "countryCode",
+          "currencyCode",
+          "merchantCapabilities",
+          "merchantId",
+          "merchantName",
+          "requiredBillingContactFields",
+          "requiredShippingContactFields",
+          "shippingType",
+          "supportedNetworks",
+          "total",
+          "shopifyPaymentsEnabled"
+        ]
+      },
+      {
+        "id": "shopify-features",
+        "type": "application/json",
+        "bytes": 179,
+        "topLevelKeys": [
+          "accessToken",
+          "betas",
+          "domain",
+          "predictiveSearch",
+          "shopId",
+          "locale"
+        ]
+      },
+      {
+        "id": "shop-js-analytics",
+        "type": "application/json",
+        "bytes": 20,
+        "topLevelKeys": [
+          "pageType"
+        ]
+      }
+    ],
+    "globalState": [
+      "Shopify"
+    ],
+    "frameworkHints": [
+      "shopify"
+    ],
+    "forms": [
+      {
+        "action": "https://littlewolf.coffee/contact",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "contact[email]"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 1,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 5,
+      "thirdPartyEndpoints": 13,
+      "thirdPartyScriptHosts": 18,
+      "inlineDataBlobs": 3,
+      "forms": 1,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/index.png",
+  "renderedHtml": "pages/index.html",
+  "type": "landing",
+  "template": "index",
+  "slots": {
+    "hero-slides": [
+      {
+        "heading": "Good Coffee & Companions",
+        "cta": null,
+        "image": "//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709"
+      },
+      {
+        "heading": null,
+        "cta": {
+          "label": "Shop Coffee",
+          "href": "/collections/coffee"
+        },
+        "image": "//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133"
+      },
+      {
+        "heading": null,
+        "cta": {
+          "label": "Shop Merch",
+          "href": "/collections/merch"
+        },
+        "image": "//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344"
+      }
+    ],
+    "lede": {
+      "headings": [],
+      "paragraphs": [
+        "We source the highest quality coffee and roast it with care, but believe a cup can only be as good as the company you share it with."
+      ],
+      "images": [],
+      "links": [
+        {
+          "label": "About Us",
+          "href": "/pages/about-us"
+        }
+      ]
+    },
+    "feature-rows": [
+      {
+        "title": "Coffee",
+        "cta": {
+          "label": "Shopnow",
+          "href": "/collections/coffee"
+        },
+        "image": null
+      },
+      {
+        "title": "Subscribe",
+        "cta": {
+          "label": "Shopnow",
+          "href": "/pages/subscriptions-1"
+        },
+        "image": null
+      },
+      {
+        "title": "Merch",
+        "cta": {
+          "label": "Shopnow",
+          "href": "/pages/merch"
+        },
+        "image": null
+      }
+    ],
+    "map-card": {
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Our Cafe and Roastery"
+        }
+      ],
+      "paragraphs": [
+        "129 High Street",
+        "Ipswich, MA 01938",
+        "978-517-2975",
+        "Mon - Fri, 7am - 3pm",
+        "Sat - Sun 8am - 3pm"
+      ],
+      "images": [],
+      "links": [
+        {
+          "label": "Visit",
+          "href": "https://maps.google.com?daddr=125A High Street Ipswich, MA 01938"
+        }
+      ]
+    }
+  }
+}

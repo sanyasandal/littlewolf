@@ -1,0 +1,770 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-12-09T09:46:11.000Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://littlewolf.coffee/"
+  ],
+  "reachSource": "stardust/first-page/current/pages"
+ },
+ "pages": {
+  "/": {
+   "url": "https://littlewolf.coffee/",
+   "status": 200,
+   "host": "littlewolf.coffee",
+   "title": "Little Wolf Coffee Roasters",
+   "forms": [
+    {
+     "name": "search-bar",
+     "action": "https://littlewolf.coffee/search",
+     "method": "get",
+     "role": "search",
+     "inChrome": false,
+     "fields": 1,
+     "signature": [
+      "search:q"
+     ],
+     "hidden": [
+      "type",
+      "options[prefix]"
+     ],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "newsletterFooter",
+     "action": "https://littlewolf.coffee/contact#newsletterFooter",
+     "method": "post",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "email:contact[email]"
+     ],
+     "hidden": [
+      "form_type",
+      "utf8",
+      "contact[tags]"
+     ],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Your Cart",
+     "textLen": 9,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 1,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://littlewolf.coffee/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-83689649@1/sandbox/modern/",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": "https://littlewolf.coffee/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0541/sandbox/modern/",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": null,
+     "w": 1380,
+     "h": 545
+    },
+    {
+     "src": "https://littlewolf.coffee/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-83689649@1/sandbox/modern/",
+     "title": null,
+     "w": 4,
+     "h": 4
+    },
+    {
+     "src": "https://littlewolf.coffee/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0541/sandbox/modern/",
+     "title": null,
+     "w": 4,
+     "h": 4
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://littlewolf.coffee/a/account/login",
+    "https://littlewolf.coffee/a/account/login",
+    "https://littlewolf.coffee/a/account/login"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": [
+     "https://apps.apple.com/us/app/id1287514760"
+    ]
+   },
+   "cms": {
+    "Shopify": [
+     "shop",
+     "locale",
+     "currency",
+     "country",
+     "theme",
+     "cdnHost",
+     "routes",
+     "shopJsCdnBaseUrl",
+     "SignInWithShop",
+     "loadFeatures",
+     "autoloadFeatures",
+     "featureAssets",
+     "ce_forms",
+     "captcha",
+     "webmcp",
+     "PaymentButton",
+     "analytics",
+     "evids",
+     "modules",
+     "remoteProductTracker",
+     "actions",
+     "trackingConsent",
+     "customerPrivacy"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "Shopify"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 37,
+   "inlineFetch": true,
+   "mainText": 794,
+   "domAddedAfterLoad": 244,
+   "hosts": {
+    "littlewolf.coffee": 233,
+    "cdn.shopify.com": 23,
+    "code.jquery.com": 1,
+    "ro.boldapps.net": 2,
+    "shop.app": 3,
+    "cdn.skio.com": 1,
+    "connect.facebook.net": 2,
+    "maps.googleapis.com": 14,
+    "www.googletagmanager.com": 1,
+    "otlp-http-production.shopifysvc.com": 8,
+    "static.klaviyo.com": 8,
+    "static-tracking.klaviyo.com": 3,
+    "www.google-analytics.com": 1,
+    "deliverytimer.herokuapp.com": 4,
+    "api.skio.com": 1,
+    "maps.gstatic.com": 3,
+    "www.powr.io": 1,
+    "formbuilder.hulkapps.com": 1,
+    "chimpstatic.com": 2,
+    "shopify.covet.pics": 1,
+    "cdn.jsdelivr.net": 3,
+    "mcjs.prd.a.intuit.com": 10,
+    "mapsresources-pa.googleapis.com": 18,
+    "pc-quiz.s3.us-east-2.amazonaws.com": 1,
+    "fonts.googleapis.com": 2,
+    "fonts.gstatic.com": 1
+   },
+   "thirdPartyHosts": [
+    "cdn.shopify.com",
+    "code.jquery.com",
+    "ro.boldapps.net",
+    "shop.app",
+    "cdn.skio.com",
+    "connect.facebook.net",
+    "maps.googleapis.com",
+    "www.googletagmanager.com",
+    "otlp-http-production.shopifysvc.com",
+    "static.klaviyo.com",
+    "static-tracking.klaviyo.com",
+    "www.google-analytics.com",
+    "deliverytimer.herokuapp.com",
+    "api.skio.com",
+    "maps.gstatic.com",
+    "www.powr.io",
+    "formbuilder.hulkapps.com",
+    "chimpstatic.com",
+    "shopify.covet.pics",
+    "cdn.jsdelivr.net",
+    "mcjs.prd.a.intuit.com",
+    "mapsresources-pa.googleapis.com",
+    "pc-quiz.s3.us-east-2.amazonaws.com",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+   ],
+   "scripts": [
+    "https://littlewolf.coffee/cdn/shop/t/31/assets/bold-helper-functions.js?v=154418591126499311001684932354",
+    "https://code.jquery.com/jquery-3.2.1.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+    "https://cdn.shopify.com/storefront/standard-actions.js",
+    "https://ro.boldapps.net/v2_ui/js/ro.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.document_DMcRsBXN.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.window_CAbVMZox.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.init-shop-cart-sync_Dt6WMeGn.en.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.init_D9SOv4ZB.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.casing_U_9x-Om3.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.shop-cart-sync_AbckRc55.en.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.v4_C3N_0s0v.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.defineInitFunction_DyjeAYT_.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useUserRecognitionSignal_DAMpk8wr.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.networkErrorMessages_Du380vAr.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.storage_n5jjEbMM.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.authorize_DINGMyE5.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useEventListener_CKWEviJ5.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.hooks_C1fX6yo8.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_DutSSBUO.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.validators_BbO3UEjF.esm.js",
+    "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.register_CXRE7NDV.esm.js",
+    "https://littlewolf.coffee/cdn/shop/t/31/assets/colors.js?v=15587250900420947361686845809",
+    "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js",
+    "https://cdn.shopify.com/extensions/01a23048-69c7-7009-9fcb-1921d7763654/delivery-timer-55/assets/global_deliverytimer.min.js",
+    "https://littlewolf.coffee/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-ca187c03.js?v=20250812",
+    "https://littlewolf.coffee/checkouts/internal/preloads.js?locale=en-US",
+    "https://littlewolf.coffee/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js",
+    "https://littlewolf.coffee/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.2.min.js",
+    "https://shop.app/checkouts/internal/preloads.js?locale=en-US&shop_id=16338209",
+    "https://littlewolf.coffee/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+    "https://littlewolf.coffee/cdn/wpm/b517eed15w99d63b05pbbd1414fm5ce255ddm.js",
+    "https://cdn.skio.com/scripts/shopify/head/shopify.ba9807f79b5cdb6483d5.js",
+    "https://littlewolf.coffee/cdn/shopifycloud/storefront/assets/storefront/remote_product_tracking-91d95044.js",
+    "https://littlewolf.coffee/cdn/shop/t/31/assets/colors.js?v=15587250900420947361686845809&enable_js_minification=1",
+    "https://littlewolf.coffee/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/web-pixel-shopify-app-pixel@0541/sandbox/worker.modern.js",
+    "https://littlewolf.coffee/cdn/shopifycloud/storefront/assets/storefront/webmcp-698053e7.js",
+    "https://littlewolf.coffee/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/web-pixel-1579942065@6c9b18e5cfd1870efdf1e745ae1f8553/sandbox/worker.modern.js",
+    "https://littlewolf.coffee/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/web-pixel-1482784945@be6f9f0c0e5fcbc42746cfafa4c0097f/sandbox/worker.modern.js",
+    "https://littlewolf.coffee/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/web-pixel-815694001@8b4008b7d9cf69ef6aab7ff3dbda8179/sandbox/worker.modern.js",
+    "https://littlewolf.coffee/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/app/web-pixel-264470705@a6ce8061732bdfe2a46c8bf6249c8175~2/pixel.modern.js",
+    "https://littlewolf.coffee/cdn/wpm/s517eed15w99d63b05pbbd1414fm5ce255ddm.js",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://connect.facebook.net/signals/config/234055648217822?v=2.9.444&r=stable&domain=littlewolf.coffee&hme=520755091a26c01ca1286305fa9b29af6c497bb0eb26570c772d7916674b2633&ex_mb=_____________________",
+    "https://maps.googleapis.com/maps/api/js?key=AIzaSyBKEx8zeO0So20g-cbaGjA9SSW4Z6nPAIQ&_=1796809571483",
+    "https://maps.googleapis.com/maps-api-v3/api/js/67/3d/common.js",
+    "https://maps.googleapis.com/maps-api-v3/api/js/67/3d/geocoder.js",
+    "https://maps.googleapis.com/maps-api-v3/api/js/67/3d/util.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-7Q53CJ92TJ",
+    "https://static.klaviyo.com/onsite/js/V7D6rL/klaviyo.js?company_id=V7D6rL",
+    "https://static.klaviyo.com/onsite/js/runtime.2cf9d317eb834.js?cb=2",
+    "https://static-tracking.klaviyo.com/onsite/js/post_identification_sync.060724981540b.js?cb=2",
+    "https://static-tracking.klaviyo.com/onsite/js/static.9ccd7583a0f34.js?cb=2",
+    "https://static-tracking.klaviyo.com/onsite/js/fender_analytics.7879768d3c0f7.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/event_adapter.0d429ea74df0e.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/vendors~atlas~reviews~telemetry~static~in_app_forms~signup_forms~fender_analytics~post_identification_sync~web_personalization~~client_identity~server_side_cookies",
+    "https://static.klaviyo.com/onsite/js/sharedUtils.cdf3b13b8348f.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/vendors~in_app_forms~signup_forms~onsite-triggering-v2~telemetry~~client_identity~onsite-personalization.6fa5ced814782.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/vendors~Render~ClientStore~~~onsite-back-in-stock.7f4f70ae133ea.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/8293.f6468d5a634d4.js?cb=2"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "littlewolf.coffee",
+     "path": "/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/speculationrules+json",
+     "example": "https://littlewolf.coffee/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json"
+    },
+    {
+     "method": "POST",
+     "host": "littlewolf.coffee",
+     "path": "/api/collect",
+     "query": [],
+     "status": 204,
+     "contentType": "",
+     "example": "https://littlewolf.coffee/api/collect"
+    },
+    {
+     "method": "POST",
+     "host": "littlewolf.coffee",
+     "path": "/.well-known/shopify/monorail/unstable/produce_batch",
+     "query": [],
+     "status": 200,
+     "contentType": "",
+     "example": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch"
+    },
+    {
+     "method": "POST",
+     "host": "littlewolf.coffee",
+     "path": "/shopify_pay/accelerated_checkout",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://littlewolf.coffee/shopify_pay/accelerated_checkout"
+    },
+    {
+     "method": "GET",
+     "host": "littlewolf.coffee",
+     "path": "/browsing_context_suggestions.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://littlewolf.coffee/browsing_context_suggestions.json"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET ro.boldapps.net/api_public/checkout_processing",
+    "GET shop.app/pay/session",
+    "GET maps.googleapis.com/maps/api/mapsjs/gen_204",
+    "POST otlp-http-production.shopifysvc.com/v1/metrics",
+    "POST www.google-analytics.com/g/collect",
+    "GET deliverytimer.herokuapp.com/output/get_remote_ip.json",
+    "POST api.skio.com/storefront-http/get-skio-info",
+    "GET deliverytimer.herokuapp.com/output/get_geolocation_info.json",
+    "POST otlp-http-production.shopifysvc.com/v1/logs",
+    "GET maps.googleapis.com/maps/api/mapsjs/mapConfigs:batchGet",
+    "GET deliverytimer.herokuapp.com/output/view.json",
+    "POST maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+    "POST chimpstatic.com/pixel/v1/track"
+   ],
+   "postBodies": [
+    {
+     "url": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+     "body": "{\"resourceMetrics\":[{\"resource\":{\"attributes\":[{\"key\":\"service.name\",\"value\":{\"stringValue\":\"web-pixels-manager\"}}]},\"scopeMetrics\":[{\"scope\":{\"name\":\"open-telemetry-mini-client\",\"version\":\"1.1.0\",\"attributes\":[]},\"metrics\":[{\"name\":\"web_pixels_manager_feature_usage\",\"unit\":\"1\",\"sum\":{\"aggregationTemporality\":1,\"isMonotonic\":true,\"dataPoints\":[{\"startTimeUnixNano\":1796809571451000000,\"timeUnixNano"
+    },
+    {
+     "url": "https://api.skio.com/storefront-http/get-skio-info",
+     "body": "{\"hostname\":\"littlewolf.coffee\"}"
+    },
+    {
+     "url": "https://littlewolf.coffee/api/collect",
+     "body": "{\"v\":1,\"s\":{\"wd\":false,\"ua\":false,\"cf\":true,\"be\":true,\"nm\":false,\"nc\":false,\"ka\":false,\"sa\":false,\"ta\":false,\"pt\":false,\"mp\":false,\"sd\":false},\"l\":\"2.8.0\"}"
+    },
+    {
+     "url": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+     "body": "{\"events\":[{\"schema_id\":\"web_pixels_manager_init/3.2\",\"payload\":{\"version\":\"517eed15w99d63b05pbbd1414fm5ce255dd\",\"bundle_target\":\"modern\",\"page_url\":\"https://littlewolf.coffee/\",\"shop_id\":16338209,\"surface\":\"storefront-renderer\",\"status\":\"initialized\",\"user_can_be_tracked\":\"true\"},\"metadata\":{\"event_created_at_ms\":1796809571454}},{\"schema_id\":\"web_pixels_manager_event_publish/1.7\",\"payload\":{\"vers"
+    },
+    {
+     "url": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+     "body": "{\"resourceMetrics\":[{\"resource\":{\"attributes\":[{\"key\":\"service.name\",\"value\":{\"stringValue\":\"shop-js\"}}]},\"scopeMetrics\":[{\"scope\":{\"name\":\"open-telemetry-mini-client\",\"version\":\"1.1.0\",\"attributes\":[]},\"metrics\":[{\"name\":\"shop_js_cart_sync_transfer_session_attempted\",\"unit\":\"1\",\"sum\":{\"aggregationTemporality\":1,\"isMonotonic\":true,\"dataPoints\":[{\"startTimeUnixNano\":1796809571525000000,\"timeUnixNan"
+    },
+    {
+     "url": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+     "body": "{\"events\":[{\"schema_id\":\"web_pixels_manager_pixel_register/3.8\",\"payload\":{\"version\":\"517eed15w99d63b05pbbd1414fm5ce255dd\",\"page_url\":\"https://littlewolf.coffee/\",\"shop_id\":16338209,\"surface\":\"storefront-renderer\",\"pixel_id\":\"264470705\",\"pixel_app_id\":\"2329312\",\"pixel_source\":\"APP\",\"pixel_runtime_context\":\"OPEN\",\"pixel_script_version\":\"a6ce8061732bdfe2a46c8bf6249c8175\",\"pixel_configuration\":\"{\\\"pi"
+    },
+    {
+     "url": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+     "body": "{\"events\":[{\"schema_id\":\"web_pixels_manager_subscriber_event_emit/4.1\",\"payload\":{\"version\":\"517eed15w99d63b05pbbd1414fm5ce255dd\",\"bundle_target\":\"modern\",\"page_url\":\"https://littlewolf.coffee/\",\"shop_id\":16338209,\"surface\":\"storefront-renderer\",\"pixel_id\":\"264470705\",\"pixel_app_id\":\"2329312\",\"pixel_source\":\"APP\",\"pixel_runtime_context\":\"OPEN\",\"pixel_script_version\":\"a6ce8061732bdfe2a46c8bf6249c81"
+    },
+    {
+     "url": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+     "body": "{\"events\":[{\"schema_id\":\"web_pixels_manager_pixel_register/3.8\",\"payload\":{\"version\":\"517eed15w99d63b05pbbd1414fm5ce255dd\",\"page_url\":\"https://littlewolf.coffee/\",\"shop_id\":16338209,\"surface\":\"storefront-renderer\",\"pixel_id\":\"shopify-app-pixel\",\"pixel_app_id\":\"shopify-pixel\",\"pixel_source\":\"APP\",\"pixel_runtime_context\":\"STRICT\",\"pixel_script_version\":\"0541\",\"pixel_configuration\":\"{}\",\"pixel_event_"
+    },
+    {
+     "url": "https://littlewolf.coffee/shopify_pay/accelerated_checkout",
+     "body": "{\"shop_pay_redirect\":\"pending\"}"
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-7Q53CJ92TJ&gtm=45je6c71v9124562801za200zd9124562801xf1&_p=1796809571709&gcs=G111&gcd=13n3n3n3n5l1&npa=0&dma=0&gdid=dMDg0Yz.dMmQyMD&cid=1785825182.1",
+     "body": ""
+    },
+    {
+     "url": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+     "body": "{\"resourceMetrics\":[{\"resource\":{\"attributes\":[{\"key\":\"service.name\",\"value\":{\"stringValue\":\"shop-js\"}}]},\"scopeMetrics\":[{\"scope\":{\"name\":\"open-telemetry-mini-client\",\"version\":\"1.1.0\",\"attributes\":[]},\"metrics\":[{\"name\":\"shop_js_iframe_load_duration\",\"unit\":\"1\",\"exponentialHistogram\":{\"aggregationTemporality\":1,\"dataPoints\":[{\"attributes\":[{\"key\":\"beta\",\"value\":{\"stringValue\":\"true\"}},{\"key\":\"fe"
+    },
+    {
+     "url": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+     "body": "{\"resourceMetrics\":[{\"resource\":{\"attributes\":[{\"key\":\"service.name\",\"value\":{\"stringValue\":\"shop-js\"}}]},\"scopeMetrics\":[{\"scope\":{\"name\":\"open-telemetry-mini-client\",\"version\":\"1.1.0\",\"attributes\":[]},\"metrics\":[{\"name\":\"shop_js_cart_sync_finalize_skipped\",\"unit\":\"1\",\"sum\":{\"aggregationTemporality\":1,\"isMonotonic\":true,\"dataPoints\":[{\"startTimeUnixNano\":1796809572311000000,\"timeUnixNano\":1796809"
+    }
+   ],
+   "textAtLoad": 728,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-unknown-third-party-host-ro-boldapps-net",
+   "class": "A",
+   "feature": "unknown third-party host ro.boldapps.net",
+   "hint": "inspect",
+   "evidence": [
+    "ro.boldapps.net"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-shop-app",
+   "class": "A",
+   "feature": "unknown third-party host shop.app",
+   "hint": "inspect",
+   "evidence": [
+    "shop.app"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-deliverytimer-herokuapp-com",
+   "class": "A",
+   "feature": "unknown third-party host deliverytimer.herokuapp.com",
+   "hint": "inspect",
+   "evidence": [
+    "deliverytimer.herokuapp.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-api-skio-com",
+   "class": "A",
+   "feature": "unknown third-party host api.skio.com",
+   "hint": "inspect",
+   "evidence": [
+    "api.skio.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-chimpstatic-com",
+   "class": "A",
+   "feature": "unknown third-party host chimpstatic.com",
+   "hint": "inspect",
+   "evidence": [
+    "chimpstatic.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-first-party-api-post-api-collect",
+   "class": "A",
+   "feature": "first-party API POST /api/collect",
+   "api": {
+    "method": "POST",
+    "path": "/api/collect"
+   },
+   "hint": "api",
+   "evidence": [
+    "POST /api/collect → 204"
+   ],
+   "pages": [
+    "/"
+   ],
+   "reach": {
+    "pages": 1,
+    "of": 1
+   }
+  },
+  {
+   "id": "a-cms-app-settings-object-shopify",
+   "class": "A",
+   "feature": "CMS / app settings object Shopify",
+   "hint": "settings",
+   "evidence": [
+    "shopJsCdnBaseUrl",
+    "ce_forms",
+    "analytics",
+    "trackingConsent"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "f-form-newsletterfooter-origin-contact-1-fields",
+   "class": "F",
+   "feature": "form \"newsletterFooter\" → origin /contact (1 fields)",
+   "signature": [
+    "email:contact[email]"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "email:contact[email]",
+    "form_type,utf8,contact[tags]"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-us",
+   "class": "I18N",
+   "feature": "locale variants us",
+   "hint": "locale",
+   "evidence": [
+    "https://apps.apple.com/us/app/id1287514760"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "s-first-party-data-file-get-browsing-context-suggestions-jso",
+   "class": "S",
+   "feature": "first-party data file GET /browsing_context_suggestions.json",
+   "api": {
+    "method": "GET",
+    "path": "/browsing_context_suggestions.json"
+   },
+   "hint": "search",
+   "evidence": [
+    "GET /browsing_context_suggestions.json → 200"
+   ],
+   "pages": [
+    "/"
+   ],
+   "reach": {
+    "pages": 1,
+    "of": 1
+   }
+  },
+  {
+   "id": "s-site-search-form-search",
+   "class": "S",
+   "feature": "site search form → /search",
+   "hint": "search",
+   "evidence": [
+    "search:q"
+   ],
+   "pages": [
+    "/"
+   ],
+   "reach": {
+    "pages": 0,
+    "of": 1
+   }
+  },
+  {
+   "id": "t-marketing-ad-retargeting-pixel",
+   "class": "T",
+   "feature": "marketing: ad / retargeting pixel",
+   "role": "marketing: ad / retargeting pixel",
+   "hint": "tags",
+   "evidence": [
+    "connect.facebook.net"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "role": "tag manager: Google Tag Manager",
+   "hint": "tags",
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-static-klaviyo-com",
+   "class": "T",
+   "feature": "unknown third-party host static.klaviyo.com",
+   "hint": "inspect",
+   "evidence": [
+    "static.klaviyo.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-static-tracking-klaviyo-com",
+   "class": "T",
+   "feature": "unknown third-party host static-tracking.klaviyo.com",
+   "hint": "inspect",
+   "evidence": [
+    "static-tracking.klaviyo.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-analytics-google-analytics-ads",
+   "class": "T",
+   "feature": "analytics: Google Analytics / Ads",
+   "role": "analytics: Google Analytics / Ads",
+   "hint": "tags",
+   "evidence": [
+    "www.google-analytics.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-powr-io",
+   "class": "T",
+   "feature": "unknown third-party host www.powr.io",
+   "hint": "inspect",
+   "evidence": [
+    "www.powr.io"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-formbuilder-hulkapps-com",
+   "class": "T",
+   "feature": "unknown third-party host formbuilder.hulkapps.com",
+   "hint": "inspect",
+   "evidence": [
+    "formbuilder.hulkapps.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-mcjs-prd-a-intuit-com",
+   "class": "T",
+   "feature": "unknown third-party host mcjs.prd.a.intuit.com",
+   "hint": "inspect",
+   "evidence": [
+    "mcjs.prd.a.intuit.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-mapsresources-pa-googleapis-com",
+   "class": "T",
+   "feature": "unknown third-party host mapsresources-pa.googleapis.com",
+   "hint": "inspect",
+   "evidence": [
+    "mapsresources-pa.googleapis.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-pc-quiz-s3-us-east-2-amazonaws-co",
+   "class": "T",
+   "feature": "unknown third-party host pc-quiz.s3.us-east-2.amazonaws.com",
+   "hint": "inspect",
+   "evidence": [
+    "pc-quiz.s3.us-east-2.amazonaws.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "v-maps-embedded-map-service",
+   "class": "V",
+   "feature": "maps: embedded map service",
+   "role": "maps: embedded map service",
+   "hint": "media",
+   "evidence": [
+    "maps.googleapis.com",
+    "maps.gstatic.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "hint": "embed-runtime",
+   "evidence": [
+    "1380×545"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "x-commerce-platform",
+   "class": "X",
+   "feature": "commerce: platform",
+   "role": "commerce: platform",
+   "hint": "decided-out",
+   "evidence": [
+    "cdn.shopify.com",
+    "cdn.skio.com",
+    "otlp-http-production.shopifysvc.com",
+    "shopify.covet.pics"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "x-sign-in-account-links",
+   "class": "X",
+   "feature": "sign-in / account links",
+   "hint": "decided-out",
+   "evidence": [
+    "https://littlewolf.coffee/a/account/login"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "x-commerce-signals-cart-true-prices-0",
+   "class": "X",
+   "feature": "commerce signals (cart: true, prices: 0)",
+   "hint": "decided-out",
+   "evidence": [],
+   "pages": [
+    "/"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 1,
+  "of": 1,
+  "endpoints": {
+   "GET littlewolf.coffee/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json": 1,
+   "GET ro.boldapps.net/api_public/checkout_processing": 1,
+   "POST littlewolf.coffee/api/collect": 1,
+   "GET shop.app/pay/session": 1,
+   "GET maps.googleapis.com/maps/api/mapsjs/gen_204": 1,
+   "POST www.google-analytics.com/g/collect": 1,
+   "POST otlp-http-production.shopifysvc.com/v1/metrics": 1,
+   "GET deliverytimer.herokuapp.com/output/get_remote_ip.json": 1,
+   "POST api.skio.com/storefront-http/get-skio-info": 1,
+   "POST littlewolf.coffee/shopify_pay/accelerated_checkout": 1,
+   "POST littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch": 1,
+   "GET deliverytimer.herokuapp.com/output/get_geolocation_info.json": 1,
+   "GET littlewolf.coffee/browsing_context_suggestions.json": 1,
+   "POST otlp-http-production.shopifysvc.com/v1/logs": 1,
+   "GET maps.googleapis.com/maps/api/mapsjs/mapConfigs:batchGet": 1,
+   "GET deliverytimer.herokuapp.com/output/view.json": 1,
+   "POST maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo": 1,
+   "POST chimpstatic.com/pixel/v1/track": 1
+  },
+  "searchFormPages": 0,
+  "formPages": 1,
+  "triggerPages": {}
+ }
+}

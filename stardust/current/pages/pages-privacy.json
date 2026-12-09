@@ -1,0 +1,910 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-09T09:41:21.838Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "pages-privacy",
+  "url": "https://littlewolf.coffee/pages/privacy",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-09T09:41:21.838Z",
+  "finalUrl": "https://littlewolf.coffee/pages/privacy",
+  "title": "Privacy – Little Wolf Coffee",
+  "description": "This Privacy Policy describes how littlewolf.coffee (the “Site” or “we”) collects, uses, and discloses your Personal Information when you visit or make a purchase from the Site. Contact After reviewing this policy, if you have additional questions, want more information about our privacy practices, or would like to mak",
+  "og": {
+    "title": "Privacy",
+    "description": "This Privacy Policy describes how littlewolf.coffee (the “Site” or “we”) collects, uses, and discloses your Personal Information when you visit or make a purchase from the Site. Contact After reviewing this policy, if you have additional questions, want more information about our privacy practices, or would like to mak",
+    "image": "http://littlewolf.coffee/cdn/shop/files/Wolf_Motorcycle.png?v=1613727898",
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Contact"
+    },
+    {
+      "tag": "h1",
+      "text": "Collecting Personal Information"
+    },
+    {
+      "tag": "h1",
+      "text": "Sharing Personal Information"
+    },
+    {
+      "tag": "h1",
+      "text": "Behavioural Advertising"
+    },
+    {
+      "tag": "h1",
+      "text": "Using Personal Information"
+    },
+    {
+      "tag": "h2",
+      "text": "Lawful basis"
+    },
+    {
+      "tag": "h2",
+      "text": "Retention"
+    },
+    {
+      "tag": "h2",
+      "text": "Automatic decision-making"
+    },
+    {
+      "tag": "h1",
+      "text": "Your rights"
+    },
+    {
+      "tag": "h2",
+      "text": "GDPR"
+    },
+    {
+      "tag": "h2",
+      "text": "CCPA"
+    },
+    {
+      "tag": "h1",
+      "text": "Cookies"
+    },
+    {
+      "tag": "h2",
+      "text": "Cookies Necessary for the Functioning of the Store"
+    },
+    {
+      "tag": "h2",
+      "text": "Reporting and Analytics"
+    },
+    {
+      "tag": "h2",
+      "text": "Do Not Track"
+    },
+    {
+      "tag": "h1",
+      "text": "Changes"
+    },
+    {
+      "tag": "h1",
+      "text": "Complaints"
+    },
+    {
+      "tag": "h1",
+      "text": "FAQ"
+    },
+    {
+      "tag": "h3",
+      "text": "When are orders roasted/shipped?"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h3",
+      "text": "What about if I place an order during the day on Wednesday?"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h3",
+      "text": "Tell me more about the Exclusive Subscription (ex. when does it ship)."
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h3",
+      "text": "What time are pickup orders ready?"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h1",
+      "text": "Let's Talk!"
+    },
+    {
+      "tag": "h1",
+      "text": "Connect with us"
+    },
+    {
+      "tag": "h1",
+      "text": "Sign up to our mailing list"
+    }
+  ],
+  "body": [
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Sign in",
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "This Privacy Policy describes how littlewolf.coffee (the “Site” or “we”) collects, uses, and discloses your Personal Information when you visit or make a purchase from the Site.",
+    "After reviewing this policy, if you have additional questions, want more information about our privacy practices, or would like to make a complaint, please contact us by e-mail at hello@littlewolfcoffee.com or by mail using the details provided below:",
+    "Little Wolf Coffee, 125 High Street, Unit A, Ipswich MA 01938, United States",
+    "When you visit the Site, we collect certain information about your device, your interaction with the Site, and information necessary to process your purchases. We may also collect additional information if you contact us for customer support. In this Privacy Policy, we refer to any information about an identifiable individual (including the information below) as “Personal Information”. See the list below for more information about what Personal Information we collect and why.",
+    "Device information",
+    "Purpose of collection: to load the Site accurately for you, and to perform analytics on Site usage to optimize our Site.",
+    "Source of collection: Collected automatically when you access our Site using cookies, log files, web beacons, tags, or pixels",
+    "Disclosure for a business purpose: shared with our processor Shopify",
+    "Personal Information collected: version of web browser, IP address, time zone, cookie information, what sites or products you view, search terms, and how you interact with the Site",
+    "Order information",
+    "Purpose of collection: to provide products or services to you to fulfill our contract, to process your payment information, arrange for shipping, and provide you with invoices and/or order confirmations, communicate with you, screen our orders for potential risk or fraud, and when in line with the preferences you have shared with us, provide you with information or advertising relating to our products or services.",
+    "Source of collection: collected from you.",
+    "Disclosure for a business purpose: shared with our processor Shopify",
+    "Personal Information collected: name, billing address, shipping address, payment information (including credit card numbers email address, and phone number.",
+    "Customer support information",
+    "Purpose of collection:",
+    "Source of collection:",
+    "Disclosure for a business purpose:",
+    "Personal Information collected:",
+    "Purpose of collection: to provide customer support.",
+    "Source of collection: collected from you",
+    "Disclosure for a business purpose:",
+    "Personal Information collected:",
+    "We share your Personal Information with service providers to help us provide our services and fulfill our contracts with you, as described above. For example:",
+    "We use Shopify to power our online store. You can read more about how Shopify uses your Personal Information here: https://www.shopify.com/legal/privacy.",
+    "We may share your Personal Information to comply with applicable laws and regulations, to respond to a subpoena, search warrant or other lawful request for information we receive, or to otherwise protect our rights.",
+    "As described above, we use your Personal Information to provide you with targeted advertisements or marketing communications we believe may be of interest to you. For example:",
+    "We use Google Analytics to help us understand how our customers use the Site. You can read more about how Google uses your Personal Information here: https://www.google.com/intl/en/policies/privacy/. You can also opt-out of Google Analytics here: https://tools.google.com/dlpage/gaoptout.",
+    "We share information about your use of the Site, your purchases, and your interaction with our ads on other websites with our advertising partners. We collect and share some of this information directly with our advertising partners, and in some cases through the use of cookies or other similar technologies (which you may consent to, depending on your location).",
+    "We use Shopify Audiences to help us show ads on other websites with our advertising partners to buyers who made purchases with other Shopify merchants and who may also be interested in what we have to offer. We also share information about your use of the Site, your purchases, and the email address associated with your purchases with Shopify Audiences, through which other Shopify merchants may make offers you may be interested in.",
+    "For more information about how targeted advertising works, you can visit the Network Advertising Initiative’s (“NAI”) educational page at https://www.networkadvertising.org/understanding-online-advertising/how-does-it-work.",
+    "You can opt out of targeted advertising by:",
+    "FACEBOOK - https://www.facebook.com/settings/?tab=ads",
+    "GOOGLE - https://www.google.com/settings/ads/anonymous",
+    "Additionally, you can opt out of some of these services by visiting the Digital Advertising Alliance’s opt-out portal at: https://optout.aboutads.info/.",
+    "We use your personal Information to provide our services to you, which includes: offering products for sale, processing payments, shipping and fulfillment of your order, and keeping you up to date on new products, services, and offers.",
+    "Pursuant to the General Data Protection Regulation (“GDPR”), if you are a resident of the European Economic Area (“EEA”), we process your personal information under the following lawful bases:",
+    "Your consent;",
+    "The performance of the contract between you and the Site;",
+    "Compliance with our legal obligations;",
+    "To protect your vital interests;",
+    "To perform a task carried out in the public interest;",
+    "For our legitimate interests, which do not override your fundamental rights and freedoms.",
+    "When you place an order through the Site, we will retain your Personal Information for our records unless and until you ask us to erase this information. For more information on your right of erasure, please see the ‘Your rights’ section below.",
+    "If you are a resident of the EEA, you have the right to object to processing based solely on automated decision-making (which includes profiling), when that decision-making has a legal effect on you or otherwise significantly affects you.",
+    "We DO NOT engage in fully automated decision-making that has a legal or otherwise significant effect using customer data.",
+    "Our processor Shopify uses limited automated decision-making to prevent fraud that does not have a legal or otherwise significant effect on you.",
+    "Services that include elements of automated decision-making include:",
+    "Temporary blacklist of IP addresses associated with repeated failed transactions. This blacklist persists for a small number of hours.",
+    "Temporary blacklist of credit cards associated with blacklisted IP addresses. This blacklist persists for a small number of days.",
+    "If you are a resident of the EEA, you have the right to access the Personal Information we hold about you, to port it to a new service, and to ask that your Personal Information be corrected, updated, or erased. If you would like to exercise these rights, please contact us through the contact information above.",
+    "Your Personal Information will be initially processed in Ireland and then will be transferred outside of Europe for storage and further processing, including to Canada and the United States. For more information on how data transfers comply with the GDPR, see Shopify’s GDPR Whitepaper: https://help.shopify.com/en/manual/your-account/privacy/GDPR.",
+    "If you are a resident of California, you have the right to access the Personal Information we hold about you (also known as the ‘Right to Know’), to port it to a new service, and to ask that your Personal Information be corrected, updated, or erased. If you would like to exercise these rights, please contact us through the contact information above.",
+    "If you would like to designate an authorized agent to submit these requests on your behalf, please contact us at the address above.",
+    "A cookie is a small amount of information that’s downloaded to your computer or device when you visit our Site. We use a number of different cookies, including functional, performance, advertising, and social media or content cookies. Cookies make your browsing experience better by allowing the website to remember your actions and preferences (such as login and region selection). This means you don’t have to re-enter this information each time you return to the site or browse from one page to another. Cookies also provide information on how people use the website, for instance whether it’s their first time visiting or if they are a frequent visitor.",
+    "We use the following cookies to optimize your experience on our Site and to provide our services.",
+    "The length of time that a cookie remains on your computer or mobile device depends on whether it is a “persistent” or “session” cookie. Session cookies last until you stop browsing and persistent cookies last until they expire or are deleted. Most of the cookies we use are persistent and will expire between 30 minutes and two years from the date they are downloaded to your device.",
+    "You can control and manage cookies in various ways. Please keep in mind that removing or blocking cookies can negatively impact your user experience and parts of our website may no longer be fully accessible.",
+    "Most browsers automatically accept cookies, but you can choose whether or not to accept cookies through your browser controls, often found in your browser’s “Tools” or “Preferences” menu. For more information on how to modify your browser settings or how to block, manage or filter cookies can be found in your browser’s help file or through such sites as: www.allaboutcookies.org.",
+    "Additionally, please note that blocking cookies may not completely prevent how we share information with third parties such as our advertising partners. To exercise your rights or opt-out of certain uses of your information by these parties, please follow the instructions in the “Behavioural Advertising” section above.",
+    "Please note that because there is no consistent industry understanding of how to respond to “Do Not Track” signals, we do not alter our data collection and usage practices when we detect such a signal from your browser.",
+    "We may update this Privacy Policy from time to time in order to reflect, for example, changes to our practices or for other operational, legal, or regulatory reasons.",
+    "As noted above, if you would like to make a complaint, please contact us by e-mail or by mail using the details provided under “Contact” above.",
+    "If you are not satisfied with our response to your complaint, you have the right to lodge your complaint with the relevant data protection authority. You can contact your local data protection authority, or our supervisory authority here: https://ico.org.uk/make-a-complaint/",
+    "Last updated: 5/9/2023",
+    "We currently roast online orders Monday, Tuesday and Wednesday every week (barring Thanksgiving/Christmas).",
+    "Unfortunately UPS/USPS do not pick up late enough to get every order shipped on the same day so orders ship (or are ready for pickup at our cafe) the day after.",
+    "That means an order placed Wed-Sun would be roasted the following Monday and ready for pickup or shipped Tuesday.",
+    "Unfortunately we pull orders and begin roasting at 6am each day so any order placed after that on Wednesday (or any other roast day) will generally not be roasted until the following Monday.",
+    "Feel free to shoot us an email if you have a specific time crunch you need to meet and we'll do our best to help where we can!",
+    "The Exclusive Subscription is our way of bringing in really fun (we think) lots that we may not otherwise be able to buy. Often times this is because the lots are too small to have a full offering but we also use this as a way to help new producers and importers explore new processes and relationships for ourselves as well.",
+    "As a result these coffees are often more expensive and often a bit wilder in their overall profile. They may not always be a crazy co-ferment but it also could be!",
+    "Since it takes time to track down these coffees, these coffees ONLY ship on the first week of every month. This way we can ensure everyone that subscribes is able to taste the coffee each month.",
+    "That also means if you place your first, initiating, order mid month then your first order will not ship until the following month.",
+    "Pickup orders are typically ready by 10am the day after your coffee was roasted.",
+    "Feel free to reach out to check when yours may be available or if you have any specific needs we may be able to help with!",
+    "Wholesale Inquiry",
+    "Contact Us"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Sign in",
+      "href": "/a/account/login"
+    },
+    {
+      "label": "0",
+      "href": "/cart"
+    },
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "https://www.shopify.com/legal/privacy",
+      "href": "https://www.shopify.com/legal/privacy"
+    },
+    {
+      "label": "https://www.google.com/intl/en/policies/privacy/",
+      "href": "https://www.google.com/intl/en/policies/privacy/"
+    },
+    {
+      "label": "https://tools.google.com/dlpage/gaoptout",
+      "href": "https://tools.google.com/dlpage/gaoptout"
+    },
+    {
+      "label": "https://www.networkadvertising.org/understanding-online-advertising/how-does-it-work",
+      "href": "https://www.networkadvertising.org/understanding-online-advertising/how-does-it-work"
+    },
+    {
+      "label": "https://www.facebook.com/settings/?tab=ads",
+      "href": "https://www.facebook.com/settings/?tab=ads"
+    },
+    {
+      "label": "https://www.google.com/settings/ads/anonymous",
+      "href": "https://www.google.com/settings/ads/anonymous"
+    },
+    {
+      "label": "https://optout.aboutads.info/",
+      "href": "https://optout.aboutads.info/"
+    },
+    {
+      "label": "https://help.shopify.com/en/manual/your-account/privacy/GDPR",
+      "href": "https://help.shopify.com/en/manual/your-account/privacy/GDPR"
+    },
+    {
+      "label": "www.allaboutcookies.org",
+      "href": "https://www.allaboutcookies.org/"
+    },
+    {
+      "label": "https://ico.org.uk/make-a-complaint/",
+      "href": "https://ico.org.uk/make-a-complaint/"
+    },
+    {
+      "label": "Wholesale Inquiry",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/pages/contact"
+    },
+    {
+      "label": "Little Wolf Coffee",
+      "href": "/"
+    },
+    {
+      "label": "Powered by Shopify",
+      "href": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+    }
+  ],
+  "links": [
+    "https://littlewolf.coffee/pages/privacy#MainContent",
+    "https://littlewolf.coffee/collections/coffee",
+    "https://littlewolf.coffee/pages/merch",
+    "https://littlewolf.coffee/pages/subscriptions-1",
+    "https://littlewolf.coffee/pages/faq",
+    "https://littlewolf.coffee/pages/wholesale",
+    "https://littlewolf.coffee/pages/careers",
+    "https://littlewolf.coffee/pages/cafe",
+    "https://littlewolf.coffee/pages/about-us",
+    "https://littlewolf.coffee/a/account/login",
+    "https://www.facebook.com/LittleWolfCoffee/",
+    "https://www.twitter.com/lilwolfcoffee",
+    "https://instagram.com/lilwolfcoffee",
+    "https://apps.apple.com/us/app/id1287514760",
+    "https://littlewolf.coffee/search",
+    "https://littlewolf.coffee/cart",
+    "https://littlewolf.coffee/",
+    "https://littlewolf.coffee/pages/privacy#",
+    "https://www.shopify.com/legal/privacy",
+    "https://www.google.com/intl/en/policies/privacy/",
+    "https://tools.google.com/dlpage/gaoptout",
+    "https://www.networkadvertising.org/understanding-online-advertising/how-does-it-work",
+    "https://www.facebook.com/settings/?tab=ads",
+    "https://www.google.com/settings/ads/anonymous",
+    "https://optout.aboutads.info/",
+    "https://help.shopify.com/en/manual/your-account/privacy/GDPR",
+    "https://www.allaboutcookies.org/",
+    "https://ico.org.uk/make-a-complaint/",
+    "https://littlewolf.coffee/pages/contact",
+    "https://www.shopify.com/?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      }
+    ],
+    "allImgCount": 2,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 26,
+    "mainTextLen": 21655,
+    "realImageCount": 2,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/api/collect",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/api/collect",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_remote_ip.json",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 63,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_remote_ip.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/metrics",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 4,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/logs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 1,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/logs",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/monorail/unstable/produce_batch",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 10,
+        "example": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_geolocation_info.json",
+        "query": [
+          "product_id",
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 81,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_geolocation_info.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "chimpstatic.com",
+        "path": "/pixel/v1/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/xml",
+        "status": 201,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://chimpstatic.com/pixel/v1/track",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/browsing_context_suggestions.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/browsing_context_suggestions.json",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "api.skio.com",
+        "path": "/storefront-http/get-skio-info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 16,
+        "hits": 1,
+        "example": "https://api.skio.com/storefront-http/get-skio-info",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/view.json",
+        "query": [
+          "country_code",
+          "product_id",
+          "province",
+          "routes",
+          "shop",
+          "shop_locale",
+          "variant_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1341,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/view.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "ro.boldapps.net",
+        "path": "/api_public/checkout_processing",
+        "query": [
+          "_",
+          "shop_url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ro.boldapps.net/api_public/checkout_processing",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn.shopify.com",
+        "count": 22
+      },
+      {
+        "host": "mcjs.prd.a.intuit.com",
+        "count": 10
+      },
+      {
+        "host": "static.klaviyo.com",
+        "count": 8
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 3
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "code.jquery.com",
+        "count": 1
+      },
+      {
+        "host": "ro.boldapps.net",
+        "count": 1
+      },
+      {
+        "host": "cdn.skio.com",
+        "count": 1
+      },
+      {
+        "host": "shop.app",
+        "count": 1
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      },
+      {
+        "host": "chimpstatic.com",
+        "count": 1
+      },
+      {
+        "host": "shopify.covet.pics",
+        "count": 1
+      },
+      {
+        "host": "formbuilder.hulkapps.com",
+        "count": 1
+      },
+      {
+        "host": "www.powr.io",
+        "count": 1
+      },
+      {
+        "host": "deliverytimer.herokuapp.com",
+        "count": 1
+      },
+      {
+        "host": "pc-quiz.s3.us-east-2.amazonaws.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "apple-pay-shop-capabilities",
+        "type": "application/json",
+        "bytes": 525,
+        "topLevelKeys": [
+          "shopId",
+          "countryCode",
+          "currencyCode",
+          "merchantCapabilities",
+          "merchantId",
+          "merchantName",
+          "requiredBillingContactFields",
+          "requiredShippingContactFields",
+          "shippingType",
+          "supportedNetworks",
+          "total",
+          "shopifyPaymentsEnabled"
+        ]
+      },
+      {
+        "id": "shopify-features",
+        "type": "application/json",
+        "bytes": 179,
+        "topLevelKeys": [
+          "accessToken",
+          "betas",
+          "domain",
+          "predictiveSearch",
+          "shopId",
+          "locale"
+        ]
+      },
+      {
+        "id": "shop-js-analytics",
+        "type": "application/json",
+        "bytes": 19,
+        "topLevelKeys": [
+          "pageType"
+        ]
+      }
+    ],
+    "globalState": [
+      "Shopify"
+    ],
+    "frameworkHints": [
+      "shopify"
+    ],
+    "forms": [
+      {
+        "action": "https://littlewolf.coffee/contact",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "contact[email]"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 3,
+      "thirdPartyEndpoints": 8,
+      "thirdPartyScriptHosts": 17,
+      "inlineDataBlobs": 3,
+      "forms": 1,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/pages-privacy.png",
+  "renderedHtml": "pages/pages-privacy.html",
+  "type": "static",
+  "template": "page",
+  "slots": {
+    "page-body": {
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Contact"
+        },
+        {
+          "tag": "h1",
+          "text": "Collecting Personal Information"
+        },
+        {
+          "tag": "h1",
+          "text": "Sharing Personal Information"
+        },
+        {
+          "tag": "h1",
+          "text": "Behavioural Advertising"
+        },
+        {
+          "tag": "h1",
+          "text": "Using Personal Information"
+        },
+        {
+          "tag": "h2",
+          "text": "Lawful basis"
+        },
+        {
+          "tag": "h2",
+          "text": "Retention"
+        },
+        {
+          "tag": "h2",
+          "text": "Automatic decision-making"
+        },
+        {
+          "tag": "h1",
+          "text": "Your rights"
+        },
+        {
+          "tag": "h2",
+          "text": "GDPR"
+        },
+        {
+          "tag": "h2",
+          "text": "CCPA"
+        },
+        {
+          "tag": "h1",
+          "text": "Cookies"
+        },
+        {
+          "tag": "h2",
+          "text": "Cookies Necessary for the Functioning of the Store"
+        },
+        {
+          "tag": "h2",
+          "text": "Reporting and Analytics"
+        },
+        {
+          "tag": "h2",
+          "text": "Do Not Track"
+        },
+        {
+          "tag": "h1",
+          "text": "Changes"
+        },
+        {
+          "tag": "h1",
+          "text": "Complaints"
+        }
+      ],
+      "paragraphs": [
+        "This Privacy Policy describes how littlewolf.coffee (the “Site” or “we”) collects, uses, and discloses your Personal Information when you visit or make a purchase from the Site.",
+        "After reviewing this policy, if you have additional questions, want more information about our privacy practices, or would like to make a complaint, please contact us by e-mail at hello@littlewolfcoffee.com or by mail using the details provided below:",
+        "Little Wolf Coffee, 125 High Street, Unit A, Ipswich MA 01938, United States",
+        "When you visit the Site, we collect certain information about your device, your interaction with the Site, and information necessary to process your purchases. We may also collect additional information if you contact us for customer support. In this Privacy Policy, we refer to any information about an identifiable individual (including the information below) as “Personal Information”. See the list below for more information about what Personal Information we collect and why.",
+        "We share your Personal Information with service providers to help us provide our services and fulfill our contracts with you, as described above. For example:",
+        "As described above, we use your Personal Information to provide you with targeted advertisements or marketing communications we believe may be of interest to you. For example:",
+        "For more information about how targeted advertising works, you can visit the Network Advertising Initiative’s (“NAI”) educational page at https://www.networkadvertising.org/understanding-online-advertising/how-does-it-work.",
+        "You can opt out of targeted advertising by:",
+        "Additionally, you can opt out of some of these services by visiting the Digital Advertising Alliance’s opt-out portal at: https://optout.aboutads.info/.",
+        "We use your personal Information to provide our services to you, which includes: offering products for sale, processing payments, shipping and fulfillment of your order, and keeping you up to date on new products, services, and offers.",
+        "Pursuant to the General Data Protection Regulation (“GDPR”), if you are a resident of the European Economic Area (“EEA”), we process your personal information under the following lawful bases:",
+        "When you place an order through the Site, we will retain your Personal Information for our records unless and until you ask us to erase this information. For more information on your right of erasure, please see the ‘Your rights’ section below.",
+        "If you are a resident of the EEA, you have the right to object to processing based solely on automated decision-making (which includes profiling), when that decision-making has a legal effect on you or otherwise significantly affects you.",
+        "We DO NOT engage in fully automated decision-making that has a legal or otherwise significant effect using customer data.",
+        "Our processor Shopify uses limited automated decision-making to prevent fraud that does not have a legal or otherwise significant effect on you.",
+        "Services that include elements of automated decision-making include:",
+        "If you are a resident of the EEA, you have the right to access the Personal Information we hold about you, to port it to a new service, and to ask that your Personal Information be corrected, updated, or erased. If you would like to exercise these rights, please contact us through the contact information above.",
+        "Your Personal Information will be initially processed in Ireland and then will be transferred outside of Europe for storage and further processing, including to Canada and the United States. For more information on how data transfers comply with the GDPR, see Shopify’s GDPR Whitepaper: https://help.shopify.com/en/manual/your-account/privacy/GDPR.",
+        "If you are a resident of California, you have the right to access the Personal Information we hold about you (also known as the ‘Right to Know’), to port it to a new service, and to ask that your Personal Information be corrected, updated, or erased. If you would like to exercise these rights, please contact us through the contact information above.",
+        "If you would like to designate an authorized agent to submit these requests on your behalf, please contact us at the address above.",
+        "A cookie is a small amount of information that’s downloaded to your computer or device when you visit our Site. We use a number of different cookies, including functional, performance, advertising, and social media or content cookies. Cookies make your browsing experience better by allowing the website to remember your actions and preferences (such as login and region selection). This means you don’t have to re-enter this information each time you return to the site or browse from one page to another. Cookies also provide information on how people use the website, for instance whether it’s their first time visiting or if they are a frequent visitor.",
+        "We use the following cookies to optimize your experience on our Site and to provide our services.",
+        "The length of time that a cookie remains on your computer or mobile device depends on whether it is a “persistent” or “session” cookie. Session cookies last until you stop browsing and persistent cookies last until they expire or are deleted. Most of the cookies we use are persistent and will expire between 30 minutes and two years from the date they are downloaded to your device.",
+        "You can control and manage cookies in various ways. Please keep in mind that removing or blocking cookies can negatively impact your user experience and parts of our website may no longer be fully accessible.",
+        "Most browsers automatically accept cookies, but you can choose whether or not to accept cookies through your browser controls, often found in your browser’s “Tools” or “Preferences” menu. For more information on how to modify your browser settings or how to block, manage or filter cookies can be found in your browser’s help file or through such sites as: www.allaboutcookies.org.",
+        "Additionally, please note that blocking cookies may not completely prevent how we share information with third parties such as our advertising partners. To exercise your rights or opt-out of certain uses of your information by these parties, please follow the instructions in the “Behavioural Advertising” section above.",
+        "Please note that because there is no consistent industry understanding of how to respond to “Do Not Track” signals, we do not alter our data collection and usage practices when we detect such a signal from your browser.",
+        "We may update this Privacy Policy from time to time in order to reflect, for example, changes to our practices or for other operational, legal, or regulatory reasons.",
+        "As noted above, if you would like to make a complaint, please contact us by e-mail or by mail using the details provided under “Contact” above.",
+        "If you are not satisfied with our response to your complaint, you have the right to lodge your complaint with the relevant data protection authority. You can contact your local data protection authority, or our supervisory authority here: https://ico.org.uk/make-a-complaint/",
+        "Last updated: 5/9/2023"
+      ],
+      "images": [],
+      "links": [
+        {
+          "label": "https://www.shopify.com/legal/privacy",
+          "href": "https://www.shopify.com/legal/privacy"
+        },
+        {
+          "label": "https://www.google.com/intl/en/policies/privacy/",
+          "href": "https://www.google.com/intl/en/policies/privacy/"
+        },
+        {
+          "label": "https://tools.google.com/dlpage/gaoptout",
+          "href": "https://tools.google.com/dlpage/gaoptout"
+        },
+        {
+          "label": "https://www.networkadvertising.org/understanding-online-advertising/how-does-it-work",
+          "href": "https://www.networkadvertising.org/understanding-online-advertising/how-does-it-work"
+        },
+        {
+          "label": "https://www.facebook.com/settings/?tab=ads",
+          "href": "https://www.facebook.com/settings/?tab=ads"
+        },
+        {
+          "label": "https://www.google.com/settings/ads/anonymous",
+          "href": "https://www.google.com/settings/ads/anonymous"
+        },
+        {
+          "label": "https://optout.aboutads.info/",
+          "href": "https://optout.aboutads.info/"
+        },
+        {
+          "label": "https://help.shopify.com/en/manual/your-account/privacy/GDPR",
+          "href": "https://help.shopify.com/en/manual/your-account/privacy/GDPR"
+        },
+        {
+          "label": "www.allaboutcookies.org",
+          "href": "https://www.allaboutcookies.org/"
+        },
+        {
+          "label": "https://ico.org.uk/make-a-complaint/",
+          "href": "https://ico.org.uk/make-a-complaint/"
+        }
+      ]
+    },
+    "faq": [
+      {
+        "q": "When are orders roasted/shipped?",
+        "a": "We currently roast online orders Monday, Tuesday and Wednesday every week (barring Thanksgiving/Christmas). Unfortunately UPS/USPS do not pick up late enough to get every order shipped on the same day so orders ship (or are ready for pickup at our cafe) the day after. That means an order placed Wed-Sun would be roasted the following Monday and ready for pickup or shipped Tuesday."
+      },
+      {
+        "q": "What about if I place an order during the day on Wednesday?",
+        "a": "Unfortunately we pull orders and begin roasting at 6am each day so any order placed after that on Wednesday (or any other roast day) will generally not be roasted until the following Monday.Feel free to shoot us an email if you have a specific time crunch you need to meet and we'll do our best to help where we can!"
+      },
+      {
+        "q": "Tell me more about the Exclusive Subscription (ex. when does it ship).",
+        "a": "The Exclusive Subscription is our way of bringing in really fun (we think) lots that we may not otherwise be able to buy. Often times this is because the lots are too small to have a full offering but we also use this as a way to help new producers and importers explore new processes and relationships for ourselves as well.As a result these coffees are often more expensive and often a bit wilder in their overall profile. They may not always be a crazy co-ferment but it also could be! Since it takes time to track down these coffees, these coffees ONLY ship on the first week of every month. This way we can ensure everyone that subscribes is able to taste the coffee each month. That also means if you place your first, initiating, order mid month then your first order will not ship until the f"
+      },
+      {
+        "q": "What time are pickup orders ready?",
+        "a": "Pickup orders are typically ready by 10am the day after your coffee was roasted. Feel free to reach out to check when yours may be available or if you have any specific needs we may be able to help with!"
+      }
+    ]
+  }
+}

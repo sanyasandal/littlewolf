@@ -1,0 +1,1316 @@
+.LGLeeN-keyboard-shortcuts-view{display:-webkit-box;display:-webkit-flex;display:-moz-box;display:-ms-flexbox;display:flex}.LGLeeN-keyboard-shortcuts-view table,.LGLeeN-keyboard-shortcuts-view tbody,.LGLeeN-keyboard-shortcuts-view td,.LGLeeN-keyboard-shortcuts-view th,.LGLeeN-keyboard-shortcuts-view thead,.LGLeeN-keyboard-shortcuts-view tr{background:inherit;border:none;margin:0;padding:0}.LGLeeN-keyboard-shortcuts-view table{display:table}.LGLeeN-keyboard-shortcuts-view .VAKR-sr-only{clip:rect(0 0 0 0);-webkit-clip-path:inset(50%);clip-path:inset(50%);height:1px;overflow:hidden;position:absolute;white-space:nowrap;width:1px}.LGLeeN-keyboard-shortcuts-view tr{display:table-row}.LGLeeN-keyboard-shortcuts-view td{-moz-box-sizing:border-box;box-sizing:border-box;display:table-cell;color:light-dark(#000,#fff);padding:6px;vertical-align:middle;white-space:nowrap}.LGLeeN-keyboard-shortcuts-view td:first-child{text-align:end}.LGLeeN-keyboard-shortcuts-view td kbd{background-color:light-dark(#e8eaed,#3c4043);border-radius:2px;border:none;-moz-box-sizing:border-box;box-sizing:border-box;color:inherit;display:inline-block;font-family:Google Sans Text,Roboto,Arial,sans-serif;line-height:16px;margin:0 2px;min-height:20px;min-width:20px;padding:2px 4px;position:relative;text-align:center}
+
+ .powrLoaded iframe { visibility: hidden; } 
+covet-pics-checkbox,covet-pics-crop-text,covet-pics-direct-buy,covet-pics-gallery-grid,covet-pics-gallery-header,covet-pics-gallery-item,covet-pics-gallery-item-detail,covet-pics-gallery-slider,covet-pics-gallery-slider-marquee,covet-pics-highlighted,covet-pics-highlighted-hotspots,covet-pics-highlighted-page,covet-pics-hotspots,covet-pics-notifications,covet-pics-popup,covet-pics-popup-freeflow,covet-pics-popup-freeflow-carousel,covet-pics-popup-freeflow-links,covet-pics-popup-links,covet-pics-popup-review,covet-pics-popup-shared-links,covet-pics-popup-slide,covet-pics-popup-slider,covet-pics-post,covet-pics-select,covet-pics-shop-cart,covet-pics-star-rating,covet-pics-upload,covet-pics-widget{visibility:hidden}.hydrated{visibility:inherit}
+
+        #shopify-buyer-consent {
+  margin-top: 1em;
+  display: inline-block;
+  width: 100%;
+}
+
+#shopify-buyer-consent.hidden {
+  display: none;
+}
+
+#shopify-subscription-policy-button {
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+#shopify-subscription-policy-button::before {
+  box-shadow: none;
+}
+
+      
+.dropdown__arrow{margin-left:3px;border-left: 2px solid #858585;border-bottom: 2px solid #858585;height: 10px;width: 10px;transform: translate(2px, -2px) rotate(-45deg); -webkit-transform: translate(2px, -2px) rotate(-45deg);border-right: 2px solid transparent;border-top: 2px solid transparent;display: inline-block;-moz-transform: translate(2px, -2px) rotate(-45deg);-ms-transform: translate(2px, -2px) rotate(-45deg);-o-transform: translate(2px, -2px) rotate(-45deg);}@media only screen and (max-width: 375px) {#visual_timer_wrapper1 #dlt_cname_label b {display: none;}}
+
+  .header a.logo h1 img {
+    width: 300px;
+  }
+  
+  
+    .header.solid .fixed a.logo h1 img {
+      width: 150px;
+    }
+  
+  .header .top-banner .bg{
+    background: #f4f2f1;
+  }
+  .header .top-banner .text p {
+    color: #ffffff;
+  }
+  .browsing .header .top-banner .background,
+  .shopping .header .top-banner .background,
+  .picking .header .top-banner .background{
+    opacity: 0.80;
+  }
+
+
+          .header .nav ul li a {
+            text-transform: lowercase;
+            letter-spacing: 1px;
+            font-weight: 400;
+            font-size: 18px;
+          }
+          .header .nav ul li {
+            line-height: 20px;
+          }
+        
+
+              .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                background-position: center center;
+              }
+              
+                
+                .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                  background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_4096x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_4096x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_4096x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_4096x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                }
+                
+                
+                  
+                  
+                  @media screen and (max-width: 2048px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_2048x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_2048x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_2048x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_2048x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1944px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_1944x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1944x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1944x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1944x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1728px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_1728x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1728x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1728x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1728x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1512px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_1512x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1512x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1512x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1512x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1024px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_1024x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1024x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1024x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1024x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 768px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_768x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_768x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_768x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_768x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 512px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_512x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_512x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_512x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_512x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 375px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_375x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_375x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_375x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_375x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+              
+            
+
+              .slideshow-image-1647780286ca60849b-0 {
+                background-position: center center;
+              }
+              
+                
+                .slideshow-image-1647780286ca60849b-0 {
+                  background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_4096x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_4096x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_4096x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_4096x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                }
+                
+                
+                  
+                  
+                  @media screen and (max-width: 2048px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_2048x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_2048x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_2048x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_2048x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1944px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_1944x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1944x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1944x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1944x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1728px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_1728x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1728x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1728x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1728x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1512px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_1512x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1512x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1512x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1512x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1024px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_1024x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1024x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1024x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1024x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 768px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_768x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_768x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_768x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_768x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 512px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_512x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_512x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_512x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_512x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 375px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_375x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_375x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_375x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_375x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+              
+            
+
+              .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                background-position: center center;
+              }
+              
+                
+                .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                  background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_4096x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_4096x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_4096x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_4096x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                }
+                
+                
+                  
+                  
+                  @media screen and (max-width: 2048px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_2048x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_2048x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_2048x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_2048x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1944px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1944x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1944x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1944x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1944x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1728px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1728x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1728x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1728x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1728x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1512px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1512x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1512x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1512x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1512x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1024px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1024x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1024x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1024x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1024x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 768px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_768x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_768x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_768x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_768x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 512px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_512x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_512x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_512x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_512x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 375px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_375x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_375x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_375x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_375x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+              
+            
+
+              .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                background-position: center center;
+              }
+              
+                
+                .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                  background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_4096x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_4096x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_4096x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_4096x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                }
+                
+                
+                  
+                  
+                  @media screen and (max-width: 2048px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_2048x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_2048x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_2048x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_2048x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1944px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_1944x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1944x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1944x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1944x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1728px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_1728x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1728x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1728x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1728x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1512px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_1512x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1512x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1512x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1512x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1024px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_1024x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1024x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1024x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1024x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 768px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_768x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_768x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_768x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_768x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 512px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_512x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_512x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_512x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_512x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 375px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_375x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_375x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_375x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_375x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+              
+            
+
+              .slideshow-image-1647780286ca60849b-0 {
+                background-position: center center;
+              }
+              
+                
+                .slideshow-image-1647780286ca60849b-0 {
+                  background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_4096x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_4096x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_4096x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_4096x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                }
+                
+                
+                  
+                  
+                  @media screen and (max-width: 2048px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_2048x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_2048x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_2048x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_2048x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1944px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_1944x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1944x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1944x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1944x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1728px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_1728x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1728x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1728x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1728x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1512px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_1512x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1512x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1512x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1512x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1024px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_1024x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1024x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1024x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_1024x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 768px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_768x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_768x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_768x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_768x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 512px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_512x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_512x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_512x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_512x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 375px) {
+                    .slideshow-image-1647780286ca60849b-0 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/7B4A3342_375x.jpg?v=1646243709);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_375x.jpg?v=1646243709') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_375x@2x.jpg?v=1646243709') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342_375x@3x.jpg?v=1646243709') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/7B4A3342.jpg?v=1646243709') 4x
+  );
+                    }
+                  }
+                
+              
+            
+
+              .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                background-position: center center;
+              }
+              
+                
+                .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                  background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_4096x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_4096x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_4096x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_4096x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                }
+                
+                
+                  
+                  
+                  @media screen and (max-width: 2048px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_2048x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_2048x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_2048x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_2048x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1944px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1944x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1944x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1944x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1944x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1728px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1728x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1728x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1728x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1728x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1512px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1512x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1512x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1512x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1512x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1024px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1024x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1024x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1024x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_1024x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 768px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_768x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_768x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_768x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_768x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 512px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_512x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_512x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_512x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_512x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 375px) {
+                    .slideshow-image-0e4a0be2-a9a7-4bfb-b721-10e5ce1551e2 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_375x.jpg?v=1646243133);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_375x.jpg?v=1646243133') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_375x@2x.jpg?v=1646243133') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n_375x@3x.jpg?v=1646243133') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/81148802_3419679761392252_8717916766220582912_n.jpg?v=1646243133') 4x
+  );
+                    }
+                  }
+                
+              
+            
+
+              .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                background-position: center center;
+              }
+              
+                
+                .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                  background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_4096x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_4096x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_4096x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_4096x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                }
+                
+                
+                  
+                  
+                  @media screen and (max-width: 2048px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_2048x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_2048x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_2048x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_2048x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1944px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_1944x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1944x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1944x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1944x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1728px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_1728x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1728x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1728x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1728x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1512px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_1512x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1512x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1512x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1512x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 1024px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_1024x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1024x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1024x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_1024x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 768px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_768x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_768x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_768x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_768x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 512px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_512x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_512x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_512x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_512x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+                  
+                  
+                  @media screen and (max-width: 375px) {
+                    .slideshow-image-084ccb58-9bc6-4b57-90a8-80a4ec528258 {
+                      background-image: url(//littlewolf.coffee/cdn/shop/files/IMG_6806_375x.jpg?v=1669667344);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_375x.jpg?v=1669667344') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_375x@2x.jpg?v=1669667344') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806_375x@3x.jpg?v=1669667344') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/IMG_6806.jpg?v=1669667344') 4x
+  );
+                    }
+                  }
+                
+              
+            
+
+              #image-template--16036021862577__featured-products-product-0 .picture{
+                background-image: url(//littlewolf.coffee/cdn/shop/files/dive_wolf_660x660.png?v=1646225204);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_660x660.png?v=1646225204') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_660x660@2x.png?v=1646225204') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_660x660@3x.png?v=1646225204') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf.png?v=1646225204') 4x
+  );
+              }
+              
+              
+                
+                @media screen and (max-width: 1024px) {
+                  #image-template--16036021862577__featured-products-product-0 .picture{
+                    background-image: url(//littlewolf.coffee/cdn/shop/files/dive_wolf_512x.png?v=1646225204);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_512x.png?v=1646225204') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_512x@2x.png?v=1646225204') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_512x@3x.png?v=1646225204') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf.png?v=1646225204') 4x
+  );
+                  }
+                }
+              
+                
+                @media screen and (max-width: 768px) {
+                  #image-template--16036021862577__featured-products-product-0 .picture{
+                    background-image: url(//littlewolf.coffee/cdn/shop/files/dive_wolf_384x.png?v=1646225204);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_384x.png?v=1646225204') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_384x@2x.png?v=1646225204') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_384x@3x.png?v=1646225204') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf.png?v=1646225204') 4x
+  );
+                  }
+                }
+              
+              
+              
+                
+                @media screen and (max-width: 620px) {
+                  #image-template--16036021862577__featured-products-product-0 .picture{
+                    background-image: url(//littlewolf.coffee/cdn/shop/files/dive_wolf_620x.png?v=1646225204);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_620x.png?v=1646225204') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_620x@2x.png?v=1646225204') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_620x@3x.png?v=1646225204') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf.png?v=1646225204') 4x
+  );
+                  }
+                }
+              
+                
+                @media screen and (max-width: 512px) {
+                  #image-template--16036021862577__featured-products-product-0 .picture{
+                    background-image: url(//littlewolf.coffee/cdn/shop/files/dive_wolf_512x.png?v=1646225204);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_512x.png?v=1646225204') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_512x@2x.png?v=1646225204') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_512x@3x.png?v=1646225204') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf.png?v=1646225204') 4x
+  );
+                  }
+                }
+              
+                
+                @media screen and (max-width: 375px) {
+                  #image-template--16036021862577__featured-products-product-0 .picture{
+                    background-image: url(//littlewolf.coffee/cdn/shop/files/dive_wolf_375x.png?v=1646225204);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_375x.png?v=1646225204') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_375x@2x.png?v=1646225204') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf_375x@3x.png?v=1646225204') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/dive_wolf.png?v=1646225204') 4x
+  );
+                  }
+                }
+              
+              @media (max-width: 620px){
+                #image-template--16036021862577__featured-products-product-0{
+                  height: calc((100vw - 30px) * 1.1711899791231732);
+                }
+              }
+            
+
+              #image-template--16036021862577__featured-products-product-1 .picture{
+                background-image: url(//littlewolf.coffee/cdn/shop/files/juggle_wolf_660x660.png?v=1646225367);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_660x660.png?v=1646225367') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_660x660@2x.png?v=1646225367') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_660x660@3x.png?v=1646225367') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf.png?v=1646225367') 4x
+  );
+              }
+              
+              
+                
+                @media screen and (max-width: 1024px) {
+                  #image-template--16036021862577__featured-products-product-1 .picture{
+                    background-image: url(//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x.png?v=1646225367);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x.png?v=1646225367') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x@2x.png?v=1646225367') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x@3x.png?v=1646225367') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf.png?v=1646225367') 4x
+  );
+                  }
+                }
+              
+                
+                @media screen and (max-width: 768px) {
+                  #image-template--16036021862577__featured-products-product-1 .picture{
+                    background-image: url(//littlewolf.coffee/cdn/shop/files/juggle_wolf_384x.png?v=1646225367);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_384x.png?v=1646225367') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_384x@2x.png?v=1646225367') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_384x@3x.png?v=1646225367') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf.png?v=1646225367') 4x
+  );
+                  }
+                }
+              
+              
+              
+                
+                @media screen and (max-width: 620px) {
+                  #image-template--16036021862577__featured-products-product-1 .picture{
+                    background-image: url(//littlewolf.coffee/cdn/shop/files/juggle_wolf_620x.png?v=1646225367);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_620x.png?v=1646225367') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_620x@2x.png?v=1646225367') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_620x@3x.png?v=1646225367') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf.png?v=1646225367') 4x
+  );
+                  }
+                }
+              
+                
+                @media screen and (max-width: 512px) {
+                  #image-template--16036021862577__featured-products-product-1 .picture{
+                    background-image: url(//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x.png?v=1646225367);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x.png?v=1646225367') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x@2x.png?v=1646225367') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_512x@3x.png?v=1646225367') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf.png?v=1646225367') 4x
+  );
+                  }
+                }
+              
+                
+                @media screen and (max-width: 375px) {
+                  #image-template--16036021862577__featured-products-product-1 .picture{
+                    background-image: url(//littlewolf.coffee/cdn/shop/files/juggle_wolf_375x.png?v=1646225367);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_375x.png?v=1646225367') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_375x@2x.png?v=1646225367') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf_375x@3x.png?v=1646225367') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/juggle_wolf.png?v=1646225367') 4x
+  );
+                  }
+                }
+              
+              @media (max-width: 620px){
+                #image-template--16036021862577__featured-products-product-1{
+                  height: calc((100vw - 30px) * 1.6195652173913044);
+                }
+              }
+            
+
+              #image-template--16036021862577__featured-products-f07362de-912a-4d37-8259-5d355492418c .picture{
+                background-image: url(//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_660x660.png?v=1646225430);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_660x660.png?v=1646225430') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_660x660@2x.png?v=1646225430') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_660x660@3x.png?v=1646225430') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf.png?v=1646225430') 4x
+  );
+              }
+              
+              
+                
+                @media screen and (max-width: 1024px) {
+                  #image-template--16036021862577__featured-products-f07362de-912a-4d37-8259-5d355492418c .picture{
+                    background-image: url(//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x.png?v=1646225430);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x.png?v=1646225430') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x@2x.png?v=1646225430') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x@3x.png?v=1646225430') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf.png?v=1646225430') 4x
+  );
+                  }
+                }
+              
+                
+                @media screen and (max-width: 768px) {
+                  #image-template--16036021862577__featured-products-f07362de-912a-4d37-8259-5d355492418c .picture{
+                    background-image: url(//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_384x.png?v=1646225430);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_384x.png?v=1646225430') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_384x@2x.png?v=1646225430') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_384x@3x.png?v=1646225430') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf.png?v=1646225430') 4x
+  );
+                  }
+                }
+              
+              
+              
+                
+                @media screen and (max-width: 620px) {
+                  #image-template--16036021862577__featured-products-f07362de-912a-4d37-8259-5d355492418c .picture{
+                    background-image: url(//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_620x.png?v=1646225430);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_620x.png?v=1646225430') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_620x@2x.png?v=1646225430') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_620x@3x.png?v=1646225430') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf.png?v=1646225430') 4x
+  );
+                  }
+                }
+              
+                
+                @media screen and (max-width: 512px) {
+                  #image-template--16036021862577__featured-products-f07362de-912a-4d37-8259-5d355492418c .picture{
+                    background-image: url(//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x.png?v=1646225430);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x.png?v=1646225430') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x@2x.png?v=1646225430') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_512x@3x.png?v=1646225430') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf.png?v=1646225430') 4x
+  );
+                  }
+                }
+              
+                
+                @media screen and (max-width: 375px) {
+                  #image-template--16036021862577__featured-products-f07362de-912a-4d37-8259-5d355492418c .picture{
+                    background-image: url(//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_375x.png?v=1646225430);
+background-image:
+  -webkit-image-set(
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_375x.png?v=1646225430') 1x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_375x@2x.png?v=1646225430') 2x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf_375x@3x.png?v=1646225430') 3x,
+    url('//littlewolf.coffee/cdn/shop/files/Hoodie_Wolf.png?v=1646225430') 4x
+  );
+                  }
+                }
+              
+              @media (max-width: 620px){
+                #image-template--16036021862577__featured-products-f07362de-912a-4d37-8259-5d355492418c{
+                  height: calc((100vw - 30px) * 0.976890756302521);
+                }
+              }
+            

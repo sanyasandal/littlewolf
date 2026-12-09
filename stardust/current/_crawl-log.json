@@ -1,0 +1,1811 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-09T09:40:35.239Z",
+    "stardustVersion": "0.10.0",
+    "track": "site-scope"
+  },
+  "discovery": {
+    "fetchTechnique": "headless",
+    "count": 66,
+    "concurrency": 4,
+    "technique": "sitemap_index (sitemap.xml -> 6 child sitemaps: products, pages, collections, blogs, articles, agentic_discovery); crawled via --pages",
+    "totalDiscovered": 67,
+    "excludedNonHtml": [
+      {
+        "url": "https://littlewolf.coffee/agents.md",
+        "reason": "text/markdown (Shopify agentic-discovery file)"
+      }
+    ],
+    "filteredAsJunk": [],
+    "junkCandidatesKept": [
+      {
+        "paths": [
+          "/blogs/blog/lorem-ipsum",
+          "/blogs/blog/lorem-ipsum-1",
+          "/blogs/blog/lorem-ipsum-2",
+          "/blogs/blog/lorem-ipsum-3"
+        ],
+        "reason": "placeholder lorem-ipsum articles dated 2016; kept per prep mode, owner decides"
+      }
+    ],
+    "cap": 0,
+    "userChoice": "--prep implies --all",
+    "selected": [
+      "https://littlewolf.coffee/",
+      "https://littlewolf.coffee/blogs/blog",
+      "https://littlewolf.coffee/blogs/blog/lorem-ipsum",
+      "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+      "https://littlewolf.coffee/blogs/blog/lorem-ipsum-2",
+      "https://littlewolf.coffee/blogs/blog/lorem-ipsum-3",
+      "https://littlewolf.coffee/collections/all",
+      "https://littlewolf.coffee/collections/canal-products",
+      "https://littlewolf.coffee/collections/coffee",
+      "https://littlewolf.coffee/collections/equipment",
+      "https://littlewolf.coffee/collections/gift-subscription",
+      "https://littlewolf.coffee/collections/merch",
+      "https://littlewolf.coffee/collections/shop",
+      "https://littlewolf.coffee/collections/subscriptions",
+      "https://littlewolf.coffee/collections/wholesale",
+      "https://littlewolf.coffee/pages/about-us",
+      "https://littlewolf.coffee/pages/cafe",
+      "https://littlewolf.coffee/pages/careers",
+      "https://littlewolf.coffee/pages/contact",
+      "https://littlewolf.coffee/pages/faq",
+      "https://littlewolf.coffee/pages/good-coffee-companions",
+      "https://littlewolf.coffee/pages/merch",
+      "https://littlewolf.coffee/pages/privacy",
+      "https://littlewolf.coffee/pages/subscribe",
+      "https://littlewolf.coffee/pages/subscriptions-1",
+      "https://littlewolf.coffee/pages/wholesale",
+      "https://littlewolf.coffee/products/banko-chelchele",
+      "https://littlewolf.coffee/products/benito-herminio-ortiz",
+      "https://littlewolf.coffee/products/carlos-amaya",
+      "https://littlewolf.coffee/products/companion",
+      "https://littlewolf.coffee/products/companion-blend-subscription",
+      "https://littlewolf.coffee/products/crewneck-sweater",
+      "https://littlewolf.coffee/products/decaf-tablon-de-gomez",
+      "https://littlewolf.coffee/products/gift-subscription",
+      "https://littlewolf.coffee/products/halloween-tee",
+      "https://littlewolf.coffee/products/halloween-tote",
+      "https://littlewolf.coffee/products/illustration-tote-bag",
+      "https://littlewolf.coffee/products/instant-coffee-companion-blend",
+      "https://littlewolf.coffee/products/instant-coffee-decaf-el-nevado",
+      "https://littlewolf.coffee/products/kercha",
+      "https://littlewolf.coffee/products/la-josefina-1",
+      "https://littlewolf.coffee/products/la-joya-lot-7-auction",
+      "https://littlewolf.coffee/products/little-wolf-baby-onesie",
+      "https://littlewolf.coffee/products/little-wolf-baseball-hat",
+      "https://littlewolf.coffee/products/little-wolf-candle",
+      "https://littlewolf.coffee/products/little-wolf-carter-mug",
+      "https://littlewolf.coffee/products/little-wolf-gas-station-tee",
+      "https://littlewolf.coffee/products/little-wolf-logo-hoodie",
+      "https://littlewolf.coffee/products/little-wolf-mug",
+      "https://littlewolf.coffee/products/little-wolf-online-gift-card",
+      "https://littlewolf.coffee/products/little-wolf-pocket-tee",
+      "https://littlewolf.coffee/products/little-wolf-toddler-shirt",
+      "https://littlewolf.coffee/products/little-wolf-toddler-shirt-1",
+      "https://littlewolf.coffee/products/logo-ornament",
+      "https://littlewolf.coffee/products/mystery-lot",
+      "https://littlewolf.coffee/products/office-coffee",
+      "https://littlewolf.coffee/products/oscar-osorio-henao",
+      "https://littlewolf.coffee/products/roasters-choice-comfort",
+      "https://littlewolf.coffee/products/roasters-choice-decaf",
+      "https://littlewolf.coffee/products/roasters-choice-ethiopia",
+      "https://littlewolf.coffee/products/roasters-choice-exclusive",
+      "https://littlewolf.coffee/products/roasters-choice-variety",
+      "https://littlewolf.coffee/products/santa-paws",
+      "https://littlewolf.coffee/products/sticker-sheet",
+      "https://littlewolf.coffee/products/winter-little-wolf-mug-8oz",
+      "https://littlewolf.coffee/products/xbloom-studio"
+    ]
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": {
+    "url": "https://littlewolf.coffee/cdn/shop/files/symbol_3x_compact_76498f14-9297-41eb-85be-3d463b0eae97_32x32.png?v=1646229005",
+    "file": "assets/favicon.png"
+  },
+  "crawl": {
+    "failures": []
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 66,
+    "pagesWithSameSiteData": 66,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 66,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "ro.boldapps.net",
+        "path": "/api_public/checkout_processing",
+        "query": [
+          "_",
+          "shop_url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://ro.boldapps.net/api_public/checkout_processing",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/api/collect",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/api/collect",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "api.skio.com",
+        "path": "/storefront-http/get-skio-info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://api.skio.com/storefront-http/get-skio-info",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/metrics",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/monorail/unstable/produce_batch",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/logs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/logs",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "chimpstatic.com",
+        "path": "/pixel/v1/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/xml",
+        "sameSite": false,
+        "example": "https://chimpstatic.com/pixel/v1/track",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_remote_ip.json",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://deliverytimer.herokuapp.com/output/get_remote_ip.json",
+        "pages": 55,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_geolocation_info.json",
+        "query": [
+          "product_id",
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://deliverytimer.herokuapp.com/output/get_geolocation_info.json",
+        "pages": 55,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/browsing_context_suggestions.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/browsing_context_suggestions.json",
+        "pages": 55,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/view.json",
+        "query": [
+          "country_code",
+          "product_id",
+          "province",
+          "routes",
+          "shop",
+          "shop_locale",
+          "variant_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://deliverytimer.herokuapp.com/output/view.json",
+        "pages": 54,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/recommendations/products",
+        "query": [
+          "limit",
+          "product_id",
+          "section_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/recommendations/products",
+        "pages": 40,
+        "examples": [
+          "products-banko-chelchele",
+          "products-benito-herminio-ortiz",
+          "products-carlos-amaya"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/variable_count",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://deliverytimer.herokuapp.com/variable_count",
+        "pages": 27,
+        "examples": [
+          "products-banko-chelchele",
+          "products-benito-herminio-ortiz",
+          "products-carlos-amaya"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/fec/produce",
+        "query": [],
+        "resourceType": "ping",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/.well-known/shopify/fec/produce",
+        "pages": 11,
+        "examples": [
+          "collections-all",
+          "collections-coffee",
+          "collections-gift-subscription"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json",
+        "query": [],
+        "resourceType": "other",
+        "contentType": "application/speculationrules+json",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json",
+        "pages": 4,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "shop.app",
+        "path": "/pay/session",
+        "query": [
+          "shop_id",
+          "token",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://shop.app/pay/session",
+        "pages": 4,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/g/collect",
+        "query": [
+          "_ee",
+          "_fv",
+          "_nsi",
+          "_p",
+          "_s",
+          "_ss",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "frm",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "ngs",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://www.google-analytics.com/g/collect",
+        "pages": 4,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/shopify_pay/accelerated_checkout",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/shopify_pay/accelerated_checkout",
+        "pages": 4,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "maps.googleapis.com",
+        "path": "/maps/api/mapsjs/gen_204",
+        "query": [
+          "csp_test"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://maps.googleapis.com/maps/api/mapsjs/gen_204",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "maps.googleapis.com",
+        "path": "/maps/api/mapsjs/mapConfigs:batchGet",
+        "query": [
+          "alt",
+          "language",
+          "major_version",
+          "map_ids",
+          "map_type",
+          "minor_version",
+          "region"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json+protobuf",
+        "sameSite": false,
+        "example": "https://maps.googleapis.com/maps/api/mapsjs/mapConfigs:batchGet",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "maps.googleapis.com",
+        "path": "/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json+protobuf",
+        "sameSite": false,
+        "example": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "monorail-edge.shopifysvc.com",
+        "path": "/v1/produce",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://monorail-edge.shopifysvc.com/v1/produce",
+        "pages": 1,
+        "examples": [
+          "pages-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "api.quizkitapp.com",
+        "path": "/api/v1/quizzes/9B5j-4l7PbQ",
+        "query": [
+          "url"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.quizkitapp.com/api/v1/quizzes/9B5j-4l7PbQ",
+        "pages": 1,
+        "examples": [
+          "pages-subscriptions-1"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.hsforms.com",
+        "path": "/embed/v3/form/{n}/{uuid}/json",
+        "query": [
+          "X-HubSpot-Static-App-Info",
+          "hs_static_app",
+          "hs_static_app_version"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://forms.hsforms.com/embed/v3/form/39763236/fb8bec93-aeaf-43b5-8e98-0011dc542e22/json",
+        "pages": 1,
+        "examples": [
+          "pages-wholesale"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "metrics-fe-na1.hubspot.com",
+        "path": "/hs-open-telemetry-public/v1/public/sample-ratios",
+        "query": [
+          "hublet",
+          "serviceName"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://metrics-fe-na1.hubspot.com/hs-open-telemetry-public/v1/public/sample-ratios",
+        "pages": 1,
+        "examples": [
+          "pages-wholesale"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "exceptions.hubspot.com",
+        "path": "/frontend/observability/page-tracking/store/",
+        "query": [
+          "deployable",
+          "sentry_client",
+          "sentry_version"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://exceptions.hubspot.com/frontend/observability/page-tracking/store/",
+        "pages": 1,
+        "examples": [
+          "pages-wholesale"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/banko-chelchele.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/banko-chelchele.js",
+        "pages": 1,
+        "examples": [
+          "products-banko-chelchele"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/benito-herminio-ortiz.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/benito-herminio-ortiz.js",
+        "pages": 1,
+        "examples": [
+          "products-benito-herminio-ortiz"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/carlos-amaya.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/carlos-amaya.js",
+        "pages": 1,
+        "examples": [
+          "products-carlos-amaya"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/companion-blend-subscription.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/companion-blend-subscription.js",
+        "pages": 1,
+        "examples": [
+          "products-companion-blend-subscription"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/crewneck-sweater.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/crewneck-sweater.js",
+        "pages": 1,
+        "examples": [
+          "products-crewneck-sweater"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/companion.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/companion.js",
+        "pages": 1,
+        "examples": [
+          "products-companion"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/decaf-tablon-de-gomez.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/decaf-tablon-de-gomez.js",
+        "pages": 1,
+        "examples": [
+          "products-decaf-tablon-de-gomez"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/halloween-tee.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/halloween-tee.js",
+        "pages": 1,
+        "examples": [
+          "products-halloween-tee"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/halloween-tote.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/halloween-tote.js",
+        "pages": 1,
+        "examples": [
+          "products-halloween-tote"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/gift-subscription.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/gift-subscription.js",
+        "pages": 1,
+        "examples": [
+          "products-gift-subscription"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/instant-coffee-companion-blend.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/instant-coffee-companion-blend.js",
+        "pages": 1,
+        "examples": [
+          "products-instant-coffee-companion-blend"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/kercha.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/kercha.js",
+        "pages": 1,
+        "examples": [
+          "products-kercha"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/illustration-tote-bag.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/illustration-tote-bag.js",
+        "pages": 1,
+        "examples": [
+          "products-illustration-tote-bag"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/instant-coffee-decaf-el-nevado.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/instant-coffee-decaf-el-nevado.js",
+        "pages": 1,
+        "examples": [
+          "products-instant-coffee-decaf-el-nevado"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/la-joya-lot-7-auction.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/la-joya-lot-7-auction.js",
+        "pages": 1,
+        "examples": [
+          "products-la-joya-lot-7-auction"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/little-wolf-baseball-hat.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/little-wolf-baseball-hat.js",
+        "pages": 1,
+        "examples": [
+          "products-little-wolf-baseball-hat"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/little-wolf-baby-onesie.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/little-wolf-baby-onesie.js",
+        "pages": 1,
+        "examples": [
+          "products-little-wolf-baby-onesie"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/la-josefina-1.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/la-josefina-1.js",
+        "pages": 1,
+        "examples": [
+          "products-la-josefina-1"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/little-wolf-candle.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/little-wolf-candle.js",
+        "pages": 1,
+        "examples": [
+          "products-little-wolf-candle"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/little-wolf-logo-hoodie.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/little-wolf-logo-hoodie.js",
+        "pages": 1,
+        "examples": [
+          "products-little-wolf-logo-hoodie"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/little-wolf-carter-mug.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/little-wolf-carter-mug.js",
+        "pages": 1,
+        "examples": [
+          "products-little-wolf-carter-mug"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/little-wolf-gas-station-tee.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/little-wolf-gas-station-tee.js",
+        "pages": 1,
+        "examples": [
+          "products-little-wolf-gas-station-tee"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/little-wolf-toddler-shirt.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/little-wolf-toddler-shirt.js",
+        "pages": 1,
+        "examples": [
+          "products-little-wolf-toddler-shirt"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/little-wolf-online-gift-card.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/little-wolf-online-gift-card.js",
+        "pages": 1,
+        "examples": [
+          "products-little-wolf-online-gift-card"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/little-wolf-mug.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/little-wolf-mug.js",
+        "pages": 1,
+        "examples": [
+          "products-little-wolf-mug"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/little-wolf-pocket-tee.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/little-wolf-pocket-tee.js",
+        "pages": 1,
+        "examples": [
+          "products-little-wolf-pocket-tee"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/little-wolf-toddler-shirt-1.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/little-wolf-toddler-shirt-1.js",
+        "pages": 1,
+        "examples": [
+          "products-little-wolf-toddler-shirt-1"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/logo-ornament.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/logo-ornament.js",
+        "pages": 1,
+        "examples": [
+          "products-logo-ornament"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/office-coffee.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/office-coffee.js",
+        "pages": 1,
+        "examples": [
+          "products-office-coffee"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/mystery-lot.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/mystery-lot.js",
+        "pages": 1,
+        "examples": [
+          "products-mystery-lot"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/roasters-choice-comfort.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/roasters-choice-comfort.js",
+        "pages": 1,
+        "examples": [
+          "products-roasters-choice-comfort"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/oscar-osorio-henao.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/oscar-osorio-henao.js",
+        "pages": 1,
+        "examples": [
+          "products-oscar-osorio-henao"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/roasters-choice-ethiopia.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/roasters-choice-ethiopia.js",
+        "pages": 1,
+        "examples": [
+          "products-roasters-choice-ethiopia"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/roasters-choice-decaf.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/roasters-choice-decaf.js",
+        "pages": 1,
+        "examples": [
+          "products-roasters-choice-decaf"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/roasters-choice-exclusive.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/roasters-choice-exclusive.js",
+        "pages": 1,
+        "examples": [
+          "products-roasters-choice-exclusive"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/roasters-choice-variety.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/roasters-choice-variety.js",
+        "pages": 1,
+        "examples": [
+          "products-roasters-choice-variety"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/sticker-sheet.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/sticker-sheet.js",
+        "pages": 1,
+        "examples": [
+          "products-sticker-sheet"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/santa-paws.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/santa-paws.js",
+        "pages": 1,
+        "examples": [
+          "products-santa-paws"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/winter-little-wolf-mug-8oz.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/winter-little-wolf-mug-8oz.js",
+        "pages": 1,
+        "examples": [
+          "products-winter-little-wolf-mug-8oz"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/xbloom-studio.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://littlewolf.coffee/products/xbloom-studio.js",
+        "pages": 1,
+        "examples": [
+          "products-xbloom-studio"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn.shopify.com",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "mcjs.prd.a.intuit.com",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "static.klaviyo.com",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "connect.facebook.net",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "code.jquery.com",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "ro.boldapps.net",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "cdn.skio.com",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "shop.app",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "shopify.covet.pics",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "formbuilder.hulkapps.com",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "www.powr.io",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "chimpstatic.com",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "pc-quiz.s3.us-east-2.amazonaws.com",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "deliverytimer.herokuapp.com",
+        "pages": 58,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "host": "maps.googleapis.com",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "host": "d38jc50suw8dg3.cloudfront.net",
+        "pages": 1,
+        "examples": [
+          "pages-subscriptions-1"
+        ]
+      },
+      {
+        "host": "static.hsappstatic.net",
+        "pages": 1,
+        "examples": [
+          "pages-wholesale"
+        ]
+      },
+      {
+        "host": "js.hsforms.net",
+        "pages": 1,
+        "examples": [
+          "pages-wholesale"
+        ]
+      }
+    ],
+    "frameworkHints": [
+      {
+        "hint": "shopify",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "hint": "hubspot-forms",
+        "pages": 1,
+        "examples": [
+          "pages-wholesale"
+        ]
+      }
+    ],
+    "globalState": [
+      {
+        "name": "Shopify",
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      }
+    ],
+    "formTargets": [
+      {
+        "action": "https://littlewolf.coffee/contact",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "contact[email]"
+        ],
+        "pages": 66,
+        "examples": [
+          "index",
+          "blogs-blog",
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "action": "https://littlewolf.coffee/cart/add",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "size",
+          "id"
+        ],
+        "pages": 40,
+        "examples": [
+          "products-banko-chelchele",
+          "products-benito-herminio-ortiz",
+          "products-carlos-amaya"
+        ]
+      },
+      {
+        "action": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1/comments",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "comment[author]",
+          "comment[email]",
+          "comment[body]"
+        ],
+        "pages": 1,
+        "examples": [
+          "blogs-blog-lorem-ipsum-1"
+        ]
+      },
+      {
+        "action": "https://littlewolf.coffee/blogs/blog/lorem-ipsum/comments",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "comment[author]",
+          "comment[email]",
+          "comment[body]"
+        ],
+        "pages": 1,
+        "examples": [
+          "blogs-blog-lorem-ipsum"
+        ]
+      },
+      {
+        "action": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-2/comments",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "comment[author]",
+          "comment[email]",
+          "comment[body]"
+        ],
+        "pages": 1,
+        "examples": [
+          "blogs-blog-lorem-ipsum-2"
+        ]
+      },
+      {
+        "action": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-3/comments",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "comment[author]",
+          "comment[email]",
+          "comment[body]"
+        ],
+        "pages": 1,
+        "examples": [
+          "blogs-blog-lorem-ipsum-3"
+        ]
+      }
+    ]
+  },
+  "visionCheck": [
+    {
+      "slug": "index",
+      "verdict": "ok",
+      "notes": "slideshow hero, about lede, 3 illustrated feature rows (Coffee/Subscribe/Merch), map + cafe card"
+    },
+    {
+      "slug": "blogs-blog-lorem-ipsum-1",
+      "verdict": "ok",
+      "notes": "article: h1, body, photo, comment form"
+    },
+    {
+      "slug": "blogs-blog-lorem-ipsum-2",
+      "verdict": "ok",
+      "notes": "article, no photo, comment form (content dup of -1, placeholder)"
+    },
+    {
+      "slug": "blogs-blog-lorem-ipsum-3",
+      "verdict": "ok",
+      "notes": "article, photo, one comment shown"
+    },
+    {
+      "slug": "blogs-blog-lorem-ipsum",
+      "verdict": "ok",
+      "notes": "article, no photo"
+    },
+    {
+      "slug": "blogs-blog",
+      "verdict": "ok",
+      "notes": "listing of 4 placeholder posts, no images"
+    },
+    {
+      "slug": "collections-all",
+      "verdict": "ok",
+      "notes": "grid with pagination; 2 \"No image\" tiles are live-site state"
+    },
+    {
+      "slug": "collections-canal-products",
+      "verdict": "ok",
+      "notes": "empty collection message (live-site state)"
+    },
+    {
+      "slug": "collections-coffee",
+      "verdict": "ok",
+      "notes": "4-col grid"
+    },
+    {
+      "slug": "collections-equipment",
+      "verdict": "ok",
+      "notes": "empty collection message (live-site state)"
+    },
+    {
+      "slug": "collections-gift-subscription",
+      "verdict": "ok",
+      "notes": "single tile"
+    },
+    {
+      "slug": "collections-merch",
+      "verdict": "ok",
+      "notes": "4-col product photo grid"
+    },
+    {
+      "slug": "collections-shop",
+      "verdict": "ok",
+      "notes": "mixed grid with pagination"
+    },
+    {
+      "slug": "collections-subscriptions",
+      "verdict": "ok",
+      "notes": "2 rows of 4 tiles"
+    },
+    {
+      "slug": "collections-wholesale",
+      "verdict": "ok",
+      "notes": "empty collection message (live-site state)"
+    },
+    {
+      "slug": "pages-about-us",
+      "verdict": "ok",
+      "notes": "serif hero, photos, story, FAQ"
+    },
+    {
+      "slug": "pages-cafe",
+      "verdict": "ok",
+      "notes": "two location map blocks, FAQ"
+    },
+    {
+      "slug": "pages-careers",
+      "verdict": "suspect",
+      "notes": "HulkApps form-builder iframe shows \"Access denied for crawlers.\" to the automated browser; the embedded form content is not captured (cross-origin iframe). Needs human capture / owner description of the form"
+    },
+    {
+      "slug": "pages-contact",
+      "verdict": "ok",
+      "notes": "text sections, wolf illustration, FAQ"
+    },
+    {
+      "slug": "pages-faq",
+      "verdict": "ok",
+      "notes": "FAQ accordion only (empty page body; live-site state)"
+    },
+    {
+      "slug": "pages-good-coffee-companions",
+      "verdict": "suspect",
+      "notes": "no page-specific content — renders only the template FAQ; live-site state, title appears nowhere (owner question)"
+    },
+    {
+      "slug": "pages-merch",
+      "verdict": "ok",
+      "notes": "hand-built single-column product list (featured-products)"
+    },
+    {
+      "slug": "pages-privacy",
+      "verdict": "ok",
+      "notes": "long policy text"
+    },
+    {
+      "slug": "pages-subscribe",
+      "verdict": "ok",
+      "notes": "Smartrr subscription builder: hero + 2 option cards"
+    },
+    {
+      "slug": "pages-subscriptions-1",
+      "verdict": "ok",
+      "notes": "Quiz Kit split hero, blue panel + photo"
+    },
+    {
+      "slug": "pages-wholesale",
+      "verdict": "ok",
+      "notes": "illustration, HubSpot form iframe (off-brand styling), FAQ"
+    },
+    {
+      "slug": "products-banko-chelchele",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-benito-herminio-ortiz",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-carlos-amaya",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-companion-blend-subscription",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-companion",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-crewneck-sweater",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-decaf-tablon-de-gomez",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-gift-subscription",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-halloween-tee",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-halloween-tote",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-illustration-tote-bag",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-instant-coffee-companion-blend",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-instant-coffee-decaf-el-nevado",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-kercha",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-la-josefina-1",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-la-joya-lot-7-auction",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-little-wolf-baby-onesie",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-little-wolf-baseball-hat",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-little-wolf-candle",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-little-wolf-carter-mug",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-little-wolf-gas-station-tee",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-little-wolf-logo-hoodie",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-little-wolf-mug",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-little-wolf-online-gift-card",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-little-wolf-pocket-tee",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-little-wolf-toddler-shirt-1",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-little-wolf-toddler-shirt",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-logo-ornament",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-mystery-lot",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-office-coffee",
+      "verdict": "ok",
+      "notes": "main image is the live \"No image\" placeholder"
+    },
+    {
+      "slug": "products-oscar-osorio-henao",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-roasters-choice-comfort",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-roasters-choice-decaf",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-roasters-choice-ethiopia",
+      "verdict": "ok",
+      "notes": "main image is the live \"No image\" placeholder"
+    },
+    {
+      "slug": "products-roasters-choice-exclusive",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-roasters-choice-variety",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-santa-paws",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-sticker-sheet",
+      "verdict": "ok",
+      "notes": "product: gallery left, form right"
+    },
+    {
+      "slug": "products-winter-little-wolf-mug-8oz",
+      "verdict": "ok",
+      "notes": "h1 \"Mug 8oz\" vs title \"Nomad 8oz\" (live copy)"
+    },
+    {
+      "slug": "products-xbloom-studio",
+      "verdict": "ok",
+      "notes": "~55-image thumbnail rail, unavailable"
+    }
+  ],
+  "visionCheckMethod": "thumb.mjs thumbnails; index read in parent, 65 by a subagent (one line per page)"
+}

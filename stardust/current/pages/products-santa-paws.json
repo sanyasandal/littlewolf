@@ -1,0 +1,782 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-09T09:42:24.938Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "products-santa-paws",
+  "url": "https://littlewolf.coffee/products/santa-paws",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-09T09:42:24.938Z",
+  "finalUrl": "https://littlewolf.coffee/products/santa-paws",
+  "title": "Santa Paws – Little Wolf Coffee",
+  "description": "Specialty Coffee Tasting Notes: Red Grape, Cacao, Winey Origin: Costa Rica - Tarrazú Farm/Co-op: Alto El Vapor Micromill Process: Anaerobic Natural Elevation: 2000-2100m Varietal: Catuai Sourced By: Cafe Imorts",
+  "og": {
+    "title": "Santa Paws",
+    "description": "Specialty Coffee Tasting Notes: Red Grape, Cacao, Winey Origin: Costa Rica - Tarrazú Farm/Co-op: Alto El Vapor Micromill Process: Anaerobic Natural Elevation: 2000-2100m Varietal: Catuai Sourced By: Cafe Imorts",
+    "image": "http://littlewolf.coffee/cdn/shop/files/LW_SantaPaws26.png?v=1796660582",
+    "type": "product"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Santa Paws"
+    },
+    {
+      "tag": "h2",
+      "text": "$20.50"
+    },
+    {
+      "tag": "h3",
+      "text": "Farm Info"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h3",
+      "text": "Shipping and Fulfilment"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h2",
+      "text": "You may also like"
+    },
+    {
+      "tag": "h1",
+      "text": "Let's Talk!"
+    },
+    {
+      "tag": "h1",
+      "text": "Connect with us"
+    },
+    {
+      "tag": "h1",
+      "text": "Sign up to our mailing list"
+    }
+  ],
+  "body": [
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Sign in",
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Tasting Notes: Cinnamon Streusel, Cranberry, Festive",
+    "Origin: Colombia - Huila + CaucaFarm/Co-op: Young Producers Co-opProcess: Cinnamon Co-Ferment, Red Fruit Mossto, WashedElevation: 1700-2000mVarietal: Colombia, Caturra, CastilloSourced By: Unblended",
+    "It's back! This year we've added a third component in a bit of a red fruit mossto; this coffee is still cinnamon/pastry forward but the added red fruit really adds to the depth of this coffee and we think you'll love it even more this year.",
+    "Our holiday blend just in time for your gatherings of family and friends. We've always been believers of coffee being made better by those you enjoy it with but we hope this coffee can fit right into your celebrations to put the perfect finishing touch on them. Universally enjoyable, this cup is sweet, festive and perfect for the season.",
+    "Online orders are roasted on Mondays and Wednesdays, shipping the following day. Merch and equipment only orders are processed on the same days and therefore any orders placed after Wednesday morning will not be processed until the following Monday.",
+    "Wholesale Inquiry",
+    "Contact Us"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Sign in",
+      "href": "/a/account/login"
+    },
+    {
+      "label": "0",
+      "href": "/cart"
+    },
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Add to cart",
+      "href": null
+    },
+    {
+      "label": "$22.00 Little Wolf Ipswich Bridge Tote Bag Little Wolf Coffee",
+      "href": "/products/illustration-tote-bag?pr_prod_strat=collection_fallback&pr_rec_id=1f82a1afc&pr_rec_pid=9426817795&pr_ref_pid=8888218648753&pr_request_id=ca7d951b-bf7a-4c1f-9762-42f3b3ab4bc9-1796809339&pr_seq=uniform"
+    },
+    {
+      "label": "$17.50 Little Wolf Toddler Shirt Little Wolf Coffee",
+      "href": "/products/little-wolf-toddler-shirt-1?pr_prod_strat=collection_fallback&pr_rec_id=1f82a1afc&pr_rec_pid=4380894199854&pr_ref_pid=8888218648753&pr_request_id=ca7d951b-bf7a-4c1f-9762-42f3b3ab4bc9-1796809339&pr_seq=uniform"
+    },
+    {
+      "label": "From $21.00 Oscar Osorio Henao Little Wolf Coffee",
+      "href": "/products/oscar-osorio-henao?pr_prod_strat=collection_fallback&pr_rec_id=1f82a1afc&pr_rec_pid=9213939155121&pr_ref_pid=8888218648753&pr_request_id=ca7d951b-bf7a-4c1f-9762-42f3b3ab4bc9-1796809339&pr_seq=uniform"
+    },
+    {
+      "label": "From $20.00 Kercha Little Wolf Coffee",
+      "href": "/products/kercha?pr_prod_strat=collection_fallback&pr_rec_id=1f82a1afc&pr_rec_pid=9220901535921&pr_ref_pid=8888218648753&pr_request_id=ca7d951b-bf7a-4c1f-9762-42f3b3ab4bc9-1796809339&pr_seq=uniform"
+    },
+    {
+      "label": "Wholesale Inquiry",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/pages/contact"
+    },
+    {
+      "label": "Little Wolf Coffee",
+      "href": "/"
+    },
+    {
+      "label": "Powered by Shopify",
+      "href": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+    }
+  ],
+  "links": [
+    "https://littlewolf.coffee/products/santa-paws#MainContent",
+    "https://littlewolf.coffee/collections/coffee",
+    "https://littlewolf.coffee/pages/merch",
+    "https://littlewolf.coffee/pages/subscriptions-1",
+    "https://littlewolf.coffee/pages/faq",
+    "https://littlewolf.coffee/pages/wholesale",
+    "https://littlewolf.coffee/pages/careers",
+    "https://littlewolf.coffee/pages/cafe",
+    "https://littlewolf.coffee/pages/about-us",
+    "https://littlewolf.coffee/a/account/login",
+    "https://www.facebook.com/LittleWolfCoffee/",
+    "https://www.twitter.com/lilwolfcoffee",
+    "https://instagram.com/lilwolfcoffee",
+    "https://apps.apple.com/us/app/id1287514760",
+    "https://littlewolf.coffee/search",
+    "https://littlewolf.coffee/cart",
+    "https://littlewolf.coffee/",
+    "https://littlewolf.coffee/products/santa-paws#",
+    "https://littlewolf.coffee/products/santa-paws",
+    "https://littlewolf.coffee/products/illustration-tote-bag?pr_prod_strat=collection_fallback&pr_rec_id=1f82a1afc&pr_rec_pid=9426817795&pr_ref_pid=8888218648753&pr_request_id=ca7d951b-bf7a-4c1f-9762-42f3b3ab4bc9-1796809339&pr_seq=uniform",
+    "https://littlewolf.coffee/products/little-wolf-toddler-shirt-1?pr_prod_strat=collection_fallback&pr_rec_id=1f82a1afc&pr_rec_pid=4380894199854&pr_ref_pid=8888218648753&pr_request_id=ca7d951b-bf7a-4c1f-9762-42f3b3ab4bc9-1796809339&pr_seq=uniform",
+    "https://littlewolf.coffee/products/oscar-osorio-henao?pr_prod_strat=collection_fallback&pr_rec_id=1f82a1afc&pr_rec_pid=9213939155121&pr_ref_pid=8888218648753&pr_request_id=ca7d951b-bf7a-4c1f-9762-42f3b3ab4bc9-1796809339&pr_seq=uniform",
+    "https://littlewolf.coffee/products/kercha?pr_prod_strat=collection_fallback&pr_rec_id=1f82a1afc&pr_rec_pid=9220901535921&pr_ref_pid=8888218648753&pr_request_id=ca7d951b-bf7a-4c1f-9762-42f3b3ab4bc9-1796809339&pr_seq=uniform",
+    "https://littlewolf.coffee/pages/contact",
+    "https://www.shopify.com/?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LW_SantaPaws26_720x720.png?v=1796660582",
+        "alt": "Santa Paws",
+        "w": 520,
+        "h": 720
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/unnamed_1512x.png?v=1690903546",
+        "alt": "Little Wolf Ipswich Bridge Tote Bag",
+        "w": 1440,
+        "h": 2014
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_1512x.png?v=1575748716",
+        "alt": "Little Wolf Toddler Shirt",
+        "w": 1269,
+        "h": 1904
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LW_Oscar_1512x.png?v=1794854225",
+        "alt": "Oscar Osorio Henao",
+        "w": 1066,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LW_Kercha_1512x.png?v=1795450409",
+        "alt": "Kercha",
+        "w": 1066,
+        "h": 1476
+      }
+    ],
+    "allImgCount": 7,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 9,
+    "mainTextLen": 20200,
+    "realImageCount": 7,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "ro.boldapps.net",
+        "path": "/api_public/checkout_processing",
+        "query": [
+          "_",
+          "shop_url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ro.boldapps.net/api_public/checkout_processing",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/santa-paws.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 1276,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/products/santa-paws.js",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/api/collect",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/api/collect",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/recommendations/products",
+        "query": [
+          "limit",
+          "product_id",
+          "section_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 1188,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/recommendations/products",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/metrics",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 6,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_remote_ip.json",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 63,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_remote_ip.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/logs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 3,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/logs",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/monorail/unstable/produce_batch",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 6,
+        "example": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "chimpstatic.com",
+        "path": "/pixel/v1/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/xml",
+        "status": 201,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://chimpstatic.com/pixel/v1/track",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_geolocation_info.json",
+        "query": [
+          "product_id",
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 81,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_geolocation_info.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.skio.com",
+        "path": "/storefront-http/get-skio-info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 16,
+        "hits": 1,
+        "example": "https://api.skio.com/storefront-http/get-skio-info",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/browsing_context_suggestions.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/browsing_context_suggestions.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/view.json",
+        "query": [
+          "country_code",
+          "product_id",
+          "province",
+          "routes",
+          "shop",
+          "shop_locale",
+          "variant_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1344,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/view.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/variable_count",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 20,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/variable_count",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn.shopify.com",
+        "count": 22
+      },
+      {
+        "host": "mcjs.prd.a.intuit.com",
+        "count": 10
+      },
+      {
+        "host": "static.klaviyo.com",
+        "count": 8
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 3
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "code.jquery.com",
+        "count": 1
+      },
+      {
+        "host": "ro.boldapps.net",
+        "count": 1
+      },
+      {
+        "host": "cdn.skio.com",
+        "count": 1
+      },
+      {
+        "host": "shop.app",
+        "count": 1
+      },
+      {
+        "host": "chimpstatic.com",
+        "count": 1
+      },
+      {
+        "host": "shopify.covet.pics",
+        "count": 1
+      },
+      {
+        "host": "formbuilder.hulkapps.com",
+        "count": 1
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      },
+      {
+        "host": "www.powr.io",
+        "count": 1
+      },
+      {
+        "host": "pc-quiz.s3.us-east-2.amazonaws.com",
+        "count": 1
+      },
+      {
+        "host": "deliverytimer.herokuapp.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "apple-pay-shop-capabilities",
+        "type": "application/json",
+        "bytes": 525,
+        "topLevelKeys": [
+          "shopId",
+          "countryCode",
+          "currencyCode",
+          "merchantCapabilities",
+          "merchantId",
+          "merchantName",
+          "requiredBillingContactFields",
+          "requiredShippingContactFields",
+          "shippingType",
+          "supportedNetworks",
+          "total",
+          "shopifyPaymentsEnabled"
+        ]
+      },
+      {
+        "id": "shopify-features",
+        "type": "application/json",
+        "bytes": 179,
+        "topLevelKeys": [
+          "accessToken",
+          "betas",
+          "domain",
+          "predictiveSearch",
+          "shopId",
+          "locale"
+        ]
+      },
+      {
+        "id": "shop-js-analytics",
+        "type": "application/json",
+        "bytes": 22,
+        "topLevelKeys": [
+          "pageType"
+        ]
+      },
+      {
+        "id": "ProductJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 5031,
+        "topLevelKeys": [
+          "id",
+          "title",
+          "handle",
+          "description",
+          "published_at",
+          "created_at",
+          "vendor",
+          "type",
+          "tags",
+          "price",
+          "price_min",
+          "price_max"
+        ]
+      },
+      {
+        "id": "ModelJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 18,
+        "topLevelKeys": []
+      }
+    ],
+    "globalState": [
+      "Shopify"
+    ],
+    "frameworkHints": [
+      "shopify"
+    ],
+    "forms": [
+      {
+        "action": "https://littlewolf.coffee/cart/add",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 4,
+        "fieldNames": [
+          "size",
+          "id"
+        ],
+        "search": false
+      },
+      {
+        "action": "https://littlewolf.coffee/contact",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "contact[email]"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 5,
+      "thirdPartyEndpoints": 9,
+      "thirdPartyScriptHosts": 17,
+      "inlineDataBlobs": 5,
+      "forms": 2,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/products-santa-paws.png",
+  "renderedHtml": "pages/products-santa-paws.html",
+  "type": "program",
+  "template": "product",
+  "slots": {
+    "product-title": "Santa Paws",
+    "price": "$20.50",
+    "compare-at-price": null,
+    "variant-options": [
+      {
+        "name": "size",
+        "value": "8oz"
+      },
+      {
+        "name": "size",
+        "value": "2lb"
+      },
+      {
+        "name": "size",
+        "value": "5lb"
+      }
+    ],
+    "variants": [
+      {
+        "id": "46413248004273",
+        "label": "8oz - $20.50 USD"
+      },
+      {
+        "id": "46413248037041",
+        "label": "2lb - $62.00 USD"
+      },
+      {
+        "id": "46413248069809",
+        "label": "5lb - $150.00 USD"
+      }
+    ],
+    "selling-plan": {
+      "vendor": "skio",
+      "present": true
+    },
+    "add-to-cart": {
+      "label": "Add to cart",
+      "action": "/cart/add"
+    },
+    "delivery-countdown": true,
+    "description": {
+      "headings": [],
+      "paragraphs": [
+        "Tasting Notes: Cinnamon Streusel, Cranberry, Festive",
+        "Origin: Colombia - Huila + CaucaFarm/Co-op: Young Producers Co-opProcess: Cinnamon Co-Ferment, Red Fruit Mossto, WashedElevation: 1700-2000mVarietal: Colombia, Caturra, CastilloSourced By: Unblended",
+        "It's back! This year we've added a third component in a bit of a red fruit mossto; this coffee is still cinnamon/pastry forward but the added red fruit really adds to the depth of this coffee and we think you'll love it even more this year.",
+        "Our holiday blend just in time for your gatherings of family and friends. We've always been believers of coffee being made better by those you enjoy it with but we hope this coffee can fit right into your celebrations to put the perfect finishing touch on them. Universally enjoyable, this cup is sweet, festive and perfect for the season."
+      ],
+      "images": [],
+      "links": []
+    },
+    "accordions": [
+      {
+        "title": "Farm Info",
+        "body": ""
+      },
+      {
+        "title": "Shipping and Fulfilment",
+        "body": "Online orders are roasted on Mondays and Wednesdays, shipping the following day. Merch and equipment only orders are processed on the same days and therefore any orders placed after Wednesday morning will not be processed until the following Monday."
+      }
+    ],
+    "gallery": [
+      "//littlewolf.coffee/cdn/shop/files/LW_SantaPaws26_1024x1024.png?v=1796660582"
+    ],
+    "recommendations": [
+      {
+        "title": "Little Wolf Ipswich Bridge Tote Bag",
+        "price": "$22.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/illustration-tote-bag?pr_prod_strat=collection_fallback&pr_rec_id=1f82a1afc&pr_rec_pid=9426817795&pr_ref_pid=8888218648753&pr_request_id=ca7d951b-bf7a-4c1f-9762-42f3b3ab4bc9-1796809339&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/files/unnamed_590x590.png?v=1690903546"
+      },
+      {
+        "title": "Little Wolf Toddler Shirt",
+        "price": "$17.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/little-wolf-toddler-shirt-1?pr_prod_strat=collection_fallback&pr_rec_id=1f82a1afc&pr_rec_pid=4380894199854&pr_ref_pid=8888218648753&pr_request_id=ca7d951b-bf7a-4c1f-9762-42f3b3ab4bc9-1796809339&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_590x590.png?v=1575748716"
+      },
+      {
+        "title": "Oscar Osorio Henao",
+        "price": "From $21.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/oscar-osorio-henao?pr_prod_strat=collection_fallback&pr_rec_id=1f82a1afc&pr_rec_pid=9213939155121&pr_ref_pid=8888218648753&pr_request_id=ca7d951b-bf7a-4c1f-9762-42f3b3ab4bc9-1796809339&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/files/LW_Oscar_590x590.png?v=1794854225"
+      },
+      {
+        "title": "Kercha",
+        "price": "From $20.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/kercha?pr_prod_strat=collection_fallback&pr_rec_id=1f82a1afc&pr_rec_pid=9220901535921&pr_ref_pid=8888218648753&pr_request_id=ca7d951b-bf7a-4c1f-9762-42f3b3ab4bc9-1796809339&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/files/LW_Kercha_590x590.png?v=1795450409"
+      }
+    ]
+  }
+}

@@ -1,0 +1,596 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-09T09:41:15.196Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "pages-careers",
+  "url": "https://littlewolf.coffee/pages/careers",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-09T09:41:15.196Z",
+  "finalUrl": "https://littlewolf.coffee/pages/careers",
+  "title": "Careers – Little Wolf Coffee",
+  "description": null,
+  "og": {
+    "title": "Careers",
+    "description": "Little Wolf Coffee Roasters is a specialty coffee roaster based out of \nIpswich, MA dedicated to helping you fall in love with coffee all over \nagain. We roast small, micro, batches of coffee from the best micro-lots and farms across the world. All of our coffee is seasonal and roasted with artisan care. ",
+    "image": "http://littlewolf.coffee/cdn/shop/files/Wolf_Motorcycle.png?v=1613727898",
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "FAQ"
+    },
+    {
+      "tag": "h3",
+      "text": "When are orders roasted/shipped?"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h3",
+      "text": "What about if I place an order during the day on Wednesday?"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h3",
+      "text": "Tell me more about the Exclusive Subscription (ex. when does it ship)."
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h3",
+      "text": "What time are pickup orders ready?"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h1",
+      "text": "Let's Talk!"
+    },
+    {
+      "tag": "h1",
+      "text": "Connect with us"
+    },
+    {
+      "tag": "h1",
+      "text": "Sign up to our mailing list"
+    }
+  ],
+  "body": [
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Sign in",
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "We currently roast online orders Monday, Tuesday and Wednesday every week (barring Thanksgiving/Christmas).",
+    "Unfortunately UPS/USPS do not pick up late enough to get every order shipped on the same day so orders ship (or are ready for pickup at our cafe) the day after.",
+    "That means an order placed Wed-Sun would be roasted the following Monday and ready for pickup or shipped Tuesday.",
+    "Unfortunately we pull orders and begin roasting at 6am each day so any order placed after that on Wednesday (or any other roast day) will generally not be roasted until the following Monday.",
+    "Feel free to shoot us an email if you have a specific time crunch you need to meet and we'll do our best to help where we can!",
+    "The Exclusive Subscription is our way of bringing in really fun (we think) lots that we may not otherwise be able to buy. Often times this is because the lots are too small to have a full offering but we also use this as a way to help new producers and importers explore new processes and relationships for ourselves as well.",
+    "As a result these coffees are often more expensive and often a bit wilder in their overall profile. They may not always be a crazy co-ferment but it also could be!",
+    "Since it takes time to track down these coffees, these coffees ONLY ship on the first week of every month. This way we can ensure everyone that subscribes is able to taste the coffee each month.",
+    "That also means if you place your first, initiating, order mid month then your first order will not ship until the following month.",
+    "Pickup orders are typically ready by 10am the day after your coffee was roasted.",
+    "Feel free to reach out to check when yours may be available or if you have any specific needs we may be able to help with!",
+    "Wholesale Inquiry",
+    "Contact Us"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Sign in",
+      "href": "/a/account/login"
+    },
+    {
+      "label": "0",
+      "href": "/cart"
+    },
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Wholesale Inquiry",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/pages/contact"
+    },
+    {
+      "label": "Little Wolf Coffee",
+      "href": "/"
+    },
+    {
+      "label": "Powered by Shopify",
+      "href": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+    }
+  ],
+  "links": [
+    "https://littlewolf.coffee/pages/careers#MainContent",
+    "https://littlewolf.coffee/collections/coffee",
+    "https://littlewolf.coffee/pages/merch",
+    "https://littlewolf.coffee/pages/subscriptions-1",
+    "https://littlewolf.coffee/pages/faq",
+    "https://littlewolf.coffee/pages/wholesale",
+    "https://littlewolf.coffee/pages/careers",
+    "https://littlewolf.coffee/pages/cafe",
+    "https://littlewolf.coffee/pages/about-us",
+    "https://littlewolf.coffee/a/account/login",
+    "https://www.facebook.com/LittleWolfCoffee/",
+    "https://www.twitter.com/lilwolfcoffee",
+    "https://instagram.com/lilwolfcoffee",
+    "https://apps.apple.com/us/app/id1287514760",
+    "https://littlewolf.coffee/search",
+    "https://littlewolf.coffee/cart",
+    "https://littlewolf.coffee/",
+    "https://littlewolf.coffee/pages/careers#",
+    "https://littlewolf.coffee/pages/contact",
+    "https://www.shopify.com/?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      }
+    ],
+    "allImgCount": 2,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": [
+      {
+        "src": "https://formbuilder.hulkapps.com/corepage/customform?id=aKKXG3lfGAufheVWhW_C0g&referrer_url=https://littlewolf.coffee/pages/careers",
+        "title": null
+      }
+    ]
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 9,
+    "mainTextLen": 8107,
+    "realImageCount": 2,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "ro.boldapps.net",
+        "path": "/api_public/checkout_processing",
+        "query": [
+          "_",
+          "shop_url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ro.boldapps.net/api_public/checkout_processing",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/api/collect",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/api/collect",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_remote_ip.json",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 63,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_remote_ip.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/metrics",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 3,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/logs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 1,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/logs",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/monorail/unstable/produce_batch",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 7,
+        "example": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "chimpstatic.com",
+        "path": "/pixel/v1/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/xml",
+        "status": 201,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://chimpstatic.com/pixel/v1/track",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_geolocation_info.json",
+        "query": [
+          "product_id",
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 81,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_geolocation_info.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.skio.com",
+        "path": "/storefront-http/get-skio-info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 16,
+        "hits": 1,
+        "example": "https://api.skio.com/storefront-http/get-skio-info",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/browsing_context_suggestions.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/browsing_context_suggestions.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/view.json",
+        "query": [
+          "country_code",
+          "product_id",
+          "province",
+          "routes",
+          "shop",
+          "shop_locale",
+          "variant_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1341,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/view.json",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn.shopify.com",
+        "count": 21
+      },
+      {
+        "host": "mcjs.prd.a.intuit.com",
+        "count": 10
+      },
+      {
+        "host": "static.klaviyo.com",
+        "count": 8
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 3
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "code.jquery.com",
+        "count": 1
+      },
+      {
+        "host": "ro.boldapps.net",
+        "count": 1
+      },
+      {
+        "host": "cdn.skio.com",
+        "count": 1
+      },
+      {
+        "host": "shop.app",
+        "count": 1
+      },
+      {
+        "host": "chimpstatic.com",
+        "count": 1
+      },
+      {
+        "host": "shopify.covet.pics",
+        "count": 1
+      },
+      {
+        "host": "formbuilder.hulkapps.com",
+        "count": 1
+      },
+      {
+        "host": "www.powr.io",
+        "count": 1
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      },
+      {
+        "host": "deliverytimer.herokuapp.com",
+        "count": 1
+      },
+      {
+        "host": "pc-quiz.s3.us-east-2.amazonaws.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "apple-pay-shop-capabilities",
+        "type": "application/json",
+        "bytes": 525,
+        "topLevelKeys": [
+          "shopId",
+          "countryCode",
+          "currencyCode",
+          "merchantCapabilities",
+          "merchantId",
+          "merchantName",
+          "requiredBillingContactFields",
+          "requiredShippingContactFields",
+          "shippingType",
+          "supportedNetworks",
+          "total",
+          "shopifyPaymentsEnabled"
+        ]
+      },
+      {
+        "id": "shopify-features",
+        "type": "application/json",
+        "bytes": 179,
+        "topLevelKeys": [
+          "accessToken",
+          "betas",
+          "domain",
+          "predictiveSearch",
+          "shopId",
+          "locale"
+        ]
+      },
+      {
+        "id": "shop-js-analytics",
+        "type": "application/json",
+        "bytes": 19,
+        "topLevelKeys": [
+          "pageType"
+        ]
+      }
+    ],
+    "globalState": [
+      "Shopify"
+    ],
+    "frameworkHints": [
+      "shopify"
+    ],
+    "forms": [
+      {
+        "action": "https://littlewolf.coffee/contact",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "contact[email]"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 3,
+      "thirdPartyEndpoints": 8,
+      "thirdPartyScriptHosts": 17,
+      "inlineDataBlobs": 3,
+      "forms": 1,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/pages-careers.png",
+  "renderedHtml": "pages/pages-careers.html",
+  "type": "form",
+  "template": "page",
+  "slots": {
+    "page-body": {
+      "headings": [],
+      "paragraphs": [],
+      "images": [],
+      "links": []
+    },
+    "faq": [
+      {
+        "q": "When are orders roasted/shipped?",
+        "a": "We currently roast online orders Monday, Tuesday and Wednesday every week (barring Thanksgiving/Christmas). Unfortunately UPS/USPS do not pick up late enough to get every order shipped on the same day so orders ship (or are ready for pickup at our cafe) the day after. That means an order placed Wed-Sun would be roasted the following Monday and ready for pickup or shipped Tuesday."
+      },
+      {
+        "q": "What about if I place an order during the day on Wednesday?",
+        "a": "Unfortunately we pull orders and begin roasting at 6am each day so any order placed after that on Wednesday (or any other roast day) will generally not be roasted until the following Monday.Feel free to shoot us an email if you have a specific time crunch you need to meet and we'll do our best to help where we can!"
+      },
+      {
+        "q": "Tell me more about the Exclusive Subscription (ex. when does it ship).",
+        "a": "The Exclusive Subscription is our way of bringing in really fun (we think) lots that we may not otherwise be able to buy. Often times this is because the lots are too small to have a full offering but we also use this as a way to help new producers and importers explore new processes and relationships for ourselves as well.As a result these coffees are often more expensive and often a bit wilder in their overall profile. They may not always be a crazy co-ferment but it also could be! Since it takes time to track down these coffees, these coffees ONLY ship on the first week of every month. This way we can ensure everyone that subscribes is able to taste the coffee each month. That also means if you place your first, initiating, order mid month then your first order will not ship until the f"
+      },
+      {
+        "q": "What time are pickup orders ready?",
+        "a": "Pickup orders are typically ready by 10am the day after your coffee was roasted. Feel free to reach out to check when yours may be available or if you have any specific needs we may be able to help with!"
+      }
+    ],
+    "embed": {
+      "vendor": "hulkapps-formbuilder",
+      "id": "aKKXG3lfGAufheVWhW_C0g",
+      "captured": false,
+      "note": "iframe content blocked for automated browsers"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "accepted": [
+    {
+      "kind": "MISSING CTA",
+      "text": "Shop Merch",
+      "root": ".layout",
+      "reason": "Slick loop clones: the source DOM carries 2 cloned copies of slide 3 (and 1 of slide 2) beside the real slides; the build has one real slide each. Loop clones are presentational (recreation-procedure \u00a7 Carousels) \u2014 the real CTA is present."
+    },
+    {
+      "kind": "MISSING CTA",
+      "text": "Shop Coffee",
+      "root": ".layout",
+      "reason": "Slick loop clone of slide 2 (see Shop Merch); the real slide's CTA is present."
+    },
+    {
+      "kind": "MISSING HEADING",
+      "text": "Good Coffee",
+      "root": ".layout",
+      "reason": "Slick loop clone of slide 1; the real slide's heading is present."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Coffee",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each featured row in two links to the same href, both aria-labelled; the build has one link around the whole row with the same aria-label."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Subscribe",
+      "root": ".layout",
+      "reason": "JOIN (#87), as Coffee."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Merch",
+      "root": ".layout",
+      "reason": "JOIN (#87), as Coffee."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Coffee",
+      "root": ".layout",
+      "reason": "The source repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Subscribe",
+      "root": ".layout",
+      "reason": "As Coffee: hidden .title.mobile twin."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Merch",
+      "root": ".layout",
+      "reason": "As Coffee: hidden .title.mobile twin."
+    },
+    {
+      "probe": "chrome-parity",
+      "kind": "PAIR",
+      "text": "Let's Talk!",
+      "root": "footer",
+      "reason": "Role parity: the source marks every footer column title as <h1>; the build uses <h2> with the identical look (same face, size, colour, line-height)."
+    },
+    {
+      "probe": "chrome-parity",
+      "kind": "PAIR",
+      "text": "Connect with us",
+      "root": "footer",
+      "reason": "Role parity: the source marks every footer column title as <h1>; the build uses <h2> with the identical look (same face, size, colour, line-height)."
+    },
+    {
+      "probe": "chrome-parity",
+      "kind": "PAIR",
+      "text": "Sign up to our mailing list",
+      "root": "footer",
+      "reason": "Role parity: the source marks every footer column title as <h1>; the build uses <h2> with the identical look (same face, size, colour, line-height)."
+    }
+  ]
+}

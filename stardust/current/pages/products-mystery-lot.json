@@ -1,0 +1,730 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-09T09:42:12.294Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "products-mystery-lot",
+  "url": "https://littlewolf.coffee/products/mystery-lot",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-09T09:42:12.294Z",
+  "finalUrl": "https://littlewolf.coffee/products/mystery-lot",
+  "title": "MYSTERY LOT – Little Wolf Coffee",
+  "description": "Help us clear out space in our warehouse for fresh new arrivals!  We have some odds and ends left over, predominantly from Exclusive Subscriptions over past months, that we are looking to move. In wine they'd call these bin ends in that it's very small amounts of each individual lot (coffee) but we're looking to finish",
+  "og": {
+    "title": "MYSTERY LOT",
+    "description": "Help us clear out space in our warehouse for fresh new arrivals!  We have some odds and ends left over, predominantly from Exclusive Subscriptions over past months, that we are looking to move. In wine they'd call these bin ends in that it's very small amounts of each individual lot (coffee) but we're looking to finish",
+    "image": "http://littlewolf.coffee/cdn/shop/files/LW_Mystery.png?v=1777903008",
+    "type": "product"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "MYSTERY LOT"
+    },
+    {
+      "tag": "h2",
+      "text": "$23.00"
+    },
+    {
+      "tag": "h2",
+      "text": "$19.50"
+    },
+    {
+      "tag": "h3",
+      "text": "Farm Info"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h3",
+      "text": "Shipping and Fulfilment"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h2",
+      "text": "You may also like"
+    },
+    {
+      "tag": "h1",
+      "text": "Let's Talk!"
+    },
+    {
+      "tag": "h1",
+      "text": "Connect with us"
+    },
+    {
+      "tag": "h1",
+      "text": "Sign up to our mailing list"
+    }
+  ],
+  "body": [
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Sign in",
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Help us clear out space in our warehouse for fresh new arrivals!",
+    "We have some odds and ends left over, predominantly from Exclusive Subscriptions over past months, that we are looking to move. In wine they'd call these bin ends in that it's very small amounts of each individual lot (coffee) but we're looking to finish them off for a discount. Think of this as our White Airhead for all you 90s folks out there.",
+    "What these lots are:",
+    "Delicious, unique and heavily discounted",
+    "STILL FRESH",
+    "Roasted to order as always",
+    "A very limited time offer",
+    "You will receive a coffee bag with the correct label/coffee info",
+    "What these lots are not:",
+    "NOT old tired green",
+    "NOT rested/old roasted coffee",
+    "NOT a guarantee of what you will receive Sorry no requests or the like either, there's such small amounts there's no way we can guarantee anything Should you purchase multiple bags we will attempt to send you a variety, however, again please understand there is no guarantee. There are weeks we only roast 1 coffee at a time as we work through finishing off each coffee.",
+    "Sorry no requests or the like either, there's such small amounts there's no way we can guarantee anything",
+    "Should you purchase multiple bags we will attempt to send you a variety, however, again please understand there is no guarantee. There are weeks we only roast 1 coffee at a time as we work through finishing off each coffee.",
+    "Potential lots you may receive:",
+    "Wholesale Inquiry",
+    "Contact Us"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Sign in",
+      "href": "/a/account/login"
+    },
+    {
+      "label": "0",
+      "href": "/cart"
+    },
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Unavailable",
+      "href": null
+    },
+    {
+      "label": "From $19.50 Roaster's Choice - Ethiopia Little Wolf Coffee",
+      "href": "/products/roasters-choice-ethiopia?pr_prod_strat=e5_desc&pr_rec_id=827de278b&pr_rec_pid=7576401936561&pr_ref_pid=9022499651761&pr_request_id=1abd9e2b-c490-4a28-890d-66c0f019aca8-1796809326&pr_seq=uniform"
+    },
+    {
+      "label": "From $20.00 Kercha Little Wolf Coffee",
+      "href": "/products/kercha?pr_prod_strat=e5_desc&pr_rec_id=827de278b&pr_rec_pid=9220901535921&pr_ref_pid=9022499651761&pr_request_id=1abd9e2b-c490-4a28-890d-66c0f019aca8-1796809326&pr_seq=uniform"
+    },
+    {
+      "label": "From $40.00 La Joya - Lot 7 Auction Little Wolf Coffee New",
+      "href": "/products/la-joya-lot-7-auction?pr_prod_strat=e5_desc&pr_rec_id=827de278b&pr_rec_pid=9246034231473&pr_ref_pid=9022499651761&pr_request_id=1abd9e2b-c490-4a28-890d-66c0f019aca8-1796809326&pr_seq=uniform"
+    },
+    {
+      "label": "From $28.00 La Josefina Little Wolf Coffee New",
+      "href": "/products/la-josefina-1?pr_prod_strat=e5_desc&pr_rec_id=827de278b&pr_rec_pid=9246032756913&pr_ref_pid=9022499651761&pr_request_id=1abd9e2b-c490-4a28-890d-66c0f019aca8-1796809326&pr_seq=uniform"
+    },
+    {
+      "label": "Wholesale Inquiry",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/pages/contact"
+    },
+    {
+      "label": "Little Wolf Coffee",
+      "href": "/"
+    },
+    {
+      "label": "Powered by Shopify",
+      "href": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+    }
+  ],
+  "links": [
+    "https://littlewolf.coffee/products/mystery-lot#MainContent",
+    "https://littlewolf.coffee/collections/coffee",
+    "https://littlewolf.coffee/pages/merch",
+    "https://littlewolf.coffee/pages/subscriptions-1",
+    "https://littlewolf.coffee/pages/faq",
+    "https://littlewolf.coffee/pages/wholesale",
+    "https://littlewolf.coffee/pages/careers",
+    "https://littlewolf.coffee/pages/cafe",
+    "https://littlewolf.coffee/pages/about-us",
+    "https://littlewolf.coffee/a/account/login",
+    "https://www.facebook.com/LittleWolfCoffee/",
+    "https://www.twitter.com/lilwolfcoffee",
+    "https://instagram.com/lilwolfcoffee",
+    "https://apps.apple.com/us/app/id1287514760",
+    "https://littlewolf.coffee/search",
+    "https://littlewolf.coffee/cart",
+    "https://littlewolf.coffee/",
+    "https://littlewolf.coffee/products/mystery-lot#",
+    "https://littlewolf.coffee/products/mystery-lot",
+    "https://littlewolf.coffee/products/roasters-choice-ethiopia?pr_prod_strat=e5_desc&pr_rec_id=827de278b&pr_rec_pid=7576401936561&pr_ref_pid=9022499651761&pr_request_id=1abd9e2b-c490-4a28-890d-66c0f019aca8-1796809326&pr_seq=uniform",
+    "https://littlewolf.coffee/products/kercha?pr_prod_strat=e5_desc&pr_rec_id=827de278b&pr_rec_pid=9220901535921&pr_ref_pid=9022499651761&pr_request_id=1abd9e2b-c490-4a28-890d-66c0f019aca8-1796809326&pr_seq=uniform",
+    "https://littlewolf.coffee/products/la-joya-lot-7-auction?pr_prod_strat=e5_desc&pr_rec_id=827de278b&pr_rec_pid=9246034231473&pr_ref_pid=9022499651761&pr_request_id=1abd9e2b-c490-4a28-890d-66c0f019aca8-1796809326&pr_seq=uniform",
+    "https://littlewolf.coffee/products/la-josefina-1?pr_prod_strat=e5_desc&pr_rec_id=827de278b&pr_rec_pid=9246032756913&pr_ref_pid=9022499651761&pr_request_id=1abd9e2b-c490-4a28-890d-66c0f019aca8-1796809326&pr_seq=uniform",
+    "https://littlewolf.coffee/pages/contact",
+    "https://www.shopify.com/?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LW_Mystery_720x720.png?v=1777903008",
+        "alt": "MYSTERY LOT",
+        "w": 520,
+        "h": 720
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_1512x.gif",
+        "alt": "",
+        "w": 1440,
+        "h": 1440
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LW_Kercha_1512x.png?v=1795450409",
+        "alt": "Kercha",
+        "w": 1066,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LW_LaJoya7_1512x.png?v=1796140088",
+        "alt": "La Joya - Lot 7 Auction",
+        "w": 1066,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LW_Josefina26_1512x.png?v=1796140088",
+        "alt": "La Josefina",
+        "w": 1066,
+        "h": 1476
+      }
+    ],
+    "allImgCount": 7,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 10,
+    "mainTextLen": 24517,
+    "realImageCount": 7,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "ro.boldapps.net",
+        "path": "/api_public/checkout_processing",
+        "query": [
+          "_",
+          "shop_url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ro.boldapps.net/api_public/checkout_processing",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/mystery-lot.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 1566,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/products/mystery-lot.js",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/api/collect",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/api/collect",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/recommendations/products",
+        "query": [
+          "limit",
+          "product_id",
+          "section_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 1170,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/recommendations/products",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/metrics",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 3,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/logs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 2,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/logs",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/monorail/unstable/produce_batch",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 6,
+        "example": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "chimpstatic.com",
+        "path": "/pixel/v1/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/xml",
+        "status": 201,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://chimpstatic.com/pixel/v1/track",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.skio.com",
+        "path": "/storefront-http/get-skio-info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 16,
+        "hits": 1,
+        "example": "https://api.skio.com/storefront-http/get-skio-info",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/fec/produce",
+        "query": [],
+        "resourceType": "ping",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/.well-known/shopify/fec/produce",
+        "sameSite": true
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn.shopify.com",
+        "count": 21
+      },
+      {
+        "host": "mcjs.prd.a.intuit.com",
+        "count": 10
+      },
+      {
+        "host": "static.klaviyo.com",
+        "count": 8
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 3
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "code.jquery.com",
+        "count": 1
+      },
+      {
+        "host": "ro.boldapps.net",
+        "count": 1
+      },
+      {
+        "host": "cdn.skio.com",
+        "count": 1
+      },
+      {
+        "host": "shop.app",
+        "count": 1
+      },
+      {
+        "host": "chimpstatic.com",
+        "count": 1
+      },
+      {
+        "host": "shopify.covet.pics",
+        "count": 1
+      },
+      {
+        "host": "formbuilder.hulkapps.com",
+        "count": 1
+      },
+      {
+        "host": "www.powr.io",
+        "count": 1
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      },
+      {
+        "host": "pc-quiz.s3.us-east-2.amazonaws.com",
+        "count": 1
+      },
+      {
+        "host": "deliverytimer.herokuapp.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "apple-pay-shop-capabilities",
+        "type": "application/json",
+        "bytes": 525,
+        "topLevelKeys": [
+          "shopId",
+          "countryCode",
+          "currencyCode",
+          "merchantCapabilities",
+          "merchantId",
+          "merchantName",
+          "requiredBillingContactFields",
+          "requiredShippingContactFields",
+          "shippingType",
+          "supportedNetworks",
+          "total",
+          "shopifyPaymentsEnabled"
+        ]
+      },
+      {
+        "id": "shopify-features",
+        "type": "application/json",
+        "bytes": 179,
+        "topLevelKeys": [
+          "accessToken",
+          "betas",
+          "domain",
+          "predictiveSearch",
+          "shopId",
+          "locale"
+        ]
+      },
+      {
+        "id": "shop-js-analytics",
+        "type": "application/json",
+        "bytes": 22,
+        "topLevelKeys": [
+          "pageType"
+        ]
+      },
+      {
+        "id": "ProductJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 6821,
+        "topLevelKeys": [
+          "id",
+          "title",
+          "handle",
+          "description",
+          "published_at",
+          "created_at",
+          "vendor",
+          "type",
+          "tags",
+          "price",
+          "price_min",
+          "price_max"
+        ]
+      },
+      {
+        "id": "ModelJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 18,
+        "topLevelKeys": []
+      }
+    ],
+    "globalState": [
+      "Shopify"
+    ],
+    "frameworkHints": [
+      "shopify"
+    ],
+    "forms": [
+      {
+        "action": "https://littlewolf.coffee/cart/add",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 4,
+        "fieldNames": [
+          "size",
+          "id"
+        ],
+        "search": false
+      },
+      {
+        "action": "https://littlewolf.coffee/contact",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "contact[email]"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 5,
+      "thirdPartyEndpoints": 5,
+      "thirdPartyScriptHosts": 17,
+      "inlineDataBlobs": 5,
+      "forms": 2,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/products-mystery-lot.png",
+  "renderedHtml": "pages/products-mystery-lot.html",
+  "type": "program",
+  "template": "product",
+  "slots": {
+    "product-title": "MYSTERY LOT",
+    "price": "$19.50",
+    "compare-at-price": "$23.00",
+    "variant-options": [
+      {
+        "name": "size",
+        "value": "8oz"
+      },
+      {
+        "name": "size",
+        "value": "2lb"
+      },
+      {
+        "name": "size",
+        "value": "5lb"
+      }
+    ],
+    "variants": [
+      {
+        "id": "\n                    8oz - SoldOut\n                  ",
+        "label": "8oz - SoldOut"
+      },
+      {
+        "id": "\n                    2lb - SoldOut\n                  ",
+        "label": "2lb - SoldOut"
+      },
+      {
+        "id": "\n                    5lb - SoldOut\n                  ",
+        "label": "5lb - SoldOut"
+      }
+    ],
+    "selling-plan": {
+      "vendor": "skio",
+      "present": true
+    },
+    "add-to-cart": {
+      "label": "Unavailable",
+      "action": "/cart/add"
+    },
+    "delivery-countdown": false,
+    "description": {
+      "headings": [],
+      "paragraphs": [
+        "Help us clear out space in our warehouse for fresh new arrivals!",
+        "We have some odds and ends left over, predominantly from Exclusive Subscriptions over past months, that we are looking to move. In wine they'd call these bin ends in that it's very small amounts of each individual lot (coffee) but we're looking to finish them off for a discount. Think of this as our White Airhead for all you 90s folks out there.",
+        "What these lots are:",
+        "What these lots are not:",
+        "Potential lots you may receive:"
+      ],
+      "images": [],
+      "links": []
+    },
+    "accordions": [
+      {
+        "title": "Farm Info",
+        "body": ""
+      },
+      {
+        "title": "Shipping and Fulfilment",
+        "body": ""
+      }
+    ],
+    "gallery": [
+      "//littlewolf.coffee/cdn/shop/files/LW_Mystery_1024x1024.png?v=1777903008"
+    ],
+    "recommendations": [
+      {
+        "title": "Roaster's Choice - Ethiopia",
+        "price": "From $19.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/roasters-choice-ethiopia?pr_prod_strat=e5_desc&pr_rec_id=827de278b&pr_rec_pid=7576401936561&pr_ref_pid=9022499651761&pr_request_id=1abd9e2b-c490-4a28-890d-66c0f019aca8-1796809326&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_590x590.gif"
+      },
+      {
+        "title": "Kercha",
+        "price": "From $20.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/kercha?pr_prod_strat=e5_desc&pr_rec_id=827de278b&pr_rec_pid=9220901535921&pr_ref_pid=9022499651761&pr_request_id=1abd9e2b-c490-4a28-890d-66c0f019aca8-1796809326&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/files/LW_Kercha_590x590.png?v=1795450409"
+      },
+      {
+        "title": "La Joya - Lot 7 Auction",
+        "price": "From $40.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": "New",
+        "href": "/products/la-joya-lot-7-auction?pr_prod_strat=e5_desc&pr_rec_id=827de278b&pr_rec_pid=9246034231473&pr_ref_pid=9022499651761&pr_request_id=1abd9e2b-c490-4a28-890d-66c0f019aca8-1796809326&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/files/LW_LaJoya7_590x590.png?v=1796140088"
+      },
+      {
+        "title": "La Josefina",
+        "price": "From $28.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": "New",
+        "href": "/products/la-josefina-1?pr_prod_strat=e5_desc&pr_rec_id=827de278b&pr_rec_pid=9246032756913&pr_ref_pid=9022499651761&pr_request_id=1abd9e2b-c490-4a28-890d-66c0f019aca8-1796809326&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/files/LW_Josefina26_590x590.png?v=1796140088"
+      }
+    ]
+  }
+}

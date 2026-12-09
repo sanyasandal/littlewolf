@@ -1,0 +1,50 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/index-proposed.html"
+        ],
+        "createdAt": "2026-12-09T09:52:03.967Z",
+        "reason": "same-design replica: #b3b3b3 and #188ffb on #f4f2f1 are the live littlewolf.coffee palette; logged as deferred R-01 in stardust/replica/inconsistency-register.md"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "work sans",
+        "createdAt": "2026-12-09T10:24:15.086Z",
+        "reason": "replica: live .map .info p computes font-family 'Work Sans' (first-page/capture/measure-live.txt); the promoted DESIGN.md omits it"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "cardo-fallback",
+        "files": [
+          "styles/styles.css"
+        ],
+        "createdAt": "2026-12-09T10:24:15.151Z",
+        "reason": "local metric-adjusted fallback face (size-adjust over Times New Roman/Arial) for a documented brand font, not a brand font"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "poppins-fallback",
+        "files": [
+          "styles/styles.css"
+        ],
+        "createdAt": "2026-12-09T10:24:15.205Z",
+        "reason": "local metric-adjusted fallback face (size-adjust over Times New Roman/Arial) for a documented brand font, not a brand font"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "work-sans-fallback",
+        "files": [
+          "styles/styles.css"
+        ],
+        "createdAt": "2026-12-09T10:24:15.271Z",
+        "reason": "local metric-adjusted fallback face (size-adjust over Times New Roman/Arial) for a documented brand font, not a brand font"
+      }
+    ]
+  }
+}

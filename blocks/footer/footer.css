@@ -1,20 +1,185 @@
+/* Little Wolf footer — lifted from the source theme (.footer .top / .bottom). */
+
 footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+  max-width: 1940px;
+  margin: 0 30px;
+  background: var(--lw-canvas);
 }
 
-footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+footer .footer .top {
+  display: flex;
+  padding: 30px;
 }
 
-footer .footer p {
-  margin: 0;
+footer .footer .col {
+  display: flow-root;
+  width: 33.33%;
+  padding-right: 20px;
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
+footer .footer .col.center {
+  text-align: center;
+}
+
+footer .footer h2 {
+  margin: 0 0 15px;
+  font-family: var(--lw-font-heading);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: normal;
+  color: var(--lw-muted);
+}
+
+footer .footer li {
+  margin: 0 0 4px;
+  font-family: var(--lw-font-ui);
+  font-size: 15px;
+  line-height: 24px;
+}
+
+footer .footer .col a:any-link {
+  color: var(--lw-muted);
+  text-decoration: none;
+}
+
+footer .footer .col a:hover {
+  text-decoration: underline;
+}
+
+footer .footer .connect {
+  height: 41px;
+  font-size: 0;
+  line-height: 24px;
+}
+
+footer .footer .col .connect a {
+  display: inline-block;
+  margin-left: 5px;
+  vertical-align: top;
+}
+
+footer .footer .col .connect a:hover {
+  color: #ccc;
+}
+
+footer .footer .connect .icon {
+  width: 34px;
+  height: 34px;
+}
+
+footer .footer form {
+  display: flex;
+  max-width: 360px;
+}
+
+footer .footer input[type='email'] {
+  flex: 1;
+  min-width: 0;
+  height: 34px;
+  padding: 6px 10px 5px;
+  border: 0;
+  border-radius: 0;
+  background: var(--lw-white);
+  font-family: var(--lw-font-ui);
+  font-size: 15px;
+  color: var(--lw-blue);
+}
+
+footer .footer input[type='email']::placeholder {
+  color: #757575;
+}
+
+footer .footer input[type='submit'] {
+  height: 35px;
+  margin: 0 10px 0 5px;
+  padding: 6px 11px 5px;
+  border: 2px solid;
+  border-radius: 0;
+  background: transparent;
+  font-family: var(--lw-font-ui);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 20px;
+  color: var(--lw-muted);
+  cursor: pointer;
+}
+
+footer .footer .bottom {
+  display: flex;
+  padding: 15px 30px;
+  font-family: var(--lw-font-ui);
+  font-size: 14px;
+  line-height: 18px;
+}
+
+footer .footer .bottom > div {
+  flex-grow: 1;
+  align-self: center;
+}
+
+footer .footer .bottom .right {
+  text-align: right;
+}
+
+footer .footer .bottom :is(.left, .right) a:any-link {
+  color: var(--lw-blue);
+  text-decoration: none;
+}
+
+footer .footer .bottom :is(.left, .right) a:hover {
+  color: var(--lw-blue-hover);
+}
+
+@media (width <= 960px) {
+  footer .footer .bottom > div {
+    flex-basis: 50%;
+  }
+}
+
+@media (width <= 620px) {
+  footer {
+    margin: 15px 0 0;
+  }
+
+  footer .footer .top {
+    display: block;
+    padding: 60px 30px;
+  }
+
+  footer .footer .col {
+    width: 100%;
+    margin: 0 0 30px;
+    padding-right: 0;
+  }
+
+  footer .footer .col:last-child {
+    margin: 0;
+  }
+
+  footer .footer li {
+    margin-bottom: 8px;
+  }
+
+  footer .footer .col .connect a {
+    margin: 0 5px 0 0;
+  }
+
+  footer .footer input[type='submit'] {
+    margin-right: 0;
+  }
+
+  footer .footer .bottom {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  footer .footer .bottom > div {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  footer .footer .bottom .right {
+    margin-top: 4px;
+    text-align: left;
   }
 }

@@ -1,0 +1,876 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-09T09:41:03.222Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "collections-merch",
+  "url": "https://littlewolf.coffee/collections/merch",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-09T09:41:03.222Z",
+  "finalUrl": "https://littlewolf.coffee/collections/merch",
+  "title": "Shop Merch – Little Wolf Coffee",
+  "description": null,
+  "og": {
+    "title": "Shop Merch",
+    "description": "Little Wolf Coffee Roasters is a specialty coffee roaster based out of \nIpswich, MA dedicated to helping you fall in love with coffee all over \nagain. We roast small, micro, batches of coffee from the best micro-lots and farms across the world. All of our coffee is seasonal and roasted with artisan care. ",
+    "image": "http://littlewolf.coffee/cdn/shop/collections/LW_HomeIllos_hoodie.png?v=1484322914",
+    "type": "product.group"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Let's Talk!"
+    },
+    {
+      "tag": "h1",
+      "text": "Connect with us"
+    },
+    {
+      "tag": "h1",
+      "text": "Sign up to our mailing list"
+    }
+  ],
+  "body": [
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Sign in",
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Wholesale Inquiry",
+    "Contact Us"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Sign in",
+      "href": "/a/account/login"
+    },
+    {
+      "label": "0",
+      "href": "/cart"
+    },
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "$22.00 Little Wolf Baseball Hat Little Wolf Coffee",
+      "href": "/collections/merch/products/little-wolf-baseball-hat"
+    },
+    {
+      "label": "$25.00 Little Wolf 12oz Mug Little Wolf Coffee SoldOut",
+      "href": "/collections/merch/products/little-wolf-mug"
+    },
+    {
+      "label": "$42.00 Little Wolf Carter Mug 20oz Little Wolf Coffee SoldOut",
+      "href": "/collections/merch/products/little-wolf-carter-mug"
+    },
+    {
+      "label": "From $25.50 Little Wolf Pocket Tee Little Wolf Coffee",
+      "href": "/collections/merch/products/little-wolf-pocket-tee"
+    },
+    {
+      "label": "From $57.50 Logo Hoodie Little Wolf Coffee",
+      "href": "/collections/merch/products/little-wolf-logo-hoodie"
+    },
+    {
+      "label": "$22.00 Little Wolf Ipswich Bridge Tote Bag Little Wolf Coffee",
+      "href": "/collections/merch/products/illustration-tote-bag"
+    },
+    {
+      "label": "$16.50 Little Wolf Baby Onesie Little Wolf Coffee",
+      "href": "/collections/merch/products/little-wolf-baby-onesie"
+    },
+    {
+      "label": "$17.50 Little Wolf Children's Shirt Little Wolf Coffee",
+      "href": "/collections/merch/products/little-wolf-toddler-shirt"
+    },
+    {
+      "label": "$17.50 Little Wolf Toddler Shirt Little Wolf Coffee",
+      "href": "/collections/merch/products/little-wolf-toddler-shirt-1"
+    },
+    {
+      "label": "From $43.00 Crewneck Sweater Little Wolf Coffee",
+      "href": "/collections/merch/products/crewneck-sweater"
+    },
+    {
+      "label": "From $25.50 Little Wolf Gas Station Tee Little Wolf Coffee",
+      "href": "/collections/merch/products/little-wolf-gas-station-tee"
+    },
+    {
+      "label": "From $10.00 Little Wolf Online Gift Card Little Wolf Coffee",
+      "href": "/collections/merch/products/little-wolf-online-gift-card"
+    },
+    {
+      "label": "$6.00 Signature Drinks Sticker Sheet Little Wolf Coffee",
+      "href": "/collections/merch/products/sticker-sheet"
+    },
+    {
+      "label": "$22.00 Halloween Tote Little Wolf Coffee SoldOut",
+      "href": "/collections/merch/products/halloween-tote"
+    },
+    {
+      "label": "$24.00 Halloween Tee Little Wolf Coffee SoldOut",
+      "href": "/collections/merch/products/halloween-tee"
+    },
+    {
+      "label": "$13.50 Logo Ornament Little Wolf Coffee SoldOut",
+      "href": "/collections/merch/products/logo-ornament"
+    },
+    {
+      "label": "$31.50 Winter Little Wolf Mug 8oz Little Wolf Coffee",
+      "href": "/collections/merch/products/winter-little-wolf-mug-8oz"
+    },
+    {
+      "label": "$35.00 Little Wolf Candle Little Wolf Coffee",
+      "href": "/collections/merch/products/little-wolf-candle"
+    },
+    {
+      "label": "Wholesale Inquiry",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/pages/contact"
+    },
+    {
+      "label": "Little Wolf Coffee",
+      "href": "/"
+    },
+    {
+      "label": "Powered by Shopify",
+      "href": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+    }
+  ],
+  "links": [
+    "https://littlewolf.coffee/collections/merch#MainContent",
+    "https://littlewolf.coffee/collections/coffee",
+    "https://littlewolf.coffee/pages/merch",
+    "https://littlewolf.coffee/pages/subscriptions-1",
+    "https://littlewolf.coffee/pages/faq",
+    "https://littlewolf.coffee/pages/wholesale",
+    "https://littlewolf.coffee/pages/careers",
+    "https://littlewolf.coffee/pages/cafe",
+    "https://littlewolf.coffee/pages/about-us",
+    "https://littlewolf.coffee/a/account/login",
+    "https://www.facebook.com/LittleWolfCoffee/",
+    "https://www.twitter.com/lilwolfcoffee",
+    "https://instagram.com/lilwolfcoffee",
+    "https://apps.apple.com/us/app/id1287514760",
+    "https://littlewolf.coffee/search",
+    "https://littlewolf.coffee/cart",
+    "https://littlewolf.coffee/",
+    "https://littlewolf.coffee/collections/merch#",
+    "https://littlewolf.coffee/collections/merch/products/little-wolf-baseball-hat",
+    "https://littlewolf.coffee/collections/merch/products/little-wolf-mug",
+    "https://littlewolf.coffee/collections/merch/products/little-wolf-carter-mug",
+    "https://littlewolf.coffee/collections/merch/products/little-wolf-pocket-tee",
+    "https://littlewolf.coffee/collections/merch/products/little-wolf-logo-hoodie",
+    "https://littlewolf.coffee/collections/merch/products/illustration-tote-bag",
+    "https://littlewolf.coffee/collections/merch/products/little-wolf-baby-onesie",
+    "https://littlewolf.coffee/collections/merch/products/little-wolf-toddler-shirt",
+    "https://littlewolf.coffee/collections/merch/products/little-wolf-toddler-shirt-1",
+    "https://littlewolf.coffee/collections/merch/products/crewneck-sweater",
+    "https://littlewolf.coffee/collections/merch/products/little-wolf-gas-station-tee",
+    "https://littlewolf.coffee/collections/merch/products/little-wolf-online-gift-card",
+    "https://littlewolf.coffee/collections/merch/products/sticker-sheet",
+    "https://littlewolf.coffee/collections/merch/products/halloween-tote",
+    "https://littlewolf.coffee/collections/merch/products/halloween-tee",
+    "https://littlewolf.coffee/collections/merch/products/logo-ornament",
+    "https://littlewolf.coffee/collections/merch/products/winter-little-wolf-mug-8oz",
+    "https://littlewolf.coffee/collections/merch/products/little-wolf-candle",
+    "https://littlewolf.coffee/pages/contact",
+    "https://www.shopify.com/?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/NavyHat_1512x.png?v=1765370878",
+        "alt": "Little Wolf Baseball Hat",
+        "w": 1066,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/light-green-front_1512x.png?v=1767125969",
+        "alt": "Little Wolf 12oz Mug",
+        "w": 983,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Carter24_1512x.png?v=1733152254",
+        "alt": "Little Wolf Carter Mug 20oz",
+        "w": 1269,
+        "h": 1904
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/newbluepockettee_1512x.png?v=1638905363",
+        "alt": "Little Wolf Pocket Tee",
+        "w": 1269,
+        "h": 1904
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_1512x.png?v=1763478720",
+        "alt": "Logo Hoodie",
+        "w": 1066,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/unnamed_1512x.png?v=1690903546",
+        "alt": "Little Wolf Ipswich Bridge Tote Bag",
+        "w": 1440,
+        "h": 2014
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/Blue_Onesie_1512x.png?v=1575562630",
+        "alt": "Little Wolf Baby Onesie",
+        "w": 1269,
+        "h": 1904
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_1512x.png?v=1575563574",
+        "alt": "Little Wolf Children's Shirt",
+        "w": 1269,
+        "h": 1904
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_1512x.png?v=1575748716",
+        "alt": "Little Wolf Toddler Shirt",
+        "w": 1269,
+        "h": 1904
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/crewSweater_1512x.png?v=1597351379",
+        "alt": "Crewneck Sweater",
+        "w": 1440,
+        "h": 1920
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/IMG-2609_1512x.png?v=1605887681",
+        "alt": "Little Wolf Gas Station Tee",
+        "w": 960,
+        "h": 1438
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/Hiding_c1117e72-3166-4d5a-acb0-8cf2e1b0b812_1512x.png?v=1647785511",
+        "alt": "Little Wolf Online Gift Card",
+        "w": 1440,
+        "h": 1440
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/sticker-sheet_1512x.png?v=1729079443",
+        "alt": "Signature Drinks Sticker Sheet",
+        "w": 1269,
+        "h": 1904
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Little-Wolf-Halloween-Front-Tote_1512x.png?v=1729511252",
+        "alt": "Halloween Tote",
+        "w": 1269,
+        "h": 1904
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Little-Wolf-Halloween-Shirt_1512x.png?v=1729511252",
+        "alt": "Halloween Tee",
+        "w": 1269,
+        "h": 1904
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/2025ornament_1512x.png?v=1765227073",
+        "alt": "Logo Ornament",
+        "w": 1066,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/8ozCrCoFront_1512x.png?v=1735656332",
+        "alt": "Winter Little Wolf Mug 8oz",
+        "w": 1269,
+        "h": 1904
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/candle_1512x.png?v=1794841286",
+        "alt": "Little Wolf Candle",
+        "w": 649,
+        "h": 975
+      }
+    ],
+    "allImgCount": 20,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 3,
+    "mainTextLen": 7110,
+    "realImageCount": 20,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "duplicateOf": "collections-all"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "ro.boldapps.net",
+        "path": "/api_public/checkout_processing",
+        "query": [
+          "_",
+          "shop_url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ro.boldapps.net/api_public/checkout_processing",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/api/collect",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/api/collect",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_remote_ip.json",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 63,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_remote_ip.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.skio.com",
+        "path": "/storefront-http/get-skio-info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 16,
+        "hits": 1,
+        "example": "https://api.skio.com/storefront-http/get-skio-info",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/metrics",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 8,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/logs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 5,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/logs",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/monorail/unstable/produce_batch",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 8,
+        "example": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_geolocation_info.json",
+        "query": [
+          "product_id",
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 81,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_geolocation_info.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "chimpstatic.com",
+        "path": "/pixel/v1/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/xml",
+        "status": 201,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://chimpstatic.com/pixel/v1/track",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/browsing_context_suggestions.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/browsing_context_suggestions.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/view.json",
+        "query": [
+          "country_code",
+          "product_id",
+          "province",
+          "routes",
+          "shop",
+          "shop_locale",
+          "variant_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1341,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/view.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/fec/produce",
+        "query": [],
+        "resourceType": "ping",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://littlewolf.coffee/.well-known/shopify/fec/produce",
+        "sameSite": true
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn.shopify.com",
+        "count": 22
+      },
+      {
+        "host": "mcjs.prd.a.intuit.com",
+        "count": 10
+      },
+      {
+        "host": "static.klaviyo.com",
+        "count": 8
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 3
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "code.jquery.com",
+        "count": 1
+      },
+      {
+        "host": "ro.boldapps.net",
+        "count": 1
+      },
+      {
+        "host": "cdn.skio.com",
+        "count": 1
+      },
+      {
+        "host": "shop.app",
+        "count": 1
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      },
+      {
+        "host": "chimpstatic.com",
+        "count": 1
+      },
+      {
+        "host": "shopify.covet.pics",
+        "count": 1
+      },
+      {
+        "host": "formbuilder.hulkapps.com",
+        "count": 1
+      },
+      {
+        "host": "www.powr.io",
+        "count": 1
+      },
+      {
+        "host": "deliverytimer.herokuapp.com",
+        "count": 1
+      },
+      {
+        "host": "pc-quiz.s3.us-east-2.amazonaws.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "apple-pay-shop-capabilities",
+        "type": "application/json",
+        "bytes": 525,
+        "topLevelKeys": [
+          "shopId",
+          "countryCode",
+          "currencyCode",
+          "merchantCapabilities",
+          "merchantId",
+          "merchantName",
+          "requiredBillingContactFields",
+          "requiredShippingContactFields",
+          "shippingType",
+          "supportedNetworks",
+          "total",
+          "shopifyPaymentsEnabled"
+        ]
+      },
+      {
+        "id": "shopify-features",
+        "type": "application/json",
+        "bytes": 179,
+        "topLevelKeys": [
+          "accessToken",
+          "betas",
+          "domain",
+          "predictiveSearch",
+          "shopId",
+          "locale"
+        ]
+      },
+      {
+        "id": "shop-js-analytics",
+        "type": "application/json",
+        "bytes": 25,
+        "topLevelKeys": [
+          "pageType"
+        ]
+      }
+    ],
+    "globalState": [
+      "Shopify"
+    ],
+    "frameworkHints": [
+      "shopify"
+    ],
+    "forms": [
+      {
+        "action": "https://littlewolf.coffee/contact",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "contact[email]"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 4,
+      "thirdPartyEndpoints": 8,
+      "thirdPartyScriptHosts": 17,
+      "inlineDataBlobs": 3,
+      "forms": 1,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/collections-merch.png",
+  "renderedHtml": "pages/collections-merch.html",
+  "type": "listing",
+  "template": "collection",
+  "slots": {
+    "index-headline": "Shop Merch",
+    "filter-controls": null,
+    "card-grid": [
+      {
+        "title": "Little Wolf Baseball Hat",
+        "price": "$22.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/collections/merch/products/little-wolf-baseball-hat",
+        "image": "//littlewolf.coffee/cdn/shop/files/NavyHat_590x590.png?v=1765370878"
+      },
+      {
+        "title": "Little Wolf 12oz Mug",
+        "price": "$25.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": "SoldOut",
+        "href": "/collections/merch/products/little-wolf-mug",
+        "image": "//littlewolf.coffee/cdn/shop/products/light-green-front_590x590.png?v=1767125969"
+      },
+      {
+        "title": "Little Wolf Carter Mug 20oz",
+        "price": "$42.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": "SoldOut",
+        "href": "/collections/merch/products/little-wolf-carter-mug",
+        "image": "//littlewolf.coffee/cdn/shop/files/Carter24_590x590.png?v=1733152254"
+      },
+      {
+        "title": "Little Wolf Pocket Tee",
+        "price": "From $25.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/collections/merch/products/little-wolf-pocket-tee",
+        "image": "//littlewolf.coffee/cdn/shop/products/newbluepockettee_590x590.png?v=1638905363"
+      },
+      {
+        "title": "Logo Hoodie",
+        "price": "From $57.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/collections/merch/products/little-wolf-logo-hoodie",
+        "image": "//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_590x590.png?v=1763478720"
+      },
+      {
+        "title": "Little Wolf Ipswich Bridge Tote Bag",
+        "price": "$22.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/collections/merch/products/illustration-tote-bag",
+        "image": "//littlewolf.coffee/cdn/shop/files/unnamed_590x590.png?v=1690903546"
+      },
+      {
+        "title": "Little Wolf Baby Onesie",
+        "price": "$16.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/collections/merch/products/little-wolf-baby-onesie",
+        "image": "//littlewolf.coffee/cdn/shop/products/Blue_Onesie_590x590.png?v=1575562630"
+      },
+      {
+        "title": "Little Wolf Children's Shirt",
+        "price": "$17.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/collections/merch/products/little-wolf-toddler-shirt",
+        "image": "//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_590x590.png?v=1575563574"
+      },
+      {
+        "title": "Little Wolf Toddler Shirt",
+        "price": "$17.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/collections/merch/products/little-wolf-toddler-shirt-1",
+        "image": "//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_590x590.png?v=1575748716"
+      },
+      {
+        "title": "Crewneck Sweater",
+        "price": "From $43.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/collections/merch/products/crewneck-sweater",
+        "image": "//littlewolf.coffee/cdn/shop/products/crewSweater_590x590.png?v=1597351379"
+      },
+      {
+        "title": "Little Wolf Gas Station Tee",
+        "price": "From $25.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/collections/merch/products/little-wolf-gas-station-tee",
+        "image": "//littlewolf.coffee/cdn/shop/products/IMG-2609_590x590.png?v=1605887681"
+      },
+      {
+        "title": "Little Wolf Online Gift Card",
+        "price": "From $10.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/collections/merch/products/little-wolf-online-gift-card",
+        "image": "//littlewolf.coffee/cdn/shop/products/Hiding_c1117e72-3166-4d5a-acb0-8cf2e1b0b812_590x590.png?v=1647785511"
+      },
+      {
+        "title": "Signature Drinks Sticker Sheet",
+        "price": "$6.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/collections/merch/products/sticker-sheet",
+        "image": "//littlewolf.coffee/cdn/shop/files/sticker-sheet_590x590.png?v=1729079443"
+      },
+      {
+        "title": "Halloween Tote",
+        "price": "$22.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": "SoldOut",
+        "href": "/collections/merch/products/halloween-tote",
+        "image": "//littlewolf.coffee/cdn/shop/files/Little-Wolf-Halloween-Front-Tote_590x590.png?v=1729511252"
+      },
+      {
+        "title": "Halloween Tee",
+        "price": "$24.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": "SoldOut",
+        "href": "/collections/merch/products/halloween-tee",
+        "image": "//littlewolf.coffee/cdn/shop/files/Little-Wolf-Halloween-Shirt_590x590.png?v=1729511252"
+      },
+      {
+        "title": "Logo Ornament",
+        "price": "$13.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": "SoldOut",
+        "href": "/collections/merch/products/logo-ornament",
+        "image": "//littlewolf.coffee/cdn/shop/files/2025ornament_590x590.png?v=1765227073"
+      },
+      {
+        "title": "Winter Little Wolf Mug 8oz",
+        "price": "$31.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/collections/merch/products/winter-little-wolf-mug-8oz",
+        "image": "//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_590x590.png?v=1735656332"
+      },
+      {
+        "title": "Little Wolf Candle",
+        "price": "$35.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/collections/merch/products/little-wolf-candle",
+        "image": "//littlewolf.coffee/cdn/shop/files/candle_590x590.png?v=1794841286"
+      }
+    ],
+    "pagination": null,
+    "empty-state": null
+  }
+}

@@ -1,0 +1,1355 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:prototype",
+    "writtenAt": "2026-12-09T10:23:26Z",
+    "stardustVersion": "0.10.0"
+  },
+  "site": {
+    "originUrl": "https://littlewolf.coffee",
+    "deployUrl": "https://main--littlewolf--sanyasandal.aem.page",
+    "extractedAt": "2026-12-09T09:50:46.405Z",
+    "pageCap": 0,
+    "totalDiscovered": 67,
+    "crawled": 66,
+    "captureGaps": []
+  },
+  "direction": null,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-09T09:39:27Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://littlewolf.coffee/",
+      "title": "Little Wolf Coffee Roasters",
+      "type": "landing",
+      "template": "index",
+      "archetype": true,
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:40:51.091Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T10:22:57Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-09T10:22:57Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-09T10:23:26Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "blogs-blog",
+      "url": "https://littlewolf.coffee/blogs/blog",
+      "title": "Blog – Little Wolf Coffee",
+      "type": "listing",
+      "template": "blog",
+      "archetype": true,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:40:51.308Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-blog.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "blogs-blog-lorem-ipsum",
+      "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum",
+      "title": "Lorem Ipsum – Little Wolf Coffee",
+      "type": "article",
+      "template": "article",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:40:51.308Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-blog-lorem-ipsum.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "blogs-blog-lorem-ipsum-1",
+      "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+      "title": "Lorem Ipsum – Little Wolf Coffee",
+      "type": "article",
+      "template": "article",
+      "archetype": true,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:40:51.308Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-blog-lorem-ipsum-1.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "blogs-blog-lorem-ipsum-2",
+      "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-2",
+      "title": "Lorem Ipsum – Little Wolf Coffee",
+      "type": "article",
+      "template": "article",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:40:56.668Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-blog-lorem-ipsum-2.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "blogs-blog-lorem-ipsum-3",
+      "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-3",
+      "title": "Lorem Ipsum – Little Wolf Coffee",
+      "type": "article",
+      "template": "article",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:40:57.311Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-blog-lorem-ipsum-3.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "collections-all",
+      "url": "https://littlewolf.coffee/collections/all",
+      "title": "All – Little Wolf Coffee",
+      "type": "listing",
+      "template": "collection",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:40:57.312Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/collections-all.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "collections-canal-products",
+      "url": "https://littlewolf.coffee/collections/canal-products",
+      "title": "Canal Products – Little Wolf Coffee",
+      "type": "listing",
+      "template": "collection",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:40:56.878Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/collections-canal-products.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "collections-coffee",
+      "url": "https://littlewolf.coffee/collections/coffee",
+      "title": "Shop Coffee – Little Wolf Coffee",
+      "type": "listing",
+      "template": "collection",
+      "archetype": true,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:02.927Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/collections-coffee.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "collections-equipment",
+      "url": "https://littlewolf.coffee/collections/equipment",
+      "title": "Equipment – Little Wolf Coffee",
+      "type": "listing",
+      "template": "collection",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:03.024Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/collections-equipment.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "collections-gift-subscription",
+      "url": "https://littlewolf.coffee/collections/gift-subscription",
+      "title": "Gift Subscription – Little Wolf Coffee",
+      "type": "listing",
+      "template": "collection",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:03.023Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/collections-gift-subscription.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "collections-merch",
+      "url": "https://littlewolf.coffee/collections/merch",
+      "title": "Shop Merch – Little Wolf Coffee",
+      "type": "listing",
+      "template": "collection",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:03.222Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/collections-merch.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "collections-shop",
+      "url": "https://littlewolf.coffee/collections/shop",
+      "title": "Shop – Little Wolf Coffee",
+      "type": "listing",
+      "template": "collection",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:09.042Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/collections-shop.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "collections-subscriptions",
+      "url": "https://littlewolf.coffee/collections/subscriptions",
+      "title": "Shop Subscriptions – Little Wolf Coffee",
+      "type": "listing",
+      "template": "collection",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:09.383Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/collections-subscriptions.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "collections-wholesale",
+      "url": "https://littlewolf.coffee/collections/wholesale",
+      "title": "Wholesale – Little Wolf Coffee",
+      "type": "listing",
+      "template": "collection",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:09.041Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/collections-wholesale.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "pages-about-us",
+      "url": "https://littlewolf.coffee/pages/about-us",
+      "title": "About Us – Little Wolf Coffee",
+      "type": "static",
+      "template": "page",
+      "archetype": true,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:09.382Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/pages-about-us.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "pages-cafe",
+      "url": "https://littlewolf.coffee/pages/cafe",
+      "title": "Locations – Little Wolf Coffee",
+      "type": "static",
+      "template": "page",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:15.199Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/pages-cafe.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "pages-careers",
+      "url": "https://littlewolf.coffee/pages/careers",
+      "title": "Careers – Little Wolf Coffee",
+      "type": "form",
+      "template": "page",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:15.196Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/pages-careers.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "pages-contact",
+      "url": "https://littlewolf.coffee/pages/contact",
+      "title": "Contact – Little Wolf Coffee",
+      "type": "static",
+      "template": "page",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:15.196Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/pages-contact.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "pages-faq",
+      "url": "https://littlewolf.coffee/pages/faq",
+      "title": "FAQ – Little Wolf Coffee",
+      "type": "static",
+      "template": "page",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:14.994Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/pages-faq.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "pages-good-coffee-companions",
+      "url": "https://littlewolf.coffee/pages/good-coffee-companions",
+      "title": "Good Coffee&amp; Companions – Little Wolf Coffee",
+      "type": "static",
+      "template": "page",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:21.197Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/pages-good-coffee-companions.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "pages-merch",
+      "url": "https://littlewolf.coffee/pages/merch",
+      "title": "Merch – Little Wolf Coffee",
+      "type": "unique",
+      "template": "page.merch (featured-products)",
+      "archetype": true,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:21.839Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/pages-merch.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "pages-privacy",
+      "url": "https://littlewolf.coffee/pages/privacy",
+      "title": "Privacy – Little Wolf Coffee",
+      "type": "static",
+      "template": "page",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:21.838Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/pages-privacy.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "pages-subscribe",
+      "url": "https://littlewolf.coffee/pages/subscribe",
+      "title": "Subscribe – Little Wolf Coffee",
+      "type": "unique",
+      "template": "page (smartrr-custom-subscription app section)",
+      "archetype": true,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:21.838Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/pages-subscribe.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "pages-subscriptions-1",
+      "url": "https://littlewolf.coffee/pages/subscriptions-1",
+      "title": "Subscriptions – Little Wolf Coffee",
+      "type": "unique",
+      "template": "page (Quiz Kit app)",
+      "archetype": true,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:27.302Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/pages-subscriptions-1.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "pages-wholesale",
+      "url": "https://littlewolf.coffee/pages/wholesale",
+      "title": "Wholesale – Little Wolf Coffee",
+      "type": "form",
+      "template": "page",
+      "archetype": true,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:27.456Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/pages-wholesale.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-banko-chelchele",
+      "url": "https://littlewolf.coffee/products/banko-chelchele",
+      "title": "Banko Chelchele – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:28.000Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-banko-chelchele.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-benito-herminio-ortiz",
+      "url": "https://littlewolf.coffee/products/benito-herminio-ortiz",
+      "title": "Benito Herminio Ortiz – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:28.001Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-benito-herminio-ortiz.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-carlos-amaya",
+      "url": "https://littlewolf.coffee/products/carlos-amaya",
+      "title": "Carlos Amaya – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:33.584Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-carlos-amaya.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-companion",
+      "url": "https://littlewolf.coffee/products/companion",
+      "title": "Companion Blend - sub ONLY – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:34.256Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-companion.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-companion-blend-subscription",
+      "url": "https://littlewolf.coffee/products/companion-blend-subscription",
+      "title": "Companion Blend – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:34.254Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-companion-blend-subscription.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-crewneck-sweater",
+      "url": "https://littlewolf.coffee/products/crewneck-sweater",
+      "title": "Crewneck Sweater – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:34.254Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-crewneck-sweater.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-decaf-tablon-de-gomez",
+      "url": "https://littlewolf.coffee/products/decaf-tablon-de-gomez",
+      "title": "Decaf Tablon de Gomez – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:39.927Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-decaf-tablon-de-gomez.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-gift-subscription",
+      "url": "https://littlewolf.coffee/products/gift-subscription",
+      "title": "Gift Subscription – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:40.459Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-gift-subscription.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-halloween-tee",
+      "url": "https://littlewolf.coffee/products/halloween-tee",
+      "title": "Halloween Tee – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:40.458Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-halloween-tee.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-halloween-tote",
+      "url": "https://littlewolf.coffee/products/halloween-tote",
+      "title": "Halloween Tote – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:40.459Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-halloween-tote.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-illustration-tote-bag",
+      "url": "https://littlewolf.coffee/products/illustration-tote-bag",
+      "title": "Little Wolf Ipswich Bridge Tote Bag – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:46.887Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-illustration-tote-bag.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-instant-coffee-companion-blend",
+      "url": "https://littlewolf.coffee/products/instant-coffee-companion-blend",
+      "title": "Instant Coffee - Companion Blend – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:46.887Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-instant-coffee-companion-blend.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-instant-coffee-decaf-el-nevado",
+      "url": "https://littlewolf.coffee/products/instant-coffee-decaf-el-nevado",
+      "title": "Instant Coffee - Decaf El Nevado – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:46.891Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-instant-coffee-decaf-el-nevado.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-kercha",
+      "url": "https://littlewolf.coffee/products/kercha",
+      "title": "Kercha – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": true,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:46.887Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-kercha.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-la-josefina-1",
+      "url": "https://littlewolf.coffee/products/la-josefina-1",
+      "title": "La Josefina – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:53.509Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-la-josefina-1.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-la-joya-lot-7-auction",
+      "url": "https://littlewolf.coffee/products/la-joya-lot-7-auction",
+      "title": "La Joya - Lot 7 Auction – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:53.506Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-la-joya-lot-7-auction.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-little-wolf-baby-onesie",
+      "url": "https://littlewolf.coffee/products/little-wolf-baby-onesie",
+      "title": "Little Wolf Baby Onesie – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:53.510Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-little-wolf-baby-onesie.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-little-wolf-baseball-hat",
+      "url": "https://littlewolf.coffee/products/little-wolf-baseball-hat",
+      "title": "Little Wolf Baseball Hat – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:53.505Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-little-wolf-baseball-hat.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-little-wolf-candle",
+      "url": "https://littlewolf.coffee/products/little-wolf-candle",
+      "title": "Little Wolf Candle – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:59.860Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-little-wolf-candle.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-little-wolf-carter-mug",
+      "url": "https://littlewolf.coffee/products/little-wolf-carter-mug",
+      "title": "Little Wolf Carter Mug 20oz – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:59.861Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-little-wolf-carter-mug.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-little-wolf-gas-station-tee",
+      "url": "https://littlewolf.coffee/products/little-wolf-gas-station-tee",
+      "title": "Little Wolf Gas Station Tee – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:59.861Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-little-wolf-gas-station-tee.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-little-wolf-logo-hoodie",
+      "url": "https://littlewolf.coffee/products/little-wolf-logo-hoodie",
+      "title": "Logo Hoodie – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:41:59.861Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-little-wolf-logo-hoodie.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-little-wolf-mug",
+      "url": "https://littlewolf.coffee/products/little-wolf-mug",
+      "title": "Little Wolf 12oz Mug – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:05.943Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-little-wolf-mug.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-little-wolf-online-gift-card",
+      "url": "https://littlewolf.coffee/products/little-wolf-online-gift-card",
+      "title": "Little Wolf Online Gift Card – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:05.701Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-little-wolf-online-gift-card.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-little-wolf-pocket-tee",
+      "url": "https://littlewolf.coffee/products/little-wolf-pocket-tee",
+      "title": "Little Wolf Pocket Tee – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:05.945Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-little-wolf-pocket-tee.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-little-wolf-toddler-shirt",
+      "url": "https://littlewolf.coffee/products/little-wolf-toddler-shirt",
+      "title": "Little Wolf Children's Shirt – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:05.547Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-little-wolf-toddler-shirt.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-little-wolf-toddler-shirt-1",
+      "url": "https://littlewolf.coffee/products/little-wolf-toddler-shirt-1",
+      "title": "Little Wolf Toddler Shirt – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:11.771Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-little-wolf-toddler-shirt-1.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-logo-ornament",
+      "url": "https://littlewolf.coffee/products/logo-ornament",
+      "title": "Logo Ornament – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:11.772Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-logo-ornament.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-mystery-lot",
+      "url": "https://littlewolf.coffee/products/mystery-lot",
+      "title": "MYSTERY LOT – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:12.294Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-mystery-lot.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-office-coffee",
+      "url": "https://littlewolf.coffee/products/office-coffee",
+      "title": "Office Coffee – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:12.292Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-office-coffee.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-oscar-osorio-henao",
+      "url": "https://littlewolf.coffee/products/oscar-osorio-henao",
+      "title": "Oscar Osorio Henao – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:18.274Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-oscar-osorio-henao.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-roasters-choice-comfort",
+      "url": "https://littlewolf.coffee/products/roasters-choice-comfort",
+      "title": "Roaster's Choice - Comfort – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:18.274Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-roasters-choice-comfort.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-roasters-choice-decaf",
+      "url": "https://littlewolf.coffee/products/roasters-choice-decaf",
+      "title": "Roaster's Choice - Decaf – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:18.637Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-roasters-choice-decaf.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-roasters-choice-ethiopia",
+      "url": "https://littlewolf.coffee/products/roasters-choice-ethiopia",
+      "title": "Roaster's Choice - Ethiopia – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:18.636Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-roasters-choice-ethiopia.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-roasters-choice-exclusive",
+      "url": "https://littlewolf.coffee/products/roasters-choice-exclusive",
+      "title": "Roaster's Choice Subscription - Exclusive – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:24.550Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-roasters-choice-exclusive.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-roasters-choice-variety",
+      "url": "https://littlewolf.coffee/products/roasters-choice-variety",
+      "title": "Roaster's Choice - Variety – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:24.549Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-roasters-choice-variety.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-santa-paws",
+      "url": "https://littlewolf.coffee/products/santa-paws",
+      "title": "Santa Paws – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:24.938Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-santa-paws.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-sticker-sheet",
+      "url": "https://littlewolf.coffee/products/sticker-sheet",
+      "title": "Signature Drinks Sticker Sheet – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:24.932Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-sticker-sheet.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-winter-little-wolf-mug-8oz",
+      "url": "https://littlewolf.coffee/products/winter-little-wolf-mug-8oz",
+      "title": "Winter Little Wolf Nomad 8oz – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:30.579Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-winter-little-wolf-mug-8oz.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "products-xbloom-studio",
+      "url": "https://littlewolf.coffee/products/xbloom-studio",
+      "title": "xbloom Studio – Little Wolf Coffee",
+      "type": "program",
+      "template": "product",
+      "archetype": false,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:42:30.847Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/products-xbloom-studio.json",
+      "prototypePath": null,
+      "migratedPath": null
+    }
+  ]
+}

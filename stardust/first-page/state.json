@@ -1,0 +1,7 @@
+{
+  "_provenance": { "writtenBy": "stardust:replica", "writtenAt": "2026-12-09T10:30:00Z", "stardustVersion": "0.10.0", "track": "first-page" },
+  "site": { "originUrl": "https://littlewolf.coffee" },
+  "pages": [
+    { "slug": "index", "url": "https://littlewolf.coffee/", "title": "Little Wolf Coffee Roasters", "type": "home", "status": "prototyped", "prototypePath": "stardust/prototypes/index-proposed.html" }
+  ]
+}

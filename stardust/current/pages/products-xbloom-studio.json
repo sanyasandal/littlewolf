@@ -1,0 +1,1282 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-09T09:42:30.847Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "products-xbloom-studio",
+  "url": "https://littlewolf.coffee/products/xbloom-studio",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-09T09:42:30.847Z",
+  "finalUrl": "https://littlewolf.coffee/products/xbloom-studio",
+  "title": "xbloom Studio – Little Wolf Coffee",
+  "description": "With this amazing brewer you not only get incredibly precise brewing of cups of coffee but it also includes a built in grinder. That's right, you get everything you need for delicious coffee all in one machine and the best part is you can go from bean to coffee in just the push of a button. Whether you use the included",
+  "og": {
+    "title": "xbloom Studio",
+    "description": "With this amazing brewer you not only get incredibly precise brewing of cups of coffee but it also includes a built in grinder. That's right, you get everything you need for delicious coffee all in one machine and the best part is you can go from bean to coffee in just the push of a button. Whether you use the included",
+    "image": "http://littlewolf.coffee/cdn/shop/files/05_fc124928-e220-44d9-a834-58baae6041d2.jpg?v=1732646180",
+    "type": "product"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "xbloom Studio"
+    },
+    {
+      "tag": "h2",
+      "text": "$599.00"
+    },
+    {
+      "tag": "h3",
+      "text": "Farm Info"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h3",
+      "text": "Shipping and Fulfilment"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h2",
+      "text": "You may also like"
+    },
+    {
+      "tag": "h1",
+      "text": "Let's Talk!"
+    },
+    {
+      "tag": "h1",
+      "text": "Connect with us"
+    },
+    {
+      "tag": "h1",
+      "text": "Sign up to our mailing list"
+    }
+  ],
+  "body": [
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Sign in",
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "With this amazing brewer you not only get incredibly precise brewing of cups of coffee but it also includes a built in grinder. That's right, you get everything you need for delicious coffee all in one machine and the best part is you can go from bean to coffee in just the push of a button. Whether you use the included brewing cups (compostable and contain beans) or your own favorite pour over brewer (such as a Kalita Wave, Orea etc) you can be ensured of a consistently delicious cup every time thanks to their brew head which mimics a manual pour of water.",
+    "Read more about how it all works here - Explore more",
+    "Wholesale Inquiry",
+    "Contact Us"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Sign in",
+      "href": "/a/account/login"
+    },
+    {
+      "label": "0",
+      "href": "/cart"
+    },
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Unavailable",
+      "href": null
+    },
+    {
+      "label": "Explore more",
+      "href": "/pages/xbloom-studio"
+    },
+    {
+      "label": "From $17.00 Companion Blend Little Wolf Coffee",
+      "href": "/products/companion-blend-subscription?pr_prod_strat=e5_desc&pr_rec_id=242f409aa&pr_rec_pid=7161503875249&pr_ref_pid=8181047754929&pr_request_id=1a7fedf4-1970-47fd-a940-aefe49eb2dbf-1796809345&pr_seq=uniform"
+    },
+    {
+      "label": "From $19.50 Roaster's Choice - Ethiopia Little Wolf Coffee",
+      "href": "/products/roasters-choice-ethiopia?pr_prod_strat=e5_desc&pr_rec_id=242f409aa&pr_rec_pid=7576401936561&pr_ref_pid=8181047754929&pr_request_id=1a7fedf4-1970-47fd-a940-aefe49eb2dbf-1796809345&pr_seq=uniform"
+    },
+    {
+      "label": "From $19.50 Roaster's Choice - Variety Little Wolf Coffee --5%",
+      "href": "/products/roasters-choice-variety?pr_prod_strat=e5_desc&pr_rec_id=242f409aa&pr_rec_pid=7386403799217&pr_ref_pid=8181047754929&pr_request_id=1a7fedf4-1970-47fd-a940-aefe49eb2dbf-1796809345&pr_seq=uniform"
+    },
+    {
+      "label": "From $23.00 Roaster's Choice Subscription - Exclusive Little Wolf Coffee",
+      "href": "/products/roasters-choice-exclusive?pr_prod_strat=e5_desc&pr_rec_id=242f409aa&pr_rec_pid=7386433093809&pr_ref_pid=8181047754929&pr_request_id=1a7fedf4-1970-47fd-a940-aefe49eb2dbf-1796809345&pr_seq=uniform"
+    },
+    {
+      "label": "Wholesale Inquiry",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/pages/contact"
+    },
+    {
+      "label": "Little Wolf Coffee",
+      "href": "/"
+    },
+    {
+      "label": "Powered by Shopify",
+      "href": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+    }
+  ],
+  "links": [
+    "https://littlewolf.coffee/products/xbloom-studio#MainContent",
+    "https://littlewolf.coffee/collections/coffee",
+    "https://littlewolf.coffee/pages/merch",
+    "https://littlewolf.coffee/pages/subscriptions-1",
+    "https://littlewolf.coffee/pages/faq",
+    "https://littlewolf.coffee/pages/wholesale",
+    "https://littlewolf.coffee/pages/careers",
+    "https://littlewolf.coffee/pages/cafe",
+    "https://littlewolf.coffee/pages/about-us",
+    "https://littlewolf.coffee/a/account/login",
+    "https://www.facebook.com/LittleWolfCoffee/",
+    "https://www.twitter.com/lilwolfcoffee",
+    "https://instagram.com/lilwolfcoffee",
+    "https://apps.apple.com/us/app/id1287514760",
+    "https://littlewolf.coffee/search",
+    "https://littlewolf.coffee/cart",
+    "https://littlewolf.coffee/",
+    "https://littlewolf.coffee/products/xbloom-studio#",
+    "https://littlewolf.coffee/cdn/shop/files/05_fc124928-e220-44d9-a834-58baae6041d2_1024x1024.jpg?v=1732646180",
+    "https://littlewolf.coffee/cdn/shop/files/01_1024x1024.jpg?v=1732646180",
+    "https://littlewolf.coffee/cdn/shop/files/02_1024x1024.jpg?v=1732646180",
+    "https://littlewolf.coffee/cdn/shop/files/Midnight_Black-update-1_1024x1024.png?v=1732646180",
+    "https://littlewolf.coffee/cdn/shop/files/03_1317ffe1-c1ce-4e24-8a17-504cedea7f40_1024x1024.jpg?v=1732646180",
+    "https://littlewolf.coffee/cdn/shop/files/Midnight_Black_-_udate_-08_1024x1024.png?v=1732646180",
+    "https://littlewolf.coffee/cdn/shop/files/06_e871b6ef-c253-48a9-9bbf-06775182aced_1024x1024.jpg?v=1732646180",
+    "https://littlewolf.coffee/cdn/shop/files/Studio_inside_4d2a68c7-23ed-4e05-9552-5870a1542ee4_1024x1024.png?v=1732646181",
+    "https://littlewolf.coffee/cdn/shop/files/Group_34425_d9f7d94a-96ca-4931-87a9-6431f5f98804_1024x1024.png?v=1732646182",
+    "https://littlewolf.coffee/cdn/shop/files/Group_34421_1024x1024.png?v=1732646180",
+    "https://littlewolf.coffee/cdn/shop/files/Group_34422_1024x1024.png?v=1732646181",
+    "https://littlewolf.coffee/cdn/shop/files/Group_34424_1024x1024.png?v=1732646182",
+    "https://littlewolf.coffee/cdn/shop/files/Group_34423_30ec8adf-ec8c-4c61-b169-2b29420ca46b_1024x1024.png?v=1732646182",
+    "https://littlewolf.coffee/cdn/shop/files/Group_34427_0eb0be2b-eda5-4339-8020-a3b0c13a9a8a_1024x1024.png?v=1732646181",
+    "https://littlewolf.coffee/cdn/shop/files/Group_34426_1024x1024.png?v=1732646182",
+    "https://littlewolf.coffee/cdn/shop/files/Studio_inside_1024x1024.png?v=1732646181",
+    "https://littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_9be7665a-2b28-47c0-b3ba-26ed5e1bfa6e_1024x1024.png?v=1753110944",
+    "https://littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_9e62b6b4-cce4-4560-8e7f-3977dfa5baad_1024x1024.png?v=1753110944",
+    "https://littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_1024x1024.png?v=1753110944",
+    "https://littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_1024x1024.png?v=1753110944",
+    "https://littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_0d87f128-538e-400e-87e9-0f539129c7c3_1024x1024.png?v=1753110944",
+    "https://littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_aa11f32d-252e-422a-9267-588cb2b6805c_1024x1024.png?v=1753110944",
+    "https://littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_e011c8ae-c6e4-4a65-97c2-4a637fe1846a_1024x1024.png?v=1753110944",
+    "https://littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_8b66d292-6af4-478c-8f31-656b33fd2450_1024x1024.png?v=1753110944",
+    "https://littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_0264e573-5c34-4fcf-83f8-482edfed8a00_1024x1024.png?v=1753110945",
+    "https://littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_e59fba0b-c340-4b27-91d4-92cb63ae095e_1024x1024.png?v=1753110944",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34597304_19802b80-b402-40a3-b2a5-669780c32b1b_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34597304_c243ba5c-a7e7-48f2-a0e6-7f2c526f9025_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34597297_744edeca-41b9-43ec-a0d5-d7ac662c8f39_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34597297_49a4a9db-a4e0-4df1-bb31-aa529734fe24_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34597304_e9e67b8c-047e-4749-af64-688446fd12de_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34597297_f9b7e0e5-af75-461f-87a6-deddf96654bd_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34597304_5a5f169a-5699-4246-ae9f-df7f4656adc9_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34597297_d9a458d6-e55c-4468-9c6b-46f2995f60cc_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/sg_glod_2_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/sg_glod_2_1dbdeb4d-e415-4d4b-9b9c-b1f1c2dfa262_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/sg_glod_2_18716ba3-e39e-4747-8dd8-400fe1c8b08f_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/sg_glod_2_3a93e22e-02a2-4dd7-baac-f0655912b112_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34598242_cda1b015-a6c4-465d-bca6-62e5acfcc522_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34598242_7cabca00-afb8-486a-ac90-9ee167fed59c_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34598242_fd74a96d-d2fd-4ce3-a6e3-8e39e2dab569_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34598242_52858638-1286-41b6-b58b-c290eb3b494a_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34598249_18fff8c6-62bb-423d-b070-7d4c1f20bda5_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34598249_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34598249_d0b6641b-6c96-4b7d-9aa7-8aa330315e59_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34598249_9cf9af0c-1b00-4f95-ac19-4bd68e60f058_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/sg_glod_2_9d5ea479-2e5c-4804-8af9-302da438ef46_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34597304_ae29cd86-a7f9-47b2-8369-3fc52b3687a3_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34597297_37a928d1-330b-455b-9f9e-bd77810e7637_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34598249_240c61af-b566-492b-be7b-8e2f2e9f49bf_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/cdn/shop/files/Frame_34598242_1024x1024.png?v=1774422962",
+    "https://littlewolf.coffee/products/xbloom-studio",
+    "https://littlewolf.coffee/pages/xbloom-studio",
+    "https://littlewolf.coffee/products/companion-blend-subscription?pr_prod_strat=e5_desc&pr_rec_id=242f409aa&pr_rec_pid=7161503875249&pr_ref_pid=8181047754929&pr_request_id=1a7fedf4-1970-47fd-a940-aefe49eb2dbf-1796809345&pr_seq=uniform",
+    "https://littlewolf.coffee/products/roasters-choice-ethiopia?pr_prod_strat=e5_desc&pr_rec_id=242f409aa&pr_rec_pid=7576401936561&pr_ref_pid=8181047754929&pr_request_id=1a7fedf4-1970-47fd-a940-aefe49eb2dbf-1796809345&pr_seq=uniform",
+    "https://littlewolf.coffee/products/roasters-choice-variety?pr_prod_strat=e5_desc&pr_rec_id=242f409aa&pr_rec_pid=7386403799217&pr_ref_pid=8181047754929&pr_request_id=1a7fedf4-1970-47fd-a940-aefe49eb2dbf-1796809345&pr_seq=uniform",
+    "https://littlewolf.coffee/products/roasters-choice-exclusive?pr_prod_strat=e5_desc&pr_rec_id=242f409aa&pr_rec_pid=7386433093809&pr_ref_pid=8181047754929&pr_request_id=1a7fedf4-1970-47fd-a940-aefe49eb2dbf-1796809345&pr_seq=uniform",
+    "https://littlewolf.coffee/pages/contact",
+    "https://www.shopify.com/?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/05_fc124928-e220-44d9-a834-58baae6041d2_720x720.jpg?v=1732646180",
+        "alt": "xbloom Studio",
+        "w": 720,
+        "h": 720
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/05_fc124928-e220-44d9-a834-58baae6041d2_360x360.jpg?v=1732646180",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/01_360x360.jpg?v=1732646180",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/02_360x360.jpg?v=1732646180",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Midnight_Black-update-1_360x360.png?v=1732646180",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/03_1317ffe1-c1ce-4e24-8a17-504cedea7f40_360x360.jpg?v=1732646180",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Midnight_Black_-_udate_-08_360x360.png?v=1732646180",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/06_e871b6ef-c253-48a9-9bbf-06775182aced_360x360.jpg?v=1732646180",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Studio_inside_4d2a68c7-23ed-4e05-9552-5870a1542ee4_360x360.png?v=1732646181",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 230
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Group_34425_d9f7d94a-96ca-4931-87a9-6431f5f98804_360x360.png?v=1732646182",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Group_34421_360x360.png?v=1732646180",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Group_34422_360x360.png?v=1732646181",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Group_34424_360x360.png?v=1732646182",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Group_34423_30ec8adf-ec8c-4c61-b169-2b29420ca46b_360x360.png?v=1732646182",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Group_34427_0eb0be2b-eda5-4339-8020-a3b0c13a9a8a_360x360.png?v=1732646181",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Group_34426_360x360.png?v=1732646182",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Studio_inside_360x360.png?v=1732646181",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 230
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_9be7665a-2b28-47c0-b3ba-26ed5e1bfa6e_360x360.png?v=1753110944",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_9e62b6b4-cce4-4560-8e7f-3977dfa5baad_360x360.png?v=1753110944",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_360x360.png?v=1753110944",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_360x360.png?v=1753110944",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_0d87f128-538e-400e-87e9-0f539129c7c3_360x360.png?v=1753110944",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_aa11f32d-252e-422a-9267-588cb2b6805c_360x360.png?v=1753110944",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_e011c8ae-c6e4-4a65-97c2-4a637fe1846a_360x360.png?v=1753110944",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_8b66d292-6af4-478c-8f31-656b33fd2450_360x360.png?v=1753110944",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_0264e573-5c34-4fcf-83f8-482edfed8a00_360x360.png?v=1753110945",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_e59fba0b-c340-4b27-91d4-92cb63ae095e_360x360.png?v=1753110944",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34597304_19802b80-b402-40a3-b2a5-669780c32b1b_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34597304_c243ba5c-a7e7-48f2-a0e6-7f2c526f9025_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34597297_744edeca-41b9-43ec-a0d5-d7ac662c8f39_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34597297_49a4a9db-a4e0-4df1-bb31-aa529734fe24_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34597304_e9e67b8c-047e-4749-af64-688446fd12de_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34597297_f9b7e0e5-af75-461f-87a6-deddf96654bd_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34597304_5a5f169a-5699-4246-ae9f-df7f4656adc9_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34597297_d9a458d6-e55c-4468-9c6b-46f2995f60cc_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/sg_glod_2_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/sg_glod_2_1dbdeb4d-e415-4d4b-9b9c-b1f1c2dfa262_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/sg_glod_2_18716ba3-e39e-4747-8dd8-400fe1c8b08f_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/sg_glod_2_3a93e22e-02a2-4dd7-baac-f0655912b112_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34598242_cda1b015-a6c4-465d-bca6-62e5acfcc522_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34598242_7cabca00-afb8-486a-ac90-9ee167fed59c_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34598242_fd74a96d-d2fd-4ce3-a6e3-8e39e2dab569_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34598242_52858638-1286-41b6-b58b-c290eb3b494a_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34598249_18fff8c6-62bb-423d-b070-7d4c1f20bda5_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34598249_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34598249_d0b6641b-6c96-4b7d-9aa7-8aa330315e59_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34598249_9cf9af0c-1b00-4f95-ac19-4bd68e60f058_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/sg_glod_2_9d5ea479-2e5c-4804-8af9-302da438ef46_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34597304_ae29cd86-a7f9-47b2-8369-3fc52b3687a3_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34597297_37a928d1-330b-455b-9f9e-bd77810e7637_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34598249_240c61af-b566-492b-be7b-8e2f2e9f49bf_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Frame_34598242_360x360.png?v=1774422962",
+        "alt": "xbloom Studio",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/LW_CompanionNew_1512x.png?v=1669212797",
+        "alt": "Companion Blend",
+        "w": 1066,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_1512x.gif",
+        "alt": "",
+        "w": 1440,
+        "h": 1440
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/LW_Variety_1512x.png?v=1669654083",
+        "alt": "Roaster's Choice - Variety",
+        "w": 1066,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/LW_Exclusive_1512x.png?v=1669654048",
+        "alt": "Roaster's Choice Subscription - Exclusive",
+        "w": 1066,
+        "h": 1476
+      }
+    ],
+    "allImgCount": 108,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 9,
+    "mainTextLen": 120055,
+    "realImageCount": 58,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "ro.boldapps.net",
+        "path": "/api_public/checkout_processing",
+        "query": [
+          "_",
+          "shop_url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ro.boldapps.net/api_public/checkout_processing",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/xbloom-studio.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 4666,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/products/xbloom-studio.js",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/api/collect",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/api/collect",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/recommendations/products",
+        "query": [
+          "limit",
+          "product_id",
+          "section_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 1231,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/recommendations/products",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/metrics",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 4,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/logs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 1,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/logs",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/monorail/unstable/produce_batch",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 7,
+        "example": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "chimpstatic.com",
+        "path": "/pixel/v1/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/xml",
+        "status": 201,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://chimpstatic.com/pixel/v1/track",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.skio.com",
+        "path": "/storefront-http/get-skio-info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 16,
+        "hits": 1,
+        "example": "https://api.skio.com/storefront-http/get-skio-info",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn.shopify.com",
+        "count": 22
+      },
+      {
+        "host": "mcjs.prd.a.intuit.com",
+        "count": 10
+      },
+      {
+        "host": "static.klaviyo.com",
+        "count": 8
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 3
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "code.jquery.com",
+        "count": 1
+      },
+      {
+        "host": "ro.boldapps.net",
+        "count": 1
+      },
+      {
+        "host": "cdn.skio.com",
+        "count": 1
+      },
+      {
+        "host": "shop.app",
+        "count": 1
+      },
+      {
+        "host": "chimpstatic.com",
+        "count": 1
+      },
+      {
+        "host": "formbuilder.hulkapps.com",
+        "count": 1
+      },
+      {
+        "host": "shopify.covet.pics",
+        "count": 1
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      },
+      {
+        "host": "www.powr.io",
+        "count": 1
+      },
+      {
+        "host": "deliverytimer.herokuapp.com",
+        "count": 1
+      },
+      {
+        "host": "pc-quiz.s3.us-east-2.amazonaws.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "apple-pay-shop-capabilities",
+        "type": "application/json",
+        "bytes": 525,
+        "topLevelKeys": [
+          "shopId",
+          "countryCode",
+          "currencyCode",
+          "merchantCapabilities",
+          "merchantId",
+          "merchantName",
+          "requiredBillingContactFields",
+          "requiredShippingContactFields",
+          "shippingType",
+          "supportedNetworks",
+          "total",
+          "shopifyPaymentsEnabled"
+        ]
+      },
+      {
+        "id": "shopify-features",
+        "type": "application/json",
+        "bytes": 179,
+        "topLevelKeys": [
+          "accessToken",
+          "betas",
+          "domain",
+          "predictiveSearch",
+          "shopId",
+          "locale"
+        ]
+      },
+      {
+        "id": "shop-js-analytics",
+        "type": "application/json",
+        "bytes": 22,
+        "topLevelKeys": [
+          "pageType"
+        ]
+      },
+      {
+        "id": "ProductJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 50993,
+        "topLevelKeys": [
+          "id",
+          "title",
+          "handle",
+          "description",
+          "published_at",
+          "created_at",
+          "vendor",
+          "type",
+          "tags",
+          "price",
+          "price_min",
+          "price_max"
+        ]
+      },
+      {
+        "id": "ModelJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 18,
+        "topLevelKeys": []
+      }
+    ],
+    "globalState": [
+      "Shopify"
+    ],
+    "frameworkHints": [
+      "shopify"
+    ],
+    "forms": [
+      {
+        "action": "https://littlewolf.coffee/cart/add",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 11,
+        "fieldNames": [
+          "color",
+          "region",
+          "id"
+        ],
+        "search": false
+      },
+      {
+        "action": "https://littlewolf.coffee/contact",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "contact[email]"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 4,
+      "thirdPartyEndpoints": 5,
+      "thirdPartyScriptHosts": 17,
+      "inlineDataBlobs": 5,
+      "forms": 2,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/products-xbloom-studio.png",
+  "renderedHtml": "pages/products-xbloom-studio.html",
+  "type": "program",
+  "template": "product",
+  "slots": {
+    "product-title": "xbloom Studio",
+    "price": "$599.00",
+    "compare-at-price": null,
+    "variant-options": [
+      {
+        "name": "color",
+        "value": "Midnight Black"
+      },
+      {
+        "name": "color",
+        "value": "Sage Green - Gold Knob"
+      },
+      {
+        "name": "color",
+        "value": "Twilight"
+      },
+      {
+        "name": "color",
+        "value": "Sage Green - Green Knob"
+      },
+      {
+        "name": "color",
+        "value": "Moonlight White"
+      },
+      {
+        "name": "region",
+        "value": "USA 110V-130V"
+      },
+      {
+        "name": "region",
+        "value": "Canada 110V-130V"
+      },
+      {
+        "name": "region",
+        "value": "EU 220V-240V"
+      },
+      {
+        "name": "region",
+        "value": "UK 220V-240V"
+      },
+      {
+        "name": "region",
+        "value": "AU 220V-240V"
+      }
+    ],
+    "variants": [
+      {
+        "id": "\n                    Midnight Black / USA 110V-130V - SoldOut\n                  ",
+        "label": "Midnight Black / USA 110V-130V - SoldOut"
+      },
+      {
+        "id": "\n                    Midnight Black / Canada 110V-130V - SoldOut\n                  ",
+        "label": "Midnight Black / Canada 110V-130V - SoldOut"
+      },
+      {
+        "id": "\n                    Midnight Black / EU 220V-240V - SoldOut\n                  ",
+        "label": "Midnight Black / EU 220V-240V - SoldOut"
+      },
+      {
+        "id": "\n                    Midnight Black / UK 220V-240V - SoldOut\n                  ",
+        "label": "Midnight Black / UK 220V-240V - SoldOut"
+      },
+      {
+        "id": "\n                    Midnight Black / AU 220V-240V - SoldOut\n                  ",
+        "label": "Midnight Black / AU 220V-240V - SoldOut"
+      },
+      {
+        "id": "\n                    Sage Green - Gold Knob / USA 110V-130V - SoldOut\n                  ",
+        "label": "Sage Green - Gold Knob / USA 110V-130V - SoldOut"
+      },
+      {
+        "id": "\n                    Sage Green - Gold Knob / Canada 110V-130V - SoldOut\n                  ",
+        "label": "Sage Green - Gold Knob / Canada 110V-130V - SoldOut"
+      },
+      {
+        "id": "\n                    Sage Green - Gold Knob / EU 220V-240V - SoldOut\n                  ",
+        "label": "Sage Green - Gold Knob / EU 220V-240V - SoldOut"
+      },
+      {
+        "id": "\n                    Sage Green - Gold Knob / UK 220V-240V - SoldOut\n                  ",
+        "label": "Sage Green - Gold Knob / UK 220V-240V - SoldOut"
+      },
+      {
+        "id": "\n                    Sage Green - Gold Knob / AU 220V-240V - SoldOut\n                  ",
+        "label": "Sage Green - Gold Knob / AU 220V-240V - SoldOut"
+      },
+      {
+        "id": "\n                    Twilight / USA 110V-130V - SoldOut\n                  ",
+        "label": "Twilight / USA 110V-130V - SoldOut"
+      },
+      {
+        "id": "\n                    Twilight / Canada 110V-130V - SoldOut\n                  ",
+        "label": "Twilight / Canada 110V-130V - SoldOut"
+      },
+      {
+        "id": "\n                    Twilight / EU 220V-240V - SoldOut\n                  ",
+        "label": "Twilight / EU 220V-240V - SoldOut"
+      },
+      {
+        "id": "\n                    Twilight / UK 220V-240V - SoldOut\n                  ",
+        "label": "Twilight / UK 220V-240V - SoldOut"
+      },
+      {
+        "id": "\n                    Twilight / AU 220V-240V - SoldOut\n                  ",
+        "label": "Twilight / AU 220V-240V - SoldOut"
+      },
+      {
+        "id": "\n                    Sage Green - Green Knob / USA 110V-130V - SoldOut\n                  ",
+        "label": "Sage Green - Green Knob / USA 110V-130V - SoldOut"
+      },
+      {
+        "id": "\n                    Sage Green - Green Knob / Canada 110V-130V - SoldOut\n                  ",
+        "label": "Sage Green - Green Knob / Canada 110V-130V - SoldOut"
+      },
+      {
+        "id": "\n                    Sage Green - Green Knob / EU 220V-240V - SoldOut\n                  ",
+        "label": "Sage Green - Green Knob / EU 220V-240V - SoldOut"
+      },
+      {
+        "id": "\n                    Sage Green - Green Knob / UK 220V-240V - SoldOut\n                  ",
+        "label": "Sage Green - Green Knob / UK 220V-240V - SoldOut"
+      },
+      {
+        "id": "\n                    Sage Green - Green Knob / AU 220V-240V - SoldOut\n                  ",
+        "label": "Sage Green - Green Knob / AU 220V-240V - SoldOut"
+      },
+      {
+        "id": "\n                    Moonlight White / USA 110V-130V - SoldOut\n                  ",
+        "label": "Moonlight White / USA 110V-130V - SoldOut"
+      },
+      {
+        "id": "\n                    Moonlight White / Canada 110V-130V - SoldOut\n                  ",
+        "label": "Moonlight White / Canada 110V-130V - SoldOut"
+      },
+      {
+        "id": "\n                    Moonlight White / EU 220V-240V - SoldOut\n                  ",
+        "label": "Moonlight White / EU 220V-240V - SoldOut"
+      },
+      {
+        "id": "\n                    Moonlight White / UK 220V-240V - SoldOut\n                  ",
+        "label": "Moonlight White / UK 220V-240V - SoldOut"
+      },
+      {
+        "id": "\n                    Moonlight White / AU 220V-240V - SoldOut\n                  ",
+        "label": "Moonlight White / AU 220V-240V - SoldOut"
+      }
+    ],
+    "selling-plan": {
+      "vendor": "skio",
+      "present": true
+    },
+    "add-to-cart": {
+      "label": "Unavailable",
+      "action": "/cart/add"
+    },
+    "delivery-countdown": false,
+    "description": {
+      "headings": [],
+      "paragraphs": [
+        "With this amazing brewer you not only get incredibly precise brewing of cups of coffee but it also includes a built in grinder. That's right, you get everything you need for delicious coffee all in one machine and the best part is you can go from bean to coffee in just the push of a button. Whether you use the included brewing cups (compostable and contain beans) or your own favorite pour over brewer (such as a Kalita Wave, Orea etc) you can be ensured of a consistently delicious cup every time thanks to their brew head which mimics a manual pour of water.",
+        "Read more about how it all works here - Explore more"
+      ],
+      "images": [],
+      "links": [
+        {
+          "label": "Explore more",
+          "href": "/pages/xbloom-studio"
+        }
+      ]
+    },
+    "accordions": [
+      {
+        "title": "Farm Info",
+        "body": ""
+      },
+      {
+        "title": "Shipping and Fulfilment",
+        "body": ""
+      }
+    ],
+    "gallery": [
+      "//littlewolf.coffee/cdn/shop/files/01_1024x1024.jpg?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/05_fc124928-e220-44d9-a834-58baae6041d2_1024x1024.jpg?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/02_1024x1024.jpg?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/Midnight_Black-update-1_1024x1024.png?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/03_1317ffe1-c1ce-4e24-8a17-504cedea7f40_1024x1024.jpg?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/Midnight_Black_-_udate_-08_1024x1024.png?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/06_e871b6ef-c253-48a9-9bbf-06775182aced_1024x1024.jpg?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/Studio_inside_4d2a68c7-23ed-4e05-9552-5870a1542ee4_1024x1024.png?v=1732646181",
+      "//littlewolf.coffee/cdn/shop/files/Group_34425_d9f7d94a-96ca-4931-87a9-6431f5f98804_1024x1024.png?v=1732646182",
+      "//littlewolf.coffee/cdn/shop/files/Group_34421_1024x1024.png?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/Group_34422_1024x1024.png?v=1732646181",
+      "//littlewolf.coffee/cdn/shop/files/Group_34424_1024x1024.png?v=1732646182",
+      "//littlewolf.coffee/cdn/shop/files/Group_34423_30ec8adf-ec8c-4c61-b169-2b29420ca46b_1024x1024.png?v=1732646182",
+      "//littlewolf.coffee/cdn/shop/files/Group_34427_0eb0be2b-eda5-4339-8020-a3b0c13a9a8a_1024x1024.png?v=1732646181",
+      "//littlewolf.coffee/cdn/shop/files/Group_34426_1024x1024.png?v=1732646182",
+      "//littlewolf.coffee/cdn/shop/files/Studio_inside_1024x1024.png?v=1732646181",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_9be7665a-2b28-47c0-b3ba-26ed5e1bfa6e_1024x1024.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_9e62b6b4-cce4-4560-8e7f-3977dfa5baad_1024x1024.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_1024x1024.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_1024x1024.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_0d87f128-538e-400e-87e9-0f539129c7c3_1024x1024.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_aa11f32d-252e-422a-9267-588cb2b6805c_1024x1024.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_e011c8ae-c6e4-4a65-97c2-4a637fe1846a_1024x1024.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_8b66d292-6af4-478c-8f31-656b33fd2450_1024x1024.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_0264e573-5c34-4fcf-83f8-482edfed8a00_1024x1024.png?v=1753110945",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_e59fba0b-c340-4b27-91d4-92cb63ae095e_1024x1024.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597304_19802b80-b402-40a3-b2a5-669780c32b1b_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597304_c243ba5c-a7e7-48f2-a0e6-7f2c526f9025_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597297_744edeca-41b9-43ec-a0d5-d7ac662c8f39_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597297_49a4a9db-a4e0-4df1-bb31-aa529734fe24_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597304_e9e67b8c-047e-4749-af64-688446fd12de_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597297_f9b7e0e5-af75-461f-87a6-deddf96654bd_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597304_5a5f169a-5699-4246-ae9f-df7f4656adc9_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597297_d9a458d6-e55c-4468-9c6b-46f2995f60cc_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/sg_glod_2_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/sg_glod_2_1dbdeb4d-e415-4d4b-9b9c-b1f1c2dfa262_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/sg_glod_2_18716ba3-e39e-4747-8dd8-400fe1c8b08f_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/sg_glod_2_3a93e22e-02a2-4dd7-baac-f0655912b112_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598242_cda1b015-a6c4-465d-bca6-62e5acfcc522_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598242_7cabca00-afb8-486a-ac90-9ee167fed59c_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598242_fd74a96d-d2fd-4ce3-a6e3-8e39e2dab569_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598242_52858638-1286-41b6-b58b-c290eb3b494a_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598249_18fff8c6-62bb-423d-b070-7d4c1f20bda5_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598249_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598249_d0b6641b-6c96-4b7d-9aa7-8aa330315e59_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598249_9cf9af0c-1b00-4f95-ac19-4bd68e60f058_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/sg_glod_2_9d5ea479-2e5c-4804-8af9-302da438ef46_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597304_ae29cd86-a7f9-47b2-8369-3fc52b3687a3_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597297_37a928d1-330b-455b-9f9e-bd77810e7637_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598249_240c61af-b566-492b-be7b-8e2f2e9f49bf_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598242_1024x1024.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/05_fc124928-e220-44d9-a834-58baae6041d2_240x240.jpg?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/01_240x240.jpg?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/02_240x240.jpg?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/Midnight_Black-update-1_240x240.png?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/03_1317ffe1-c1ce-4e24-8a17-504cedea7f40_240x240.jpg?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/Midnight_Black_-_udate_-08_240x240.png?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/06_e871b6ef-c253-48a9-9bbf-06775182aced_240x240.jpg?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/Studio_inside_4d2a68c7-23ed-4e05-9552-5870a1542ee4_240x240.png?v=1732646181",
+      "//littlewolf.coffee/cdn/shop/files/Group_34425_d9f7d94a-96ca-4931-87a9-6431f5f98804_240x240.png?v=1732646182",
+      "//littlewolf.coffee/cdn/shop/files/Group_34421_240x240.png?v=1732646180",
+      "//littlewolf.coffee/cdn/shop/files/Group_34422_240x240.png?v=1732646181",
+      "//littlewolf.coffee/cdn/shop/files/Group_34424_240x240.png?v=1732646182",
+      "//littlewolf.coffee/cdn/shop/files/Group_34423_30ec8adf-ec8c-4c61-b169-2b29420ca46b_240x240.png?v=1732646182",
+      "//littlewolf.coffee/cdn/shop/files/Group_34427_0eb0be2b-eda5-4339-8020-a3b0c13a9a8a_240x240.png?v=1732646181",
+      "//littlewolf.coffee/cdn/shop/files/Group_34426_240x240.png?v=1732646182",
+      "//littlewolf.coffee/cdn/shop/files/Studio_inside_240x240.png?v=1732646181",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_9be7665a-2b28-47c0-b3ba-26ed5e1bfa6e_240x240.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_9e62b6b4-cce4-4560-8e7f-3977dfa5baad_240x240.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_240x240.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_240x240.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_0d87f128-538e-400e-87e9-0f539129c7c3_240x240.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_aa11f32d-252e-422a-9267-588cb2b6805c_240x240.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_e011c8ae-c6e4-4a65-97c2-4a637fe1846a_240x240.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_8b66d292-6af4-478c-8f31-656b33fd2450_240x240.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Midnight_Black_0264e573-5c34-4fcf-83f8-482edfed8a00_240x240.png?v=1753110945",
+      "//littlewolf.coffee/cdn/shop/files/Studio_-_Moonlight_White_e59fba0b-c340-4b27-91d4-92cb63ae095e_240x240.png?v=1753110944",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597304_19802b80-b402-40a3-b2a5-669780c32b1b_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597304_c243ba5c-a7e7-48f2-a0e6-7f2c526f9025_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597297_744edeca-41b9-43ec-a0d5-d7ac662c8f39_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597297_49a4a9db-a4e0-4df1-bb31-aa529734fe24_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597304_e9e67b8c-047e-4749-af64-688446fd12de_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597297_f9b7e0e5-af75-461f-87a6-deddf96654bd_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597304_5a5f169a-5699-4246-ae9f-df7f4656adc9_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597297_d9a458d6-e55c-4468-9c6b-46f2995f60cc_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/sg_glod_2_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/sg_glod_2_1dbdeb4d-e415-4d4b-9b9c-b1f1c2dfa262_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/sg_glod_2_18716ba3-e39e-4747-8dd8-400fe1c8b08f_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/sg_glod_2_3a93e22e-02a2-4dd7-baac-f0655912b112_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598242_cda1b015-a6c4-465d-bca6-62e5acfcc522_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598242_7cabca00-afb8-486a-ac90-9ee167fed59c_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598242_fd74a96d-d2fd-4ce3-a6e3-8e39e2dab569_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598242_52858638-1286-41b6-b58b-c290eb3b494a_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598249_18fff8c6-62bb-423d-b070-7d4c1f20bda5_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598249_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598249_d0b6641b-6c96-4b7d-9aa7-8aa330315e59_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598249_9cf9af0c-1b00-4f95-ac19-4bd68e60f058_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/sg_glod_2_9d5ea479-2e5c-4804-8af9-302da438ef46_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597304_ae29cd86-a7f9-47b2-8369-3fc52b3687a3_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34597297_37a928d1-330b-455b-9f9e-bd77810e7637_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598249_240c61af-b566-492b-be7b-8e2f2e9f49bf_240x240.png?v=1774422962",
+      "//littlewolf.coffee/cdn/shop/files/Frame_34598242_240x240.png?v=1774422962"
+    ],
+    "recommendations": [
+      {
+        "title": "Companion Blend",
+        "price": "From $17.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/companion-blend-subscription?pr_prod_strat=e5_desc&pr_rec_id=242f409aa&pr_rec_pid=7161503875249&pr_ref_pid=8181047754929&pr_request_id=1a7fedf4-1970-47fd-a940-aefe49eb2dbf-1796809345&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/LW_CompanionNew_590x590.png?v=1669212797"
+      },
+      {
+        "title": "Roaster's Choice - Ethiopia",
+        "price": "From $19.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/roasters-choice-ethiopia?pr_prod_strat=e5_desc&pr_rec_id=242f409aa&pr_rec_pid=7576401936561&pr_ref_pid=8181047754929&pr_request_id=1a7fedf4-1970-47fd-a940-aefe49eb2dbf-1796809345&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_590x590.gif"
+      },
+      {
+        "title": "Roaster's Choice - Variety",
+        "price": "From $19.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": "--5%",
+        "href": "/products/roasters-choice-variety?pr_prod_strat=e5_desc&pr_rec_id=242f409aa&pr_rec_pid=7386403799217&pr_ref_pid=8181047754929&pr_request_id=1a7fedf4-1970-47fd-a940-aefe49eb2dbf-1796809345&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/LW_Variety_590x590.png?v=1669654083"
+      },
+      {
+        "title": "Roaster's Choice Subscription - Exclusive",
+        "price": "From $23.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/roasters-choice-exclusive?pr_prod_strat=e5_desc&pr_rec_id=242f409aa&pr_rec_pid=7386433093809&pr_ref_pid=8181047754929&pr_request_id=1a7fedf4-1970-47fd-a940-aefe49eb2dbf-1796809345&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/LW_Exclusive_590x590.png?v=1669654048"
+      }
+    ]
+  }
+}

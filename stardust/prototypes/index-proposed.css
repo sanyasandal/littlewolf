@@ -1,0 +1,424 @@
+/* Little Wolf — home archetype modules: slideshow, intro (rich text), featured rows, map.
+   Values lifted from first-page/capture (theme CSS + live measurements). */
+
+.layout {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Slideshow (Slick in the source: 3 slides, arrows, dots, autoplay 5 s, slide 1200 ms) */
+.slideshow {
+  position: relative;
+  height: 400px;
+  margin-top: 30px;
+  overflow: hidden;
+  background: var(--lw-canvas);
+}
+
+.slideshow .track {
+  display: flex;
+  height: 100%;
+  transition: transform 1200ms ease;
+}
+
+.slideshow .slide {
+  position: relative;
+  flex: 0 0 100%;
+  height: 100%;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: left;
+}
+
+.slideshow .slide > a,
+.slideshow .slide > div {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 80px;
+  text-decoration: none;
+}
+
+.slideshow .slide h2 {
+  margin: 0 0 20px;
+  font-family: var(--lw-font-heading);
+  font-size: 65px;
+  font-weight: 700;
+  line-height: 66px;
+  color: var(--lw-canvas);
+}
+
+.slideshow .slide .btn {
+  color: var(--lw-canvas);
+  border-color: var(--lw-canvas);
+}
+
+.slideshow .slide .btn:hover {
+  color: var(--lw-light-hover);
+  border-color: var(--lw-light-hover);
+}
+
+.slideshow .slide-1 { background-image: url('assets/media/hero-coffee-companions-1512x.jpg'); }
+.slideshow .slide-2 { background-image: url('assets/media/hero-shop-coffee-1512x.jpg'); }
+.slideshow .slide-3 { background-image: url('assets/media/hero-shop-merch-1512x.jpg'); }
+
+.slideshow .arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 0;
+  color: var(--lw-canvas);
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.slideshow .arrow .icon {
+  width: 40px;
+  height: 40px;
+}
+
+.slideshow .arrow.prev { left: 20px; }
+.slideshow .arrow.next { right: 20px; }
+
+.slideshow .dots {
+  position: absolute;
+  bottom: 30px;
+  z-index: 2;
+  width: 100%;
+  height: 25px;
+  text-align: center;
+  line-height: 0;
+}
+
+.slideshow .dots li {
+  display: inline-block;
+}
+
+.slideshow .dots button {
+  width: 28px;
+  height: 22px;
+  padding: 0 4px;
+  border: 0;
+  background: transparent;
+  font-size: 0;
+  color: var(--lw-canvas);
+  cursor: pointer;
+}
+
+.slideshow .dots .icon {
+  width: 20px;
+  height: 20px;
+  --icon: url('assets/icons/dot.svg');
+}
+
+.slideshow .dots [aria-selected='true'] .icon {
+  --icon: url('assets/icons/dot-active.svg');
+}
+
+/* Intro (rich text) */
+.rich-text {
+  margin: 0 30px;
+  padding: 30px;
+  background: var(--lw-canvas);
+}
+
+.rich-text .inner {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 30px 0;
+  text-align: center;
+}
+
+.rich-text .btn {
+  line-height: normal;
+}
+
+.rich-text p {
+  margin: 0 0 20px;
+  font-family: var(--lw-font-heading);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+/* Featured rows: illustration right (60%), title + circle button left */
+.featured-products {
+  margin: 0 30px;
+  background: var(--lw-canvas);
+}
+
+.featured-product {
+  position: relative;
+  display: block;
+  height: 600px;
+  margin-bottom: 30px;
+  padding: 30px;
+  text-decoration: none;
+  background: var(--lw-canvas);
+}
+
+.featured-product:last-child {
+  margin-bottom: 0;
+}
+
+.featured-product .image {
+  max-width: 1100px;
+  height: 100%;
+  margin: 0 auto;
+}
+
+.featured-product .picture {
+  width: 60%;
+  height: 100%;
+  margin-left: auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.featured-product .info {
+  position: absolute;
+  inset: 0 60px;
+}
+
+.featured-product .info .container {
+  display: flex;
+  max-width: 1100px;
+  height: 100%;
+  margin: 0 auto;
+}
+
+.featured-product .info .left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 60%;
+}
+
+.featured-product .info .cell {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.featured-product .title {
+  margin: 0;
+  font-family: var(--lw-font-heading);
+  font-size: 65px;
+  font-weight: 700;
+  line-height: 66px;
+}
+
+.featured-product .button {
+  height: 74px;
+  margin-top: 30px;
+}
+
+.featured-product:hover .btn.circle {
+  color: var(--lw-blue-hover);
+  border-color: var(--lw-blue-hover);
+}
+
+.featured-product.coffee .picture { background-image: url('assets/media/dive-wolf-660x660.png'); }
+.featured-product.subscribe .picture { background-image: url('assets/media/juggle-wolf-660x660.png'); }
+.featured-product.merch .picture { background-image: url('assets/media/hoodie-wolf-660x660.png'); }
+
+/* Map with the cafe card */
+.map {
+  position: relative;
+  display: flow-root;
+  margin: 30px 30px 0;
+  padding: 30px;
+  background: var(--lw-canvas);
+}
+
+.map .map-container {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: var(--lw-canvas);
+}
+
+.map .info {
+  position: relative;
+  z-index: 2;
+  float: left;
+  width: 100%;
+  max-width: 300px;
+  margin: 60px 30px;
+  padding: 30px;
+  background: var(--lw-card);
+}
+
+.map .info h2 {
+  font-family: var(--lw-font-heading);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 55px;
+  overflow-wrap: break-word;
+}
+
+.map .info p {
+  min-height: 16px;
+  font-family: var(--lw-font-address);
+  font-size: 15px;
+  line-height: 25px;
+}
+
+.map .info p:first-of-type {
+  margin-top: 10px;
+}
+
+.map .info p:last-of-type {
+  margin-bottom: 20px;
+}
+
+@media (width <= 960px) {
+  .rich-text p {
+    font-size: 18px;
+  }
+
+  .featured-product .info {
+    inset: 0 40px;
+  }
+
+  .featured-product .title {
+    font-size: 55px;
+  }
+
+  .map .map-container {
+    position: static;
+    width: 100%;
+    height: 300px;
+    margin: 0 0 15px;
+  }
+
+  .map .info {
+    float: none;
+    max-width: none;
+    margin: 0;
+    padding: 0 0 15px;
+    background: var(--lw-canvas);
+    text-align: center;
+  }
+
+  .map .info h2 {
+    font-size: 32px;
+    line-height: 44px;
+  }
+
+  .map .info p {
+    font-size: 22px;
+    line-height: 32px;
+  }
+}
+
+@media (width <= 620px) {
+  .slideshow {
+    height: 330px;
+    margin-top: 15px;
+    padding: 15px 0;
+  }
+
+  .slideshow .slide > a,
+  .slideshow .slide > div {
+    padding: 0 30px;
+  }
+
+  .slideshow .slide h2 {
+    font-size: 35px;
+    line-height: 40px;
+  }
+
+  .slideshow .slide-1 { background-image: url('assets/media/hero-coffee-companions-375x.jpg'); }
+  .slideshow .slide-2 { background-image: url('assets/media/hero-shop-coffee-375x.jpg'); }
+  .slideshow .slide-3 { background-image: url('assets/media/hero-shop-merch-375x.jpg'); }
+
+  .slideshow .arrow.prev { left: 0; }
+  .slideshow .arrow.next { right: 0; }
+
+  .slideshow .dots {
+    bottom: 25px;
+  }
+
+  .rich-text {
+    margin: 0 15px;
+    padding: 15px;
+  }
+
+  .rich-text p {
+    font-size: 16px;
+  }
+
+  .featured-products {
+    margin: 0 15px;
+  }
+
+  .featured-product {
+    height: auto;
+    margin-bottom: 20px;
+    padding: 0;
+  }
+
+  .featured-product .image {
+    height: calc((100vw - 30px) * var(--ratio));
+  }
+
+  .featured-product .picture {
+    width: 100%;
+  }
+
+  .featured-product.coffee { --ratio: 1.1711899791231732; }
+  .featured-product.subscribe { --ratio: 1.6195652173913044; }
+  .featured-product.merch { --ratio: 0.976890756302521; }
+
+  .featured-product.coffee .picture { background-image: url('assets/media/dive-wolf-375x.png'); }
+  .featured-product.subscribe .picture { background-image: url('assets/media/juggle-wolf-375x.png'); }
+  .featured-product.merch .picture { background-image: url('assets/media/hoodie-wolf-375x.png'); }
+
+  .featured-product .info {
+    position: relative;
+    inset: auto;
+    padding: 15px 0 19px;
+  }
+
+  .featured-product .info .left {
+    width: 100%;
+  }
+
+  .featured-product .info .cell {
+    padding: 15px 15px 0;
+    text-align: center;
+  }
+
+  .featured-product .title {
+    padding-bottom: 18px;
+    font-size: 36px;
+    line-height: 40px;
+  }
+
+  .featured-product .button {
+    margin-top: 30px;
+  }
+
+  .map {
+    margin: 15px 15px 0;
+    padding: 15px;
+  }
+}
+
+/* ≥2060px the theme insets expanded sections too (.content margin 30px !important) */
+@media (width >= 2060px) {
+  .slideshow {
+    width: calc(100% - 60px);
+    max-width: 1940px;
+    margin-left: 30px;
+    margin-right: 30px;
+  }
+}

@@ -1,0 +1,839 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-09T09:41:34.254Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "products-crewneck-sweater",
+  "url": "https://littlewolf.coffee/products/crewneck-sweater",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-09T09:41:34.254Z",
+  "finalUrl": "https://littlewolf.coffee/products/crewneck-sweater",
+  "title": "Crewneck Sweater – Little Wolf Coffee",
+  "description": "Get ready for winter with this new Heather Gray Crewneck Sweater. Our name is hand stitched onto these sweaters in blue and we think they are quite cozy. Fits true to size to slightly large so that you can live your best life lounging around in it.  ",
+  "og": {
+    "title": "Crewneck Sweater",
+    "description": "Get ready for winter with this new Heather Gray Crewneck Sweater. Our name is hand stitched onto these sweaters in blue and we think they are quite cozy. Fits true to size to slightly large so that you can live your best life lounging around in it.  ",
+    "image": "http://littlewolf.coffee/cdn/shop/products/crewSweater.png?v=1597351379",
+    "type": "product"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Crewneck Sweater"
+    },
+    {
+      "tag": "h2",
+      "text": "$43.00"
+    },
+    {
+      "tag": "h3",
+      "text": "Farm Info"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h3",
+      "text": "Shipping and Fulfilment"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h2",
+      "text": "You may also like"
+    },
+    {
+      "tag": "h1",
+      "text": "Let's Talk!"
+    },
+    {
+      "tag": "h1",
+      "text": "Connect with us"
+    },
+    {
+      "tag": "h1",
+      "text": "Sign up to our mailing list"
+    }
+  ],
+  "body": [
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Sign in",
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Get ready for winter with this new Heather Gray Crewneck Sweater. Our name is hand stitched onto these sweaters in blue and we think they are quite cozy.",
+    "Fits true to size to slightly large so that you can live your best life lounging around in it.",
+    "Wholesale Inquiry",
+    "Contact Us"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Sign in",
+      "href": "/a/account/login"
+    },
+    {
+      "label": "0",
+      "href": "/cart"
+    },
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Add to cart",
+      "href": null
+    },
+    {
+      "label": "From $25.50 Little Wolf Gas Station Tee Little Wolf Coffee",
+      "href": "/products/little-wolf-gas-station-tee?pr_prod_strat=jac&pr_rec_id=d1f418b08&pr_rec_pid=6091096785073&pr_ref_pid=4632000397358&pr_request_id=36c76d31-96af-404d-ba6e-53e5e24c672f-1796809288&pr_seq=uniform"
+    },
+    {
+      "label": "From $57.50 Logo Hoodie Little Wolf Coffee",
+      "href": "/products/little-wolf-logo-hoodie?pr_prod_strat=e5_desc&pr_rec_id=d1f418b08&pr_rec_pid=9426810883&pr_ref_pid=4632000397358&pr_request_id=36c76d31-96af-404d-ba6e-53e5e24c672f-1796809288&pr_seq=uniform"
+    },
+    {
+      "label": "$31.50 Winter Little Wolf Mug 8oz Little Wolf Coffee",
+      "href": "/products/winter-little-wolf-mug-8oz?pr_prod_strat=e5_desc&pr_rec_id=d1f418b08&pr_rec_pid=8203978473649&pr_ref_pid=4632000397358&pr_request_id=36c76d31-96af-404d-ba6e-53e5e24c672f-1796809288&pr_seq=uniform"
+    },
+    {
+      "label": "From $23.00 Roaster's Choice Subscription - Exclusive Little Wolf Coffee",
+      "href": "/products/roasters-choice-exclusive?pr_prod_strat=jac&pr_rec_id=d1f418b08&pr_rec_pid=7386433093809&pr_ref_pid=4632000397358&pr_request_id=36c76d31-96af-404d-ba6e-53e5e24c672f-1796809288&pr_seq=uniform"
+    },
+    {
+      "label": "Wholesale Inquiry",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/pages/contact"
+    },
+    {
+      "label": "Little Wolf Coffee",
+      "href": "/"
+    },
+    {
+      "label": "Powered by Shopify",
+      "href": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+    }
+  ],
+  "links": [
+    "https://littlewolf.coffee/products/crewneck-sweater#MainContent",
+    "https://littlewolf.coffee/collections/coffee",
+    "https://littlewolf.coffee/pages/merch",
+    "https://littlewolf.coffee/pages/subscriptions-1",
+    "https://littlewolf.coffee/pages/faq",
+    "https://littlewolf.coffee/pages/wholesale",
+    "https://littlewolf.coffee/pages/careers",
+    "https://littlewolf.coffee/pages/cafe",
+    "https://littlewolf.coffee/pages/about-us",
+    "https://littlewolf.coffee/a/account/login",
+    "https://www.facebook.com/LittleWolfCoffee/",
+    "https://www.twitter.com/lilwolfcoffee",
+    "https://instagram.com/lilwolfcoffee",
+    "https://apps.apple.com/us/app/id1287514760",
+    "https://littlewolf.coffee/search",
+    "https://littlewolf.coffee/cart",
+    "https://littlewolf.coffee/",
+    "https://littlewolf.coffee/products/crewneck-sweater#",
+    "https://littlewolf.coffee/cdn/shop/products/crewSweater_1024x1024.png?v=1597351379",
+    "https://littlewolf.coffee/cdn/shop/files/Subject_1024x1024.png?v=1702220851",
+    "https://littlewolf.coffee/products/crewneck-sweater",
+    "https://littlewolf.coffee/products/little-wolf-gas-station-tee?pr_prod_strat=jac&pr_rec_id=d1f418b08&pr_rec_pid=6091096785073&pr_ref_pid=4632000397358&pr_request_id=36c76d31-96af-404d-ba6e-53e5e24c672f-1796809288&pr_seq=uniform",
+    "https://littlewolf.coffee/products/little-wolf-logo-hoodie?pr_prod_strat=e5_desc&pr_rec_id=d1f418b08&pr_rec_pid=9426810883&pr_ref_pid=4632000397358&pr_request_id=36c76d31-96af-404d-ba6e-53e5e24c672f-1796809288&pr_seq=uniform",
+    "https://littlewolf.coffee/products/winter-little-wolf-mug-8oz?pr_prod_strat=e5_desc&pr_rec_id=d1f418b08&pr_rec_pid=8203978473649&pr_ref_pid=4632000397358&pr_request_id=36c76d31-96af-404d-ba6e-53e5e24c672f-1796809288&pr_seq=uniform",
+    "https://littlewolf.coffee/products/roasters-choice-exclusive?pr_prod_strat=jac&pr_rec_id=d1f418b08&pr_rec_pid=7386433093809&pr_ref_pid=4632000397358&pr_request_id=36c76d31-96af-404d-ba6e-53e5e24c672f-1796809288&pr_seq=uniform",
+    "https://littlewolf.coffee/pages/contact",
+    "https://www.shopify.com/?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/crewSweater_720x720.png?v=1597351379",
+        "alt": "Crewneck Sweater",
+        "w": 540,
+        "h": 720
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/crewSweater_360x360.png?v=1597351379",
+        "alt": "Crewneck Sweater",
+        "w": 180,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/Subject_360x360.png?v=1702220851",
+        "alt": "Crewneck Sweater",
+        "w": 221,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/IMG-2609_1512x.png?v=1605887681",
+        "alt": "Little Wolf Gas Station Tee",
+        "w": 960,
+        "h": 1438
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_1512x.png?v=1763478720",
+        "alt": "Logo Hoodie",
+        "w": 1066,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/8ozCrCoFront_1512x.png?v=1735656332",
+        "alt": "Winter Little Wolf Mug 8oz",
+        "w": 1269,
+        "h": 1904
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/LW_Exclusive_1512x.png?v=1669654048",
+        "alt": "Roaster's Choice Subscription - Exclusive",
+        "w": 1066,
+        "h": 1476
+      }
+    ],
+    "allImgCount": 10,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 9,
+    "mainTextLen": 37422,
+    "realImageCount": 9,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/crewneck-sweater.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 1335,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/products/crewneck-sweater.js",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "ro.boldapps.net",
+        "path": "/api_public/checkout_processing",
+        "query": [
+          "_",
+          "shop_url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ro.boldapps.net/api_public/checkout_processing",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/api/collect",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/api/collect",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/recommendations/products",
+        "query": [
+          "limit",
+          "product_id",
+          "section_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 1233,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/recommendations/products",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/metrics",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 7,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/logs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 4,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/logs",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_remote_ip.json",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 63,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_remote_ip.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "chimpstatic.com",
+        "path": "/pixel/v1/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/xml",
+        "status": 201,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://chimpstatic.com/pixel/v1/track",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/monorail/unstable/produce_batch",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 8,
+        "example": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_geolocation_info.json",
+        "query": [
+          "product_id",
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 81,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_geolocation_info.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/browsing_context_suggestions.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/browsing_context_suggestions.json",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "api.skio.com",
+        "path": "/storefront-http/get-skio-info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 16,
+        "hits": 1,
+        "example": "https://api.skio.com/storefront-http/get-skio-info",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/view.json",
+        "query": [
+          "country_code",
+          "product_id",
+          "province",
+          "routes",
+          "shop",
+          "shop_locale",
+          "variant_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1344,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/view.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/variable_count",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 20,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/variable_count",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn.shopify.com",
+        "count": 21
+      },
+      {
+        "host": "mcjs.prd.a.intuit.com",
+        "count": 10
+      },
+      {
+        "host": "static.klaviyo.com",
+        "count": 8
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 3
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "code.jquery.com",
+        "count": 1
+      },
+      {
+        "host": "ro.boldapps.net",
+        "count": 1
+      },
+      {
+        "host": "cdn.skio.com",
+        "count": 1
+      },
+      {
+        "host": "shop.app",
+        "count": 1
+      },
+      {
+        "host": "chimpstatic.com",
+        "count": 1
+      },
+      {
+        "host": "formbuilder.hulkapps.com",
+        "count": 1
+      },
+      {
+        "host": "shopify.covet.pics",
+        "count": 1
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      },
+      {
+        "host": "www.powr.io",
+        "count": 1
+      },
+      {
+        "host": "deliverytimer.herokuapp.com",
+        "count": 1
+      },
+      {
+        "host": "pc-quiz.s3.us-east-2.amazonaws.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "apple-pay-shop-capabilities",
+        "type": "application/json",
+        "bytes": 525,
+        "topLevelKeys": [
+          "shopId",
+          "countryCode",
+          "currencyCode",
+          "merchantCapabilities",
+          "merchantId",
+          "merchantName",
+          "requiredBillingContactFields",
+          "requiredShippingContactFields",
+          "shippingType",
+          "supportedNetworks",
+          "total",
+          "shopifyPaymentsEnabled"
+        ]
+      },
+      {
+        "id": "shopify-features",
+        "type": "application/json",
+        "bytes": 179,
+        "topLevelKeys": [
+          "accessToken",
+          "betas",
+          "domain",
+          "predictiveSearch",
+          "shopId",
+          "locale"
+        ]
+      },
+      {
+        "id": "shop-js-analytics",
+        "type": "application/json",
+        "bytes": 22,
+        "topLevelKeys": [
+          "pageType"
+        ]
+      },
+      {
+        "id": "ProductJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 13205,
+        "topLevelKeys": [
+          "id",
+          "title",
+          "handle",
+          "description",
+          "published_at",
+          "created_at",
+          "vendor",
+          "type",
+          "tags",
+          "price",
+          "price_min",
+          "price_max"
+        ]
+      },
+      {
+        "id": "ModelJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 18,
+        "topLevelKeys": []
+      }
+    ],
+    "globalState": [
+      "Shopify"
+    ],
+    "frameworkHints": [
+      "shopify"
+    ],
+    "forms": [
+      {
+        "action": "https://littlewolf.coffee/cart/add",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 8,
+        "fieldNames": [
+          "size",
+          "color",
+          "id"
+        ],
+        "search": false
+      },
+      {
+        "action": "https://littlewolf.coffee/contact",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "contact[email]"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 5,
+      "thirdPartyEndpoints": 9,
+      "thirdPartyScriptHosts": 17,
+      "inlineDataBlobs": 5,
+      "forms": 2,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/products-crewneck-sweater.png",
+  "renderedHtml": "pages/products-crewneck-sweater.html",
+  "type": "program",
+  "template": "product",
+  "slots": {
+    "product-title": "Crewneck Sweater",
+    "price": "$43.00",
+    "compare-at-price": null,
+    "variant-options": [
+      {
+        "name": "size",
+        "value": "Small"
+      },
+      {
+        "name": "size",
+        "value": "Medium"
+      },
+      {
+        "name": "size",
+        "value": "Large"
+      },
+      {
+        "name": "size",
+        "value": "X-Large"
+      },
+      {
+        "name": "size",
+        "value": "XX-Large"
+      },
+      {
+        "name": "color",
+        "value": "Grey"
+      },
+      {
+        "name": "color",
+        "value": "Navy"
+      }
+    ],
+    "variants": [
+      {
+        "id": "32580268752942",
+        "label": "Small / Grey - $43.00 USD"
+      },
+      {
+        "id": "43150618656945",
+        "label": "Small / Navy - $43.00 USD"
+      },
+      {
+        "id": "\n                    Medium / Grey - SoldOut\n                  ",
+        "label": "Medium / Grey - SoldOut"
+      },
+      {
+        "id": "\n                    Medium / Navy - SoldOut\n                  ",
+        "label": "Medium / Navy - SoldOut"
+      },
+      {
+        "id": "\n                    Large / Grey - SoldOut\n                  ",
+        "label": "Large / Grey - SoldOut"
+      },
+      {
+        "id": "43150618722481",
+        "label": "Large / Navy - $43.00 USD"
+      },
+      {
+        "id": "32580268851246",
+        "label": "X-Large / Grey - $43.00 USD"
+      },
+      {
+        "id": "43150618755249",
+        "label": "X-Large / Navy - $43.00 USD"
+      },
+      {
+        "id": "\n                    XX-Large / Grey - SoldOut\n                  ",
+        "label": "XX-Large / Grey - SoldOut"
+      },
+      {
+        "id": "\n                    XX-Large / Navy - SoldOut\n                  ",
+        "label": "XX-Large / Navy - SoldOut"
+      }
+    ],
+    "selling-plan": {
+      "vendor": "skio",
+      "present": true
+    },
+    "add-to-cart": {
+      "label": "Add to cart",
+      "action": "/cart/add"
+    },
+    "delivery-countdown": true,
+    "description": {
+      "headings": [],
+      "paragraphs": [
+        "Get ready for winter with this new Heather Gray Crewneck Sweater. Our name is hand stitched onto these sweaters in blue and we think they are quite cozy.",
+        "Fits true to size to slightly large so that you can live your best life lounging around in it."
+      ],
+      "images": [],
+      "links": []
+    },
+    "accordions": [
+      {
+        "title": "Farm Info",
+        "body": ""
+      },
+      {
+        "title": "Shipping and Fulfilment",
+        "body": ""
+      }
+    ],
+    "gallery": [
+      "//littlewolf.coffee/cdn/shop/products/crewSweater_1024x1024.png?v=1597351379",
+      "//littlewolf.coffee/cdn/shop/files/Subject_1024x1024.png?v=1702220851",
+      "//littlewolf.coffee/cdn/shop/products/crewSweater_240x240.png?v=1597351379",
+      "//littlewolf.coffee/cdn/shop/files/Subject_240x240.png?v=1702220851"
+    ],
+    "recommendations": [
+      {
+        "title": "Little Wolf Gas Station Tee",
+        "price": "From $25.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/little-wolf-gas-station-tee?pr_prod_strat=jac&pr_rec_id=d1f418b08&pr_rec_pid=6091096785073&pr_ref_pid=4632000397358&pr_request_id=36c76d31-96af-404d-ba6e-53e5e24c672f-1796809288&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/IMG-2609_590x590.png?v=1605887681"
+      },
+      {
+        "title": "Logo Hoodie",
+        "price": "From $57.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/little-wolf-logo-hoodie?pr_prod_strat=e5_desc&pr_rec_id=d1f418b08&pr_rec_pid=9426810883&pr_ref_pid=4632000397358&pr_request_id=36c76d31-96af-404d-ba6e-53e5e24c672f-1796809288&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_590x590.png?v=1763478720"
+      },
+      {
+        "title": "Winter Little Wolf Mug 8oz",
+        "price": "$31.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/winter-little-wolf-mug-8oz?pr_prod_strat=e5_desc&pr_rec_id=d1f418b08&pr_rec_pid=8203978473649&pr_ref_pid=4632000397358&pr_request_id=36c76d31-96af-404d-ba6e-53e5e24c672f-1796809288&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_590x590.png?v=1735656332"
+      },
+      {
+        "title": "Roaster's Choice Subscription - Exclusive",
+        "price": "From $23.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/roasters-choice-exclusive?pr_prod_strat=jac&pr_rec_id=d1f418b08&pr_rec_pid=7386433093809&pr_ref_pid=4632000397358&pr_request_id=36c76d31-96af-404d-ba6e-53e5e24c672f-1796809288&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/LW_Exclusive_590x590.png?v=1669654048"
+      }
+    ]
+  }
+}

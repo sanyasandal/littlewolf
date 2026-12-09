@@ -1,0 +1,66 @@
+
+## Discovery — sitemap index yields 66 HTML pages (2026-12-09)
+Track: site-scope. sitemap.xml is a Shopify sitemap index with 6 children (products, pages, collections, blogs, articles, agentic_discovery). 67 URLs total; /agents.md excluded as text/markdown. 66 selected (prep = --all): home, 40 /products/*, 11 /pages/*, 9 /collections/*, /blogs/blog, 4 /blogs/blog/lorem-ipsum* (placeholder articles kept; owner question). Log: stardust/current/_crawl-log.json.
+
+## Per-page-extraction — 66/66 live captures, 0 failures (2026-12-09)
+Track: site-scope. crawl.mjs --pages (66) --dynamics, headless, medium wait (2500 ms), concurrency 4, consent auto. Every record: renderedBy playwright, httpStatus 200. Shopify section ids give the template map: product template (40), collection template (9), page template (8, each ending in a shared FAQ section), index (1), page.merch featured-products (1), smartrr subscription pages (2, sectionless), blog (1) + article (4). 11 DUP flags reviewed: collection grids carry no headings so their hashes collide (not real duplicates); careers, faq, good-coffee-companions have empty page bodies and render only the template FAQ section (real near-duplicates; owner question). lorem-ipsum-2 dup of -1 (placeholder copy). A ledger end line went to a stray stardust/current/stardust/status.jsonl (cwd slip) — removed and rewritten at the root.
+## Extract (Track A, first page) — home captured on the bounded branch (2026-12-09)
+- `crawl.mjs --max 1 --dynamics` → `stardust/first-page/current/` (headless OK, no bot block, 5 data endpoints, hydrated).
+- `cap-probe` → shell 2000px (body max-width), 3 modules; written to first-page/current/DESIGN.json.
+- Theme CSS (`colors.css` is the 189 KB theme sheet) + 17 inline style blocks saved under first-page/capture/css; measured 39 selectors at 1440 + 360.
+
+## Preserve direction (Track A) — bounded-single spec, empty register (2026-12-09)
+- Root PRODUCT.md / DESIGN.md / DESIGN.json synthesized from the page JSON + the lifted tokens (`first-page/capture/tokens.json`), provenance `bounded-single`.
+- Register empty: pure replica. Dynamics: 26 draft rows curated to 12 in `stardust/first-page/dynamic-features.md`; commerce (cart, account, Bold/Skio apps) decided-out pending the owner; map key needs the EDS hosts on its referrer list.
+- Fonts: Cardo 700, Poppins 400/700 and Work Sans 400 rehosted (open). Maison Regular (licensed) is not rehosted and keeps its name first in the stack. FontColors theme icon glyphs were exported to SVGs in `prototypes/assets/icons` (licence question for the owner).
+
+## Vision-verification — 64 ok, 2 suspect (2026-12-09)
+Track: site-scope. 66 thumbnails (thumb.mjs, ≤150 KB); home read directly (brand gestalt: off-white ground, one bright blue, serif display, hand-drawn wolf illustrations, map band), 65 by a subagent. Every page rendered (no consent wall, popup or bot page); header and footer identical on all 66. Suspect: pages-careers (embedded HulkApps form-builder iframe shows "Access denied for crawlers." to the automated browser — form content not captured; needs human capture) and pages-good-coffee-companions (empty body; live state). Empty collections (canal-products, equipment, wholesale) and "No image" tiles are live-site state. Product pages show two gallery variants (single image vs thumbnail rail). Verdicts in _crawl-log.json#visionCheck.
+
+## Brand-surface-extraction — single-hue blue on oat, 13 module candidates (2026-12-09)
+Track: site-scope. style-census over 66 pages × 1440/360 (132 measurements; needed stardust/scripts/live-session.mjs copied byte-identical from the diff copy — first run exited 2 without it). Palette: #188ffb primary on #f4f2f1, hover #7cc0fd; type Cardo 700 headings, Maison Regular body (commercial licence), fortescue-bold display (licence unknown), Poppins buttons; scale ad-hoc; radius mode 40px (variant pills) vs area mode 3px; no tokens (customProps empty). Logo is a PNG wordmark (no SVG). cap-probe on 10 archetypes: shell 2000px everywhere; cap register: 1940px home slideshow track. Module catalogue (13 candidates) in DESIGN.json#extensions.modules. Page typing: landing 1, program 40, listing 10, article 4, static 6, form 2, unique 3 — slots written into every page JSON.
+
+## Seed — descriptive PRODUCT.md / DESIGN.md / DESIGN.json written (2026-12-09)
+Track: site-scope. stardust/current/PRODUCT.md (impeccable product schema), DESIGN.md (frontmatter tokens + 8 sections; provenance comment after the frontmatter so the YAML stays parseable), DESIGN.json (schemaVersion 2 sidecar with colorMeta, typographyMeta, shadows, pageTypes, modules[] and cap-probe breakpoints).
+
+## Brand-review — current-state review rendered (2026-12-09)
+Track: site-scope. stardust/current/brand-review.html in the site's own blue/oat and fonts (local woff2 from assets/fonts): 13 sections, 66 page thumbnails, 7 tension cards (T-scale, T-link-content-free, T-logo-variants, T-color-imbalance #ffb2c5, T-no-tokens, T-embed-dominance, plus agent T-radius-split). Rendered headless: 71 images, 0 broken, 0 page errors, all 4 fonts loaded.
+
+## Recreate (Track A) — home archetype authored from captured content + lifted CSS (2026-12-09)
+- `stardust/prototypes/index-proposed.html` + `shared.css` (tokens, fonts, header, side-nav, footer, buttons) + `index-proposed.css` (slideshow, rich text, featured rows, map) + `index-proposed.js` (scroll morph, drawer, slideshow, Maps JS).
+- Live quirks mirrored: the empty h2 margin collapse in the hero (h1 gets 20px bottom margin), the cart link that stays in the flow as an empty 10px box at mobile, the ≥2060px section inset.
+
+## Source-fidelity gate (Track A) — home passes at both widths (2026-12-09)
+- 1440: 3.05% → 0.84%, Δh 7 → 0. 360: 8.71% → 0.74% → 0.49%, Δh 49 → 8 → 0. content-diff 0 🔴 / 0 nothing-lost (12 accepted: Slick clones, JOINed row links, hidden mobile-title twins, footer h1→h2). Chrome crops ≤ 0.43%. cap-probe PASS at 2560. clip 0.
+- chrome-parity inside gate.sh auto-detects the wrong live region (no <header>/<footer> on the source); run with `--region header=.header|.header --region footer=.footer|.footer` — ✓ at both widths.
+- Interaction parity: motion-compare 9 parity; Slick's pauseOnHover mirrored after gate-all caught the build on slide 2.
+
+## State-and-report — extract --prep complete, 66/66 live (2026-12-09)
+Track: site-scope.
+```
+extract --prep complete
+Inventory:    66 pages crawled (0 prior, 66 new) of 67 sitemap URLs (/agents.md non-HTML)
+Provenance:   66/66 live (renderedBy playwright, waitMode medium, waitMs 2500, httpStatus 200 on every page)
+Wait summary: 66 resolved at medium (avg 2.5s), 0 fallback
+Page types:   landing 1 · program 40 · listing 10 · article 4 · static 6 · form 2 · unique 3 (LLM-inferred)
+Archetypes:   landing / · program /products/kercha · listing /collections/coffee (+ blog sub-template /blogs/blog) · article /blogs/blog/lorem-ipsum-1 · static /pages/about-us · form /pages/wholesale · unique /pages/merch, /pages/subscribe, /pages/subscriptions-1
+Module candidates: 13 (site-header 66, site-footer 66, product-card 46, product-detail 40, product-recommendations 40, collection-grid 9, faq-accordion 8, page-body 5, blog-post 5, featured-product-row 2, embed-form 2, hero-slideshow 1, map-band 1)
+Chrome:       1 header variant, 1 footer variant on 66/66; header static (not sticky), 24px App Store strip on top; header-contract at stardust/current/chrome/header-contract.json (1440: 13 controls, 3 states; 390: 3 controls, 0 states — hamburger drawer and side-cart not detected as controls; finding for the build's header parity)
+Caps:         shell 2000px on all 10 archetypes (probe 2560); module caps 850–1100 / 400px; register: 1940px home slideshow track
+Capture gaps: none (no locale root); collections/all and /shop page 2 not captured (query variants)
+```
+Header-contract written under stardust/current/chrome/ (not stardust/chrome/) to stay inside this track's paths.
+
+## Detect — 44 dynamic findings over 14 probed URLs (2026-12-09)
+Track: site-scope. dynamics-detect on the 10 archetypes plus /products/companion-blend-subscription, /products/little-wolf-online-gift-card, /pages/careers and /search?q=kercha; reach folded from the crawl. 44 findings: A 12 (Bold, Skio API, delivery timer, Quiz Kit API, Shopify analytics/collect endpoints, HubSpot metrics), F 5 (newsletter, two /cart/add shapes, blog comments, HubSpot), S 2 (header search → /search; browsing_context_suggestions.json), T 17 (GTM, GA/Ads, Meta pixel, Klaviyo, Mailchimp/Intuit, POWR, HulkApps, HubSpot, Quiz Kit CDN), V 2 (Google Map, runtime iframe), X 6 (Shopify commerce, cart, account), I18N 1 (us only). Search probes recorded on the source: "kercha" → 1 result (Kercha); "mug" → 10 results (top: Winter Little Wolf Mug 8oz, Signature Drinks Sticker Sheet, Little Wolf Candle) — in _dynamics.json#searchProbes. Crawl reach reported 0 search-form pages because the header form sits in a hidden overlay; it is on 66/66 in the DOM.
+
+## Classify — 46 draft rows; 4 first-party paths host-bound on the EDS target (2026-12-09)
+Track: site-scope. dynamics-plan --target-origin https://main--littlewolf--sanyasandal.aem.page --chrome stardust/current/chrome/header-contract.json → 46 rows (self 5, owner batch 35). Host-bound (404 on target): /api/collect, /.well-known/shopify/fec/produce, /api/event/collect (Shopify analytics/web-pixel collectors) and /browsing_context_suggestions.json (Shopify localization suggestions). vendors.json has no rows for Bold, Skio, Klaviyo, Mailchimp-for-Shopify (chimpstatic, mcjs.prd.a.intuit.com), POWR, HulkApps, Quiz Kit, delivery-timer, shop.app — 15 hosts stayed "unknown third-party host"; classified by hand in the curated inventory (finding: grow vendors.json with product-name rows; not done here — script change waits).
+
+## Triage — 27 curated features, every row dispositioned, 7-item decision batch (2026-12-09)
+Track: site-scope. The 46 draft rows were merged into 27 features in stardust/dynamic-features.md: rebuild-native 8, data-fed 3, index-backed 4, embed-passthrough 4, static-snapshot 8, decided-out 0 (no owner statements; 5 proposed). 11 rows are self (header chrome, accordions, carousel, variant UI, countdown, search + /search, collection grids, recommendations, blog listing, map embed, settings). The owner batch is D1 commerce backend/domain (Shopify headless via Storefront Cart API + hosted checkout), D2 subscription vendors (Skio, Bold, Smartrr, Quiz Kit all loaded), D3 forms intake (newsletter list, HubSpot ids, careers human capture, possibly regulated-pii), D4 countdown rule, D5 placeholder/empty content, D6 tags/analytics/maps key, D7 index config. Conflict recorded: dynamics rule 8 says author helix-query.yaml, but AGENTS.md retires it in favour of tools.aem.live config. The plan routes the index through D7. Plan: stardust/dynamic-features-plan.md (Phase 0 static degradations, Phase 1 self set, Phase 2 owner-gated, parity checks incl. search probes).
+
+## Reconcile first page — Track B spec promoted, 7 checks recorded (2026-12-09)
+- Root PRODUCT.md / DESIGN.md / DESIGN.json now the verbatim `current/` promotion; direction.md rewritten with the 66-page roster.
+- `stardust/reconcile-first-page.md`: 6 confirmed, 1 corrected (dynamics interim tiers aligned), side-cart drawer deferred to the commerce decision.
+- `index` advanced to approved (hands-off) with the gated prototype.

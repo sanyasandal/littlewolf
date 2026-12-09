@@ -1,0 +1,818 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-09T09:41:59.861Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "products-little-wolf-logo-hoodie",
+  "url": "https://littlewolf.coffee/products/little-wolf-logo-hoodie",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-09T09:41:59.861Z",
+  "finalUrl": "https://littlewolf.coffee/products/little-wolf-logo-hoodie",
+  "title": "Logo Hoodie – Little Wolf Coffee",
+  "description": "Ridiculously soft and cozy blue pullover hoodie by Comfort Colors featuring our Little Wolf logo on the front and \"Little Wolf\" printed on the back. This is the only lounge-at-home-on-a-snow-day sweatshirt you will ever need (you'll probably never want to take it off). ",
+  "og": {
+    "title": "Logo Hoodie",
+    "description": "Ridiculously soft and cozy blue pullover hoodie by Comfort Colors featuring our Little Wolf logo on the front and \"Little Wolf\" printed on the back. This is the only lounge-at-home-on-a-snow-day sweatshirt you will ever need (you'll probably never want to take it off). ",
+    "image": "http://littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296.png?v=1763478720",
+    "type": "product"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Logo Hoodie"
+    },
+    {
+      "tag": "h2",
+      "text": "$57.50"
+    },
+    {
+      "tag": "h3",
+      "text": "Farm Info"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h3",
+      "text": "Shipping and Fulfilment"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h2",
+      "text": "You may also like"
+    },
+    {
+      "tag": "h1",
+      "text": "Let's Talk!"
+    },
+    {
+      "tag": "h1",
+      "text": "Connect with us"
+    },
+    {
+      "tag": "h1",
+      "text": "Sign up to our mailing list"
+    }
+  ],
+  "body": [
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Sign in",
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Ridiculously soft and cozy blue pullover hoodie by Comfort Colors featuring our Little Wolf logo on the front and \"Little Wolf\" printed on the back.",
+    "This is the only lounge-at-home-on-a-snow-day sweatshirt you will ever need (you'll probably never want to take it off).",
+    "Wholesale Inquiry",
+    "Contact Us"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Sign in",
+      "href": "/a/account/login"
+    },
+    {
+      "label": "0",
+      "href": "/cart"
+    },
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Add to cart",
+      "href": null
+    },
+    {
+      "label": "$17.50 Little Wolf Toddler Shirt Little Wolf Coffee",
+      "href": "/products/little-wolf-toddler-shirt-1?pr_prod_strat=jac&pr_rec_id=dd5f105ea&pr_rec_pid=4380894199854&pr_ref_pid=9426810883&pr_request_id=b1f56b4a-87a9-4d74-ad27-e2e802655e86-1796809314&pr_seq=uniform"
+    },
+    {
+      "label": "From $43.00 Crewneck Sweater Little Wolf Coffee",
+      "href": "/products/crewneck-sweater?pr_prod_strat=e5_desc&pr_rec_id=dd5f105ea&pr_rec_pid=4632000397358&pr_ref_pid=9426810883&pr_request_id=b1f56b4a-87a9-4d74-ad27-e2e802655e86-1796809314&pr_seq=uniform"
+    },
+    {
+      "label": "From $25.50 Little Wolf Pocket Tee Little Wolf Coffee",
+      "href": "/products/little-wolf-pocket-tee?pr_prod_strat=jac&pr_rec_id=dd5f105ea&pr_rec_pid=9426810051&pr_ref_pid=9426810883&pr_request_id=b1f56b4a-87a9-4d74-ad27-e2e802655e86-1796809314&pr_seq=uniform"
+    },
+    {
+      "label": "From $25.50 Little Wolf Gas Station Tee Little Wolf Coffee",
+      "href": "/products/little-wolf-gas-station-tee?pr_prod_strat=e5_desc&pr_rec_id=dd5f105ea&pr_rec_pid=6091096785073&pr_ref_pid=9426810883&pr_request_id=b1f56b4a-87a9-4d74-ad27-e2e802655e86-1796809314&pr_seq=uniform"
+    },
+    {
+      "label": "Wholesale Inquiry",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/pages/contact"
+    },
+    {
+      "label": "Little Wolf Coffee",
+      "href": "/"
+    },
+    {
+      "label": "Powered by Shopify",
+      "href": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+    }
+  ],
+  "links": [
+    "https://littlewolf.coffee/products/little-wolf-logo-hoodie#MainContent",
+    "https://littlewolf.coffee/collections/coffee",
+    "https://littlewolf.coffee/pages/merch",
+    "https://littlewolf.coffee/pages/subscriptions-1",
+    "https://littlewolf.coffee/pages/faq",
+    "https://littlewolf.coffee/pages/wholesale",
+    "https://littlewolf.coffee/pages/careers",
+    "https://littlewolf.coffee/pages/cafe",
+    "https://littlewolf.coffee/pages/about-us",
+    "https://littlewolf.coffee/a/account/login",
+    "https://www.facebook.com/LittleWolfCoffee/",
+    "https://www.twitter.com/lilwolfcoffee",
+    "https://instagram.com/lilwolfcoffee",
+    "https://apps.apple.com/us/app/id1287514760",
+    "https://littlewolf.coffee/search",
+    "https://littlewolf.coffee/cart",
+    "https://littlewolf.coffee/",
+    "https://littlewolf.coffee/products/little-wolf-logo-hoodie#",
+    "https://littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_1024x1024.png?v=1763478720",
+    "https://littlewolf.coffee/cdn/shop/files/CCHoodieBack_5c0f4f50-a235-45f1-9fdf-a7e051ce5690_1024x1024.png?v=1763478720",
+    "https://littlewolf.coffee/products/little-wolf-logo-hoodie",
+    "https://littlewolf.coffee/products/little-wolf-toddler-shirt-1?pr_prod_strat=jac&pr_rec_id=dd5f105ea&pr_rec_pid=4380894199854&pr_ref_pid=9426810883&pr_request_id=b1f56b4a-87a9-4d74-ad27-e2e802655e86-1796809314&pr_seq=uniform",
+    "https://littlewolf.coffee/products/crewneck-sweater?pr_prod_strat=e5_desc&pr_rec_id=dd5f105ea&pr_rec_pid=4632000397358&pr_ref_pid=9426810883&pr_request_id=b1f56b4a-87a9-4d74-ad27-e2e802655e86-1796809314&pr_seq=uniform",
+    "https://littlewolf.coffee/products/little-wolf-pocket-tee?pr_prod_strat=jac&pr_rec_id=dd5f105ea&pr_rec_pid=9426810051&pr_ref_pid=9426810883&pr_request_id=b1f56b4a-87a9-4d74-ad27-e2e802655e86-1796809314&pr_seq=uniform",
+    "https://littlewolf.coffee/products/little-wolf-gas-station-tee?pr_prod_strat=e5_desc&pr_rec_id=dd5f105ea&pr_rec_pid=6091096785073&pr_ref_pid=9426810883&pr_request_id=b1f56b4a-87a9-4d74-ad27-e2e802655e86-1796809314&pr_seq=uniform",
+    "https://littlewolf.coffee/pages/contact",
+    "https://www.shopify.com/?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_720x720.png?v=1763478720",
+        "alt": "Logo Hoodie",
+        "w": 520,
+        "h": 720
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_360x360.png?v=1763478720",
+        "alt": "Logo Hoodie",
+        "w": 173,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/CCHoodieBack_5c0f4f50-a235-45f1-9fdf-a7e051ce5690_360x360.png?v=1763478720",
+        "alt": "Logo Hoodie",
+        "w": 173,
+        "h": 240
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_1512x.png?v=1575748716",
+        "alt": "Little Wolf Toddler Shirt",
+        "w": 1269,
+        "h": 1904
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/crewSweater_1512x.png?v=1597351379",
+        "alt": "Crewneck Sweater",
+        "w": 1440,
+        "h": 1920
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/newbluepockettee_1512x.png?v=1638905363",
+        "alt": "Little Wolf Pocket Tee",
+        "w": 1269,
+        "h": 1904
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/IMG-2609_1512x.png?v=1605887681",
+        "alt": "Little Wolf Gas Station Tee",
+        "w": 960,
+        "h": 1438
+      }
+    ],
+    "allImgCount": 10,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 9,
+    "mainTextLen": 20685,
+    "realImageCount": 9,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "ro.boldapps.net",
+        "path": "/api_public/checkout_processing",
+        "query": [
+          "_",
+          "shop_url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ro.boldapps.net/api_public/checkout_processing",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/little-wolf-logo-hoodie.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 1101,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/products/little-wolf-logo-hoodie.js",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/recommendations/products",
+        "query": [
+          "limit",
+          "product_id",
+          "section_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 1172,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/recommendations/products",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/api/collect",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/api/collect",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_remote_ip.json",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 63,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_remote_ip.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/metrics",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 5,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/logs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 3,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/logs",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/monorail/unstable/produce_batch",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 8,
+        "example": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_geolocation_info.json",
+        "query": [
+          "product_id",
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 81,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_geolocation_info.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "chimpstatic.com",
+        "path": "/pixel/v1/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/xml",
+        "status": 201,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://chimpstatic.com/pixel/v1/track",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/browsing_context_suggestions.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/browsing_context_suggestions.json",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "api.skio.com",
+        "path": "/storefront-http/get-skio-info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 16,
+        "hits": 1,
+        "example": "https://api.skio.com/storefront-http/get-skio-info",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/view.json",
+        "query": [
+          "country_code",
+          "product_id",
+          "province",
+          "routes",
+          "shop",
+          "shop_locale",
+          "variant_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1344,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/view.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/variable_count",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 20,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/variable_count",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn.shopify.com",
+        "count": 21
+      },
+      {
+        "host": "mcjs.prd.a.intuit.com",
+        "count": 10
+      },
+      {
+        "host": "static.klaviyo.com",
+        "count": 8
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 3
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "code.jquery.com",
+        "count": 1
+      },
+      {
+        "host": "ro.boldapps.net",
+        "count": 1
+      },
+      {
+        "host": "cdn.skio.com",
+        "count": 1
+      },
+      {
+        "host": "shop.app",
+        "count": 1
+      },
+      {
+        "host": "chimpstatic.com",
+        "count": 1
+      },
+      {
+        "host": "shopify.covet.pics",
+        "count": 1
+      },
+      {
+        "host": "formbuilder.hulkapps.com",
+        "count": 1
+      },
+      {
+        "host": "www.powr.io",
+        "count": 1
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      },
+      {
+        "host": "pc-quiz.s3.us-east-2.amazonaws.com",
+        "count": 1
+      },
+      {
+        "host": "deliverytimer.herokuapp.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "apple-pay-shop-capabilities",
+        "type": "application/json",
+        "bytes": 525,
+        "topLevelKeys": [
+          "shopId",
+          "countryCode",
+          "currencyCode",
+          "merchantCapabilities",
+          "merchantId",
+          "merchantName",
+          "requiredBillingContactFields",
+          "requiredShippingContactFields",
+          "shippingType",
+          "supportedNetworks",
+          "total",
+          "shopifyPaymentsEnabled"
+        ]
+      },
+      {
+        "id": "shopify-features",
+        "type": "application/json",
+        "bytes": 179,
+        "topLevelKeys": [
+          "accessToken",
+          "betas",
+          "domain",
+          "predictiveSearch",
+          "shopId",
+          "locale"
+        ]
+      },
+      {
+        "id": "shop-js-analytics",
+        "type": "application/json",
+        "bytes": 22,
+        "topLevelKeys": [
+          "pageType"
+        ]
+      },
+      {
+        "id": "ProductJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 5467,
+        "topLevelKeys": [
+          "id",
+          "title",
+          "handle",
+          "description",
+          "published_at",
+          "created_at",
+          "vendor",
+          "type",
+          "tags",
+          "price",
+          "price_min",
+          "price_max"
+        ]
+      },
+      {
+        "id": "ModelJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 18,
+        "topLevelKeys": []
+      }
+    ],
+    "globalState": [
+      "Shopify"
+    ],
+    "frameworkHints": [
+      "shopify"
+    ],
+    "forms": [
+      {
+        "action": "https://littlewolf.coffee/cart/add",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 7,
+        "fieldNames": [
+          "size",
+          "id"
+        ],
+        "search": false
+      },
+      {
+        "action": "https://littlewolf.coffee/contact",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "contact[email]"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 5,
+      "thirdPartyEndpoints": 9,
+      "thirdPartyScriptHosts": 17,
+      "inlineDataBlobs": 5,
+      "forms": 2,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/products-little-wolf-logo-hoodie.png",
+  "renderedHtml": "pages/products-little-wolf-logo-hoodie.html",
+  "type": "program",
+  "template": "product",
+  "slots": {
+    "product-title": "Logo Hoodie",
+    "price": "$57.50",
+    "compare-at-price": null,
+    "variant-options": [
+      {
+        "name": "size",
+        "value": "Small"
+      },
+      {
+        "name": "size",
+        "value": "Medium"
+      },
+      {
+        "name": "size",
+        "value": "Large"
+      },
+      {
+        "name": "size",
+        "value": "X-Large"
+      },
+      {
+        "name": "size",
+        "value": "XX-Large"
+      },
+      {
+        "name": "size",
+        "value": "XXX-L"
+      }
+    ],
+    "variants": [
+      {
+        "id": "34025796227",
+        "label": "Small - $57.50 USD"
+      },
+      {
+        "id": "34025796291",
+        "label": "Medium - $57.50 USD"
+      },
+      {
+        "id": "34025796355",
+        "label": "Large - $57.50 USD"
+      },
+      {
+        "id": "34025796419",
+        "label": "X-Large - $57.50 USD"
+      },
+      {
+        "id": "310752870403",
+        "label": "XX-Large - $65.00 USD"
+      },
+      {
+        "id": "\n                    XXX-L - SoldOut\n                  ",
+        "label": "XXX-L - SoldOut"
+      }
+    ],
+    "selling-plan": {
+      "vendor": "skio",
+      "present": true
+    },
+    "add-to-cart": {
+      "label": "Add to cart",
+      "action": "/cart/add"
+    },
+    "delivery-countdown": true,
+    "description": {
+      "headings": [],
+      "paragraphs": [
+        "Ridiculously soft and cozy blue pullover hoodie by Comfort Colors featuring our Little Wolf logo on the front and \"Little Wolf\" printed on the back.",
+        "This is the only lounge-at-home-on-a-snow-day sweatshirt you will ever need (you'll probably never want to take it off)."
+      ],
+      "images": [],
+      "links": []
+    },
+    "accordions": [
+      {
+        "title": "Farm Info",
+        "body": ""
+      },
+      {
+        "title": "Shipping and Fulfilment",
+        "body": ""
+      }
+    ],
+    "gallery": [
+      "//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_1024x1024.png?v=1763478720",
+      "//littlewolf.coffee/cdn/shop/files/CCHoodieBack_5c0f4f50-a235-45f1-9fdf-a7e051ce5690_1024x1024.png?v=1763478720",
+      "//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_240x240.png?v=1763478720",
+      "//littlewolf.coffee/cdn/shop/files/CCHoodieBack_5c0f4f50-a235-45f1-9fdf-a7e051ce5690_240x240.png?v=1763478720"
+    ],
+    "recommendations": [
+      {
+        "title": "Little Wolf Toddler Shirt",
+        "price": "$17.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/little-wolf-toddler-shirt-1?pr_prod_strat=jac&pr_rec_id=dd5f105ea&pr_rec_pid=4380894199854&pr_ref_pid=9426810883&pr_request_id=b1f56b4a-87a9-4d74-ad27-e2e802655e86-1796809314&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_590x590.png?v=1575748716"
+      },
+      {
+        "title": "Crewneck Sweater",
+        "price": "From $43.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/crewneck-sweater?pr_prod_strat=e5_desc&pr_rec_id=dd5f105ea&pr_rec_pid=4632000397358&pr_ref_pid=9426810883&pr_request_id=b1f56b4a-87a9-4d74-ad27-e2e802655e86-1796809314&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/crewSweater_590x590.png?v=1597351379"
+      },
+      {
+        "title": "Little Wolf Pocket Tee",
+        "price": "From $25.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/little-wolf-pocket-tee?pr_prod_strat=jac&pr_rec_id=dd5f105ea&pr_rec_pid=9426810051&pr_ref_pid=9426810883&pr_request_id=b1f56b4a-87a9-4d74-ad27-e2e802655e86-1796809314&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/newbluepockettee_590x590.png?v=1638905363"
+      },
+      {
+        "title": "Little Wolf Gas Station Tee",
+        "price": "From $25.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/little-wolf-gas-station-tee?pr_prod_strat=e5_desc&pr_rec_id=dd5f105ea&pr_rec_pid=6091096785073&pr_ref_pid=9426810883&pr_request_id=b1f56b4a-87a9-4d74-ad27-e2e802655e86-1796809314&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/IMG-2609_590x590.png?v=1605887681"
+      }
+    ]
+  }
+}

@@ -1,0 +1,797 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-09T09:41:34.256Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "products-companion",
+  "url": "https://littlewolf.coffee/products/companion",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-09T09:41:34.256Z",
+  "finalUrl": "https://littlewolf.coffee/products/companion",
+  "title": "Companion Blend - sub ONLY – Little Wolf Coffee",
+  "description": "Specialty Coffee Tasting Notes: Berry, Chocolate, Creamy Current Components: 60% Washed Colombia - \"Laboyano\" | 40% Natural Ethiopia - Sidamo \"Der Feres\" Our Companion Blend is a seasonal blend intended to be enjoyed, like all of our coffees, as both espresso and drip. The components of our blend change seasonally to include the freshest coffees poss",
+  "og": {
+    "title": "Companion Blend - sub ONLY",
+    "description": "Specialty Coffee Tasting Notes: Berry, Chocolate, Creamy Current Components: 60% Washed Colombia - \"Laboyano\" | 40% Natural Ethiopia - Sidamo \"Der Feres\" Our Companion Blend is a seasonal blend intended to be enjoyed, like all of our coffees, as both espresso and drip. The components of our blend change seasonally to include the freshest coffees poss",
+    "image": "http://littlewolf.coffee/cdn/shop/products/LW_CompanionNew_fe5546f6-bdc2-45fb-8937-2e43f6788865.png?v=1669216282",
+    "type": "product"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Companion Blend - sub ONLY"
+    },
+    {
+      "tag": "h2",
+      "text": "$15.00"
+    },
+    {
+      "tag": "h3",
+      "text": "Farm Info"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h3",
+      "text": "Shipping and Fulfilment"
+    },
+    {
+      "tag": "h3",
+      "text": "+"
+    },
+    {
+      "tag": "h2",
+      "text": "You may also like"
+    },
+    {
+      "tag": "h1",
+      "text": "Let's Talk!"
+    },
+    {
+      "tag": "h1",
+      "text": "Connect with us"
+    },
+    {
+      "tag": "h1",
+      "text": "Sign up to our mailing list"
+    }
+  ],
+  "body": [
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Sign in",
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Get exclusive deals Subscribe for unique discounts",
+    "Get exclusive deals",
+    "Edit your subscription anytime Edit products, delivery schedule and more",
+    "Edit your subscription anytime",
+    "No commitment Easy to cancel if it’s not for you",
+    "No commitment",
+    "Tasting Notes: Berry, Chocolate, Creamy",
+    "Current Components: 60% Washed Honduras | 40% Natural Ethiopia - Sidama \"Dur Feres\"",
+    "Our Companion Blend is a seasonal blend intended to be enjoyed, like all of our coffees, as both espresso and drip. The components of our blend change seasonally to include the freshest coffees possible, always featuring two coffees that are \"companions\"; similar but different enough to come together and make something more than the sum of their parts.",
+    "No matter what the current components are, we think you'll find this coffee to be the perfect companion to your morning routine, whatever it may be.",
+    "Online orders are roasted on Mondays and Wednesdays, shipping the following day. Merch and equipment only orders are processed on the same days and therefore any orders placed after Wednesday morning will not be processed until the following Monday.",
+    "Wholesale Inquiry",
+    "Contact Us"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Sign in",
+      "href": "/a/account/login"
+    },
+    {
+      "label": "0",
+      "href": "/cart"
+    },
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Manage subscriptions",
+      "href": "/a/account/login"
+    },
+    {
+      "label": "Powered by",
+      "href": "https://skio.com/?utm_source=Little Wolf Coffee&utm_medium=details_popover"
+    },
+    {
+      "label": "Add to cart",
+      "href": null
+    },
+    {
+      "label": "From $20.00 Kercha Little Wolf Coffee",
+      "href": "/products/kercha?pr_prod_strat=jac&pr_rec_id=47f310572&pr_rec_pid=9220901535921&pr_ref_pid=9398046083&pr_request_id=1300a088-5fa5-4417-9d8a-65253699a42b-1796809288&pr_seq=uniform"
+    },
+    {
+      "label": "From $17.00 Companion Blend Little Wolf Coffee",
+      "href": "/products/companion-blend-subscription?pr_prod_strat=e5_desc&pr_rec_id=47f310572&pr_rec_pid=7161503875249&pr_ref_pid=9398046083&pr_request_id=1300a088-5fa5-4417-9d8a-65253699a42b-1796809288&pr_seq=uniform"
+    },
+    {
+      "label": "From $19.50 Roaster's Choice - Ethiopia Little Wolf Coffee",
+      "href": "/products/roasters-choice-ethiopia?pr_prod_strat=e5_desc&pr_rec_id=47f310572&pr_rec_pid=7576401936561&pr_ref_pid=9398046083&pr_request_id=1300a088-5fa5-4417-9d8a-65253699a42b-1796809288&pr_seq=uniform"
+    },
+    {
+      "label": "From $28.00 La Josefina Little Wolf Coffee New",
+      "href": "/products/la-josefina-1?pr_prod_strat=e5_desc&pr_rec_id=47f310572&pr_rec_pid=9246032756913&pr_ref_pid=9398046083&pr_request_id=1300a088-5fa5-4417-9d8a-65253699a42b-1796809288&pr_seq=uniform"
+    },
+    {
+      "label": "Wholesale Inquiry",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/pages/contact"
+    },
+    {
+      "label": "Little Wolf Coffee",
+      "href": "/"
+    },
+    {
+      "label": "Powered by Shopify",
+      "href": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+    }
+  ],
+  "links": [
+    "https://littlewolf.coffee/products/companion#MainContent",
+    "https://littlewolf.coffee/collections/coffee",
+    "https://littlewolf.coffee/pages/merch",
+    "https://littlewolf.coffee/pages/subscriptions-1",
+    "https://littlewolf.coffee/pages/faq",
+    "https://littlewolf.coffee/pages/wholesale",
+    "https://littlewolf.coffee/pages/careers",
+    "https://littlewolf.coffee/pages/cafe",
+    "https://littlewolf.coffee/pages/about-us",
+    "https://littlewolf.coffee/a/account/login",
+    "https://www.facebook.com/LittleWolfCoffee/",
+    "https://www.twitter.com/lilwolfcoffee",
+    "https://instagram.com/lilwolfcoffee",
+    "https://apps.apple.com/us/app/id1287514760",
+    "https://littlewolf.coffee/search",
+    "https://littlewolf.coffee/cart",
+    "https://littlewolf.coffee/",
+    "https://littlewolf.coffee/products/companion#",
+    "https://littlewolf.coffee/products/companion",
+    "https://skio.com/?utm_source=Little%20Wolf%20Coffee&utm_medium=details_popover",
+    "https://littlewolf.coffee/products/kercha?pr_prod_strat=jac&pr_rec_id=47f310572&pr_rec_pid=9220901535921&pr_ref_pid=9398046083&pr_request_id=1300a088-5fa5-4417-9d8a-65253699a42b-1796809288&pr_seq=uniform",
+    "https://littlewolf.coffee/products/companion-blend-subscription?pr_prod_strat=e5_desc&pr_rec_id=47f310572&pr_rec_pid=7161503875249&pr_ref_pid=9398046083&pr_request_id=1300a088-5fa5-4417-9d8a-65253699a42b-1796809288&pr_seq=uniform",
+    "https://littlewolf.coffee/products/roasters-choice-ethiopia?pr_prod_strat=e5_desc&pr_rec_id=47f310572&pr_rec_pid=7576401936561&pr_ref_pid=9398046083&pr_request_id=1300a088-5fa5-4417-9d8a-65253699a42b-1796809288&pr_seq=uniform",
+    "https://littlewolf.coffee/products/la-josefina-1?pr_prod_strat=e5_desc&pr_rec_id=47f310572&pr_rec_pid=9246032756913&pr_ref_pid=9398046083&pr_request_id=1300a088-5fa5-4417-9d8a-65253699a42b-1796809288&pr_seq=uniform",
+    "https://littlewolf.coffee/pages/contact",
+    "https://www.shopify.com/?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/LW_CompanionNew_fe5546f6-bdc2-45fb-8937-2e43f6788865_720x720.png?v=1669216282",
+        "alt": "Companion Blend - sub ONLY",
+        "w": 520,
+        "h": 720
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LW_Kercha_1512x.png?v=1795450409",
+        "alt": "Kercha",
+        "w": 1066,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/products/LW_CompanionNew_1512x.png?v=1669212797",
+        "alt": "Companion Blend",
+        "w": 1066,
+        "h": 1476
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_1512x.gif",
+        "alt": "",
+        "w": 1440,
+        "h": 1440
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LW_Josefina26_1512x.png?v=1796140088",
+        "alt": "La Josefina",
+        "w": 1066,
+        "h": 1476
+      }
+    ],
+    "allImgCount": 7,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 9,
+    "mainTextLen": 38528,
+    "realImageCount": 7,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "ro.boldapps.net",
+        "path": "/api_public/checkout_processing",
+        "query": [
+          "_",
+          "shop_url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ro.boldapps.net/api_public/checkout_processing",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/products/companion.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 1682,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/products/companion.js",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/api/collect",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/api/collect",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/recommendations/products",
+        "query": [
+          "limit",
+          "product_id",
+          "section_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 1243,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/recommendations/products",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/metrics",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 5,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_remote_ip.json",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 63,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_remote_ip.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/logs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 3,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/logs",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/monorail/unstable/produce_batch",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 7,
+        "example": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "chimpstatic.com",
+        "path": "/pixel/v1/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/xml",
+        "status": 201,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://chimpstatic.com/pixel/v1/track",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_geolocation_info.json",
+        "query": [
+          "product_id",
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 81,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_geolocation_info.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.skio.com",
+        "path": "/storefront-http/get-skio-info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 16,
+        "hits": 1,
+        "example": "https://api.skio.com/storefront-http/get-skio-info",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/browsing_context_suggestions.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/browsing_context_suggestions.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/view.json",
+        "query": [
+          "country_code",
+          "product_id",
+          "province",
+          "routes",
+          "shop",
+          "shop_locale",
+          "variant_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1344,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/view.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/variable_count",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 20,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/variable_count",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn.shopify.com",
+        "count": 21
+      },
+      {
+        "host": "mcjs.prd.a.intuit.com",
+        "count": 10
+      },
+      {
+        "host": "static.klaviyo.com",
+        "count": 8
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 4
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "count": 3
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "code.jquery.com",
+        "count": 1
+      },
+      {
+        "host": "ro.boldapps.net",
+        "count": 1
+      },
+      {
+        "host": "cdn.skio.com",
+        "count": 1
+      },
+      {
+        "host": "shop.app",
+        "count": 1
+      },
+      {
+        "host": "chimpstatic.com",
+        "count": 1
+      },
+      {
+        "host": "formbuilder.hulkapps.com",
+        "count": 1
+      },
+      {
+        "host": "shopify.covet.pics",
+        "count": 1
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      },
+      {
+        "host": "www.powr.io",
+        "count": 1
+      },
+      {
+        "host": "deliverytimer.herokuapp.com",
+        "count": 1
+      },
+      {
+        "host": "pc-quiz.s3.us-east-2.amazonaws.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "apple-pay-shop-capabilities",
+        "type": "application/json",
+        "bytes": 525,
+        "topLevelKeys": [
+          "shopId",
+          "countryCode",
+          "currencyCode",
+          "merchantCapabilities",
+          "merchantId",
+          "merchantName",
+          "requiredBillingContactFields",
+          "requiredShippingContactFields",
+          "shippingType",
+          "supportedNetworks",
+          "total",
+          "shopifyPaymentsEnabled"
+        ]
+      },
+      {
+        "id": "shopify-features",
+        "type": "application/json",
+        "bytes": 179,
+        "topLevelKeys": [
+          "accessToken",
+          "betas",
+          "domain",
+          "predictiveSearch",
+          "shopId",
+          "locale"
+        ]
+      },
+      {
+        "id": "shop-js-analytics",
+        "type": "application/json",
+        "bytes": 22,
+        "topLevelKeys": [
+          "pageType"
+        ]
+      },
+      {
+        "id": "ProductJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 13145,
+        "topLevelKeys": [
+          "id",
+          "title",
+          "handle",
+          "description",
+          "published_at",
+          "created_at",
+          "vendor",
+          "type",
+          "tags",
+          "price",
+          "price_min",
+          "price_max"
+        ]
+      },
+      {
+        "id": "ModelJson-template--16036021436593__main",
+        "type": "application/json",
+        "bytes": 18,
+        "topLevelKeys": []
+      }
+    ],
+    "globalState": [
+      "Shopify"
+    ],
+    "frameworkHints": [
+      "shopify"
+    ],
+    "forms": [
+      {
+        "action": "https://littlewolf.coffee/cart/add",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 4,
+        "fieldNames": [
+          "size",
+          "id"
+        ],
+        "search": false
+      },
+      {
+        "action": "https://littlewolf.coffee/contact",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "contact[email]"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 5,
+      "thirdPartyEndpoints": 9,
+      "thirdPartyScriptHosts": 17,
+      "inlineDataBlobs": 5,
+      "forms": 2,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/products-companion.png",
+  "renderedHtml": "pages/products-companion.html",
+  "type": "program",
+  "template": "product",
+  "slots": {
+    "product-title": "Companion Blend - sub ONLY",
+    "price": "$15.00",
+    "compare-at-price": null,
+    "variant-options": [
+      {
+        "name": "size",
+        "value": "8oz"
+      },
+      {
+        "name": "size",
+        "value": "2lb"
+      },
+      {
+        "name": "size",
+        "value": "5lb"
+      }
+    ],
+    "variants": [
+      {
+        "id": "35780469571",
+        "label": "8oz - $15.00 USD"
+      },
+      {
+        "id": "35767542083",
+        "label": "2lb - $48.00 USD"
+      },
+      {
+        "id": "35779180035",
+        "label": "5lb - $107.50 USD"
+      }
+    ],
+    "selling-plan": {
+      "vendor": "skio",
+      "present": true
+    },
+    "add-to-cart": {
+      "label": "Add to cart",
+      "action": "/cart/add"
+    },
+    "delivery-countdown": true,
+    "description": {
+      "headings": [],
+      "paragraphs": [
+        "Tasting Notes: Berry, Chocolate, Creamy",
+        "Current Components: 60% Washed Honduras | 40% Natural Ethiopia - Sidama \"Dur Feres\"",
+        "Our Companion Blend is a seasonal blend intended to be enjoyed, like all of our coffees, as both espresso and drip. The components of our blend change seasonally to include the freshest coffees possible, always featuring two coffees that are \"companions\"; similar but different enough to come together and make something more than the sum of their parts.",
+        "No matter what the current components are, we think you'll find this coffee to be the perfect companion to your morning routine, whatever it may be."
+      ],
+      "images": [],
+      "links": []
+    },
+    "accordions": [
+      {
+        "title": "Farm Info",
+        "body": ""
+      },
+      {
+        "title": "Shipping and Fulfilment",
+        "body": "Online orders are roasted on Mondays and Wednesdays, shipping the following day. Merch and equipment only orders are processed on the same days and therefore any orders placed after Wednesday morning will not be processed until the following Monday."
+      }
+    ],
+    "gallery": [
+      "//littlewolf.coffee/cdn/shop/products/LW_CompanionNew_fe5546f6-bdc2-45fb-8937-2e43f6788865_1024x1024.png?v=1669216282"
+    ],
+    "recommendations": [
+      {
+        "title": "Kercha",
+        "price": "From $20.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/kercha?pr_prod_strat=jac&pr_rec_id=47f310572&pr_rec_pid=9220901535921&pr_ref_pid=9398046083&pr_request_id=1300a088-5fa5-4417-9d8a-65253699a42b-1796809288&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/files/LW_Kercha_590x590.png?v=1795450409"
+      },
+      {
+        "title": "Companion Blend",
+        "price": "From $17.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/companion-blend-subscription?pr_prod_strat=e5_desc&pr_rec_id=47f310572&pr_rec_pid=7161503875249&pr_ref_pid=9398046083&pr_request_id=1300a088-5fa5-4417-9d8a-65253699a42b-1796809288&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/products/LW_CompanionNew_590x590.png?v=1669212797"
+      },
+      {
+        "title": "Roaster's Choice - Ethiopia",
+        "price": "From $19.50",
+        "vendor": "Little Wolf Coffee",
+        "tag": null,
+        "href": "/products/roasters-choice-ethiopia?pr_prod_strat=e5_desc&pr_rec_id=47f310572&pr_rec_pid=7576401936561&pr_ref_pid=9398046083&pr_request_id=1300a088-5fa5-4417-9d8a-65253699a42b-1796809288&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_590x590.gif"
+      },
+      {
+        "title": "La Josefina",
+        "price": "From $28.00",
+        "vendor": "Little Wolf Coffee",
+        "tag": "New",
+        "href": "/products/la-josefina-1?pr_prod_strat=e5_desc&pr_rec_id=47f310572&pr_rec_pid=9246032756913&pr_ref_pid=9398046083&pr_request_id=1300a088-5fa5-4417-9d8a-65253699a42b-1796809288&pr_seq=uniform",
+        "image": "//littlewolf.coffee/cdn/shop/files/LW_Josefina26_590x590.png?v=1796140088"
+      }
+    ]
+  }
+}

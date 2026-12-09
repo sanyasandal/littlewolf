@@ -1,0 +1,112 @@
+{
+  "extensions": {
+    "breakpoints": {
+      "containerMaxWidth": "2000px",
+      "probeWidth": 2560,
+      "shellMaxWidth": "2000px",
+      "caps": [
+        {
+          "kind": "shell",
+          "px": 2000,
+          "via": "max-width",
+          "selector": "#little-wolf-coffee-roasters",
+          "pages": [
+            "https://littlewolf.coffee/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1940,
+          "via": "other",
+          "selector": "div.inner.small > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-cloned",
+          "pages": [
+            "https://littlewolf.coffee/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1100,
+          "via": "max-width",
+          "selector": "div.content.featured-products > div.featured-product.with-overlap > a.info > div.container",
+          "pages": [
+            "https://littlewolf.coffee/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 650,
+          "via": "max-width",
+          "selector": "div.layout > div.shopify-section.section-rich-text > div.content.rich-text > div.inner.with-layout-options",
+          "pages": [
+            "https://littlewolf.coffee/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 500,
+          "via": "max-width",
+          "selector": "a.info > div.container > div.left > div.table",
+          "pages": [
+            "https://littlewolf.coffee/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 400,
+          "via": "max-width",
+          "selector": "#shopify-section-header > div.nav.side-nav > div.inner",
+          "pages": [
+            "https://littlewolf.coffee/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 300,
+          "via": "fixed",
+          "selector": "div.bar > div.center > div > a.logo",
+          "pages": [
+            "https://littlewolf.coffee/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 242,
+          "via": "fixed",
+          "selector": "div.menu > ul.root > li > a",
+          "pages": [
+            "https://littlewolf.coffee/"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "url": "https://littlewolf.coffee/",
+          "section": 0,
+          "selector": "#little-wolf-coffee-roasters > a.skip-link",
+          "px": null
+        },
+        {
+          "url": "https://littlewolf.coffee/",
+          "section": 1,
+          "selector": "#shopify-section-header",
+          "px": 400
+        },
+        {
+          "url": "https://littlewolf.coffee/",
+          "section": 2,
+          "selector": "#MainContent",
+          "px": 1940
+        }
+      ],
+      "capRegister": [],
+      "capProvenance": {
+        "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+        "writtenAt": "2026-12-09T09:40:27.536Z",
+        "baseWidth": 1440,
+        "urls": [
+          "https://littlewolf.coffee/"
+        ]
+      }
+    }
+  }
+}

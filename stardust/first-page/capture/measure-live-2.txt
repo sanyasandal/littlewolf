@@ -1,0 +1,132 @@
+measure  https://littlewolf.coffee/
+  widths 1440, 360 · 21 selector(s) · 8 props · first match
+@ 1440px
+  root  scrollWidth  1440  viewport 1440  scrollHeight   3468
+  #slick-slide00 h1
+       x -1360  y    319  w  1280  h   132  vis  "Good Coffee & Companions"
+      block; 1280px; 132px; 0px 0px 10px; 0px; 65px; 66px; baseline
+  #slick-slide00 .cell
+       x -1410  y    195  w  1380  h   400  vis  "Good Coffee & Companions"
+      table-cell; 1380px; 400px; 0px; 0px 50px; 16px; normal; middle
+  .header .relative .bar .left a
+       x    19  y     46  w    30  h    18  vis  ""
+      inline; auto; auto; 0px; 0px; 16px; 0px; baseline
+  .header .relative .bar .left a i
+       x    19  y     41  w    30  h    30  vis  ""
+      inline-block; 30px; 30px; 0px; 0px; 30px; 30px; middle
+  .header .relative .bar .right a.icon-search
+       x  1351  y     39  w    30  h    30  vis  ""
+      block; 30px; 30px; 0px 0px 0px 10px; 0px; 16px; 0px; baseline
+  .rich-text .inner
+       x   395  y    625  w   650  h   179  vis  "We source the highest quality coffee an…"
+      block; 650px; 179px; 0px 335px; 30px 0px; 16px; normal; baseline
+  .rich-text .rte
+       x   395  y    655  w   650  h   119  vis  "We source the highest quality coffee an…"
+      block; 650px; 119px; 0px; 0px; 15px; 28px; baseline
+  .featured-product .info .cell > div [1 of 6]
+       x   250  y   1049  w   500  h    66  vis  "Coffee"
+      block; 500px; 66px; 0px; 0px; 16px; normal; baseline
+  .featured-product .title.mobile [1 of 3]
+       x     0  y      0  w     0  h     0  hid  "Coffee"
+      none; auto; auto; 0px; 0px; 65px; 66px; baseline
+  .featured-product .price [1 of 3]
+       x   250  y   1125  w   500  h     0  vis  ""
+      block; 500px; 0px; 10px 0px 0px; 0px; 40px; normal; baseline
+  .featured-product .button [1 of 3]
+       x   250  y   1145  w   500  h    74  vis  "Shop now"
+      block; 500px; 74px; 30px 0px 0px; 0px; 16px; normal; baseline
+  .featured-product .shape-wrapper [1 of 3]
+       x   250  y   1145  w    70  h    70  vis  "Shop now"
+      inline-block; 70px; 70px; 0px; 0px; 16px; normal; baseline
+  .map .info > div
+       x   120  y   2964  w   240  h   125  vis  "129 High Street Ipswich, MA 01938 978-5…"
+      block; 240px; 125px; 0px; 0px; 16px; normal; baseline
+  .map .info p:last-child
+       x   120  y   3064  w   240  h    25  vis  "Sat - Sun 8am - 3pm"
+      block; 240px; 25px; 0px 0px 20px; 0px; 15px; 25px; baseline
+  .footer form .table
+       x   940  y   3334  w   360  h    35  vis  ""
+      table; 360px; 35px; 0px; 0px; 16px; normal; baseline
+  .footer .connect
+       x   500  y   3334  w   420  h    41  vis  ""
+      block; 419.953px; 41px; 0px; 0px; 15px; 24px; baseline
+  .footer .col ul
+       x    60  y   3334  w   420  h    52  vis  "Wholesale Inquiry Contact Us"
+      block; 419.953px; 52px; 0px; 0px; 16px; normal; baseline
+  .footer .bottom .right .text
+       x   775  y   3435  w   605  h    18  vis  "Powered by Shopify"
+      block; 604.766px; 18px; 0px; 0px; 14px; 18px; baseline
+  #MainContent
+       x     0  y    165  w  1440  h  3303  vis  "Previous Shop Merch Good Coffee & Compa…"
+      flex; 1440px; 3303px; 0px; 0px; 16px; normal; baseline
+  .main .layout
+       x     0  y    165  w  1440  h  3104  vis  "Previous Shop Merch Good Coffee & Compa…"
+      flex; 1440px; 3104px; 0px; 0px; 16px; normal; baseline
+  .slideshow .inner
+       x     0  y    195  w  1440  h   400  vis  "Previous Shop Merch Good Coffee & Compa…"
+      block; 1440px; 400px; 0px; 0px; 16px; normal; baseline
+@ 360px
+  root  scrollWidth   360  viewport 360  scrollHeight   3820
+  #slick-slide00 h1
+       x  -330  y    220  w   300  h    80  vis  "Good Coffee & Companions"
+      block; 300px; 80px; 0px 0px 10px; 0px; 35px; 40px; baseline
+  #slick-slide00 .cell
+       x  -330  y    120  w   300  h   300  vis  "Good Coffee & Companions"
+      table-cell; 300px; 300px; 0px; 0px; 16px; normal; middle
+  .header .relative .bar .left a
+       x    10  y     46  w    30  h    18  vis  ""
+      inline; auto; auto; 0px; 0px; 16px; 0px; baseline
+  .header .relative .bar .left a i
+       x    10  y     41  w    30  h    30  vis  ""
+      inline-block; 30px; 30px; 0px; 0px; 30px; 30px; middle
+  .header .relative .bar .right a.icon-search
+       x   310  y     39  w    30  h    30  vis  ""
+      block; 30px; 30px; 0px 0px 0px 10px; 0px; 16px; 0px; baseline
+  .rich-text .inner
+       x    30  y    450  w   300  h   235  vis  "We source the highest quality coffee an…"
+      block; 300px; 235px; 0px; 30px 0px; 16px; normal; baseline
+  .rich-text .rte
+       x    30  y    480  w   300  h   175  vis  "We source the highest quality coffee an…"
+      block; 300px; 175px; 0px; 0px; 15px; 28px; baseline
+  .featured-product .info .cell > div [1 of 6]
+       x    30  y   1117  w   300  h    58  vis  "Coffee"
+      block; 300px; 58px; 0px; 0px; 16px; normal; baseline
+  .featured-product .title.mobile [1 of 3]
+       x    30  y   1117  w   300  h    40  vis  "Coffee"
+      block; 300px; 40px; 0px; 0px; 36px; 40px; baseline
+  .featured-product .price [1 of 3]
+       x   180  y   1171  w     0  h     0  vis  ""
+      inline-block; 0px; 0px; 10px 0px 0px; 0px; 30px; 34px; baseline
+  .featured-product .button [1 of 3]
+       x    30  y   1205  w   300  h    74  vis  "Shop now"
+      block; 300px; 74px; 30px 0px 0px; 0px; 16px; normal; baseline
+  .featured-product .shape-wrapper [1 of 3]
+       x   145  y   1205  w    70  h    70  vis  "Shop now"
+      inline-block; 70px; 70px; 0px; 0px; 16px; normal; baseline
+  .map .info > div
+       x    30  y   3060  w   300  h   160  vis  "129 High Street Ipswich, MA 01938 978-5…"
+      block; 300px; 160px; 0px; 0px; 16px; normal; baseline
+  .map .info p:last-child
+       x    30  y   3188  w   300  h    32  vis  "Sat - Sun 8am - 3pm"
+      block; 300px; 32px; 0px 0px 20px; 0px; 22px; 32px; baseline
+  .footer form .table
+       x    30  y   3655  w   300  h    35  vis  ""
+      table; 300px; 35px; 0px; 0px; 16px; normal; baseline
+  .footer .connect
+       x    30  y   3549  w   300  h    41  vis  ""
+      block; 300px; 41px; 0px; 0px; 15px; 24px; baseline
+  .footer .col ul
+       x    30  y   3420  w   300  h    56  vis  "Wholesale Inquiry Contact Us"
+      block; 300px; 56px; 0px; 0px; 16px; normal; baseline
+  .footer .bottom .right .text
+       x    15  y   3787  w   330  h    18  vis  "Powered by Shopify"
+      block; 330px; 18px; 4px 0px 0px; 0px; 14px; 18px; baseline
+  #MainContent
+       x     0  y     90  w   360  h  3729  vis  "Previous Shop Merch Good Coffee & Compa…"
+      flex; 360px; 3729.3px; 0px; 0px; 16px; normal; baseline
+  .main .layout
+       x     0  y     90  w   360  h  3219  vis  "Previous Shop Merch Good Coffee & Compa…"
+      flex; 360px; 3219.3px; 0px; 0px; 16px; normal; baseline
+  .slideshow .inner
+       x     0  y    120  w   360  h   300  vis  "Previous Shop Merch Good Coffee & Compa…"
+      block; 360px; 300px; 0px; 0px; 16px; normal; baseline

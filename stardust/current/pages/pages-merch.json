@@ -1,0 +1,771 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-09T09:41:21.839Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "pages-merch",
+  "url": "https://littlewolf.coffee/pages/merch",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-09T09:41:21.839Z",
+  "finalUrl": "https://littlewolf.coffee/pages/merch",
+  "title": "Merch – Little Wolf Coffee",
+  "description": null,
+  "og": {
+    "title": "Merch",
+    "description": "Little Wolf Coffee Roasters is a specialty coffee roaster based out of \nIpswich, MA dedicated to helping you fall in love with coffee all over \nagain. We roast small, micro, batches of coffee from the best micro-lots and farms across the world. All of our coffee is seasonal and roasted with artisan care. ",
+    "image": "http://littlewolf.coffee/cdn/shop/files/Wolf_Motorcycle.png?v=1613727898",
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Let's Talk!"
+    },
+    {
+      "tag": "h1",
+      "text": "Connect with us"
+    },
+    {
+      "tag": "h1",
+      "text": "Sign up to our mailing list"
+    }
+  ],
+  "body": [
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Sign in",
+    "Coffee",
+    "Merch",
+    "Subscriptions",
+    "FAQ",
+    "Wholesale",
+    "Careers",
+    "Locations",
+    "About",
+    "Wholesale Inquiry",
+    "Contact Us"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "Sign in",
+      "href": "/a/account/login"
+    },
+    {
+      "label": "0",
+      "href": "/cart"
+    },
+    {
+      "label": "Coffee",
+      "href": "/collections/coffee"
+    },
+    {
+      "label": "Merch",
+      "href": "/pages/merch"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "/pages/subscriptions-1"
+    },
+    {
+      "label": "FAQ",
+      "href": "/pages/faq"
+    },
+    {
+      "label": "Wholesale",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "label": "Locations",
+      "href": "/pages/cafe"
+    },
+    {
+      "label": "About",
+      "href": "/pages/about-us"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-product_34WdHj .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/candle_660x660.png?v=1794841286); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/candle_660x660.png?v=1794841286') 1x, url('//littlewolf.coffee/cdn/shop/files/candle_660x660@2x.png?v=1794841286') 2x, url('//littlewolf.coffee/cdn/shop/files/candle_660x660@3x.png?v=1794841286') 3x, url('//littlewolf.coffee/cdn/shop/files/candle.png?v=1794841286') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-product_34WdHj .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/candle_512x.png?v=1794841286); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/candle_512x.png?v=1794841286') 1x, url('//littlewolf.coffee/cdn/shop/files/candle_512x@2x.png?v=1794841286') 2x, url('//littlewolf.coffee/cdn/shop/files/candle_512x@3x.png?v=1794841286') 3x, url('//littlewolf.coffee/cdn/shop/files/candle.png?v=1794841286') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-product_34WdHj .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/candle_384x.png?v=1794841286); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/candle_384x.png?v=1794841286') 1x, url('//littlewolf.coffee/cdn/shop/files/candle_384x@2x.png?v=1794841286') 2x, url('//littlewolf.coffee/cdn/shop/files/candle_384x@3x.png?v=1794841286') 3x, url('//littlewolf.coffee/cdn/shop/files/candle.png?v=1794841286') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-product_34WdHj .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/candle_620x.png?v=1794841286); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/candle_620x.png?v=1794841286') 1x, url('//littlewolf.coffee/cdn/shop/files/candle_620x@2x.png?v=1794841286') 2x, url('//littlewolf.coffee/cdn/shop/files/candle_620x@3x.png?v=1794841286') 3x, url('//littlewolf.coffee/cdn/shop/files/candle.png?v=1794841286') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-product_34WdHj .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/candle_512x.png?v=1794841286); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/candle_512x.png?v=1794841286') 1x, url('//littlewolf.coffee/cdn/shop/files/candle_512x@2x.png?v=1794841286') 2x, url('//littlewolf.coffee/cdn/shop/files/candle_512x@3x.png?v=1794841286') 3x, url('//littlewolf.coffee/cdn/shop/files/candle.png?v=1794841286') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-product_34WdHj .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/candle_375x.png?v=1794841286); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/candle_375x.png?v=1794841286') 1x, url('//littlewolf.coffee/cdn/shop/files/candle_375x@2x.png?v=1794841286') 2x, url('//littlewolf.coffee/cdn/shop/files/candle_375x@3x.png?v=1794841286') 3x, url('//littlewolf.coffee/cdn/shop/files/candle.png?v=1794841286') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-product_34WdHj{ height: calc((100vw - 30px) * 1.501466275659824); } }",
+      "href": "/products/little-wolf-candle"
+    },
+    {
+      "label": "Little Wolf Candle Little Wolf Candle $35.00 Shopnow",
+      "href": "/products/little-wolf-candle"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-product_9Gqy7R .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/2025ornament_660x660.png?v=1765227073); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/2025ornament_660x660.png?v=1765227073') 1x, url('//littlewolf.coffee/cdn/shop/files/2025ornament_660x660@2x.png?v=1765227073') 2x, url('//littlewolf.coffee/cdn/shop/files/2025ornament_660x660@3x.png?v=1765227073') 3x, url('//littlewolf.coffee/cdn/shop/files/2025ornament.png?v=1765227073') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-product_9Gqy7R .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/2025ornament_512x.png?v=1765227073); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/2025ornament_512x.png?v=1765227073') 1x, url('//littlewolf.coffee/cdn/shop/files/2025ornament_512x@2x.png?v=1765227073') 2x, url('//littlewolf.coffee/cdn/shop/files/2025ornament_512x@3x.png?v=1765227073') 3x, url('//littlewolf.coffee/cdn/shop/files/2025ornament.png?v=1765227073') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-product_9Gqy7R .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/2025ornament_384x.png?v=1765227073); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/2025ornament_384x.png?v=1765227073') 1x, url('//littlewolf.coffee/cdn/shop/files/2025ornament_384x@2x.png?v=1765227073') 2x, url('//littlewolf.coffee/cdn/shop/files/2025ornament_384x@3x.png?v=1765227073') 3x, url('//littlewolf.coffee/cdn/shop/files/2025ornament.png?v=1765227073') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-product_9Gqy7R .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/2025ornament_620x.png?v=1765227073); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/2025ornament_620x.png?v=1765227073') 1x, url('//littlewolf.coffee/cdn/shop/files/2025ornament_620x@2x.png?v=1765227073') 2x, url('//littlewolf.coffee/cdn/shop/files/2025ornament_620x@3x.png?v=1765227073') 3x, url('//littlewolf.coffee/cdn/shop/files/2025ornament.png?v=1765227073') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-product_9Gqy7R .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/2025ornament_512x.png?v=1765227073); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/2025ornament_512x.png?v=1765227073') 1x, url('//littlewolf.coffee/cdn/shop/files/2025ornament_512x@2x.png?v=1765227073') 2x, url('//littlewolf.coffee/cdn/shop/files/2025ornament_512x@3x.png?v=1765227073') 3x, url('//littlewolf.coffee/cdn/shop/files/2025ornament.png?v=1765227073') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-product_9Gqy7R .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/2025ornament_375x.png?v=1765227073); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/2025ornament_375x.png?v=1765227073') 1x, url('//littlewolf.coffee/cdn/shop/files/2025ornament_375x@2x.png?v=1765227073') 2x, url('//littlewolf.coffee/cdn/shop/files/2025ornament_375x@3x.png?v=1765227073') 3x, url('//littlewolf.coffee/cdn/shop/files/2025ornament.png?v=1765227073') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-product_9Gqy7R{ height: calc((100vw - 30px) * 1.3839285714285714); } }",
+      "href": "/products/logo-ornament"
+    },
+    {
+      "label": "Logo Ornament Logo Ornament $13.50 Shopnow",
+      "href": "/products/logo-ornament"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-product_PixJ6j .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/light-green-front_660x660.png?v=1767125969); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/light-green-front_660x660.png?v=1767125969') 1x, url('//littlewolf.coffee/cdn/shop/products/light-green-front_660x660@2x.png?v=1767125969') 2x, url('//littlewolf.coffee/cdn/shop/products/light-green-front_660x660@3x.png?v=1767125969') 3x, url('//littlewolf.coffee/cdn/shop/products/light-green-front.png?v=1767125969') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-product_PixJ6j .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/light-green-front_512x.png?v=1767125969); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/light-green-front_512x.png?v=1767125969') 1x, url('//littlewolf.coffee/cdn/shop/products/light-green-front_512x@2x.png?v=1767125969') 2x, url('//littlewolf.coffee/cdn/shop/products/light-green-front_512x@3x.png?v=1767125969') 3x, url('//littlewolf.coffee/cdn/shop/products/light-green-front.png?v=1767125969') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-product_PixJ6j .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/light-green-front_384x.png?v=1767125969); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/light-green-front_384x.png?v=1767125969') 1x, url('//littlewolf.coffee/cdn/shop/products/light-green-front_384x@2x.png?v=1767125969') 2x, url('//littlewolf.coffee/cdn/shop/products/light-green-front_384x@3x.png?v=1767125969') 3x, url('//littlewolf.coffee/cdn/shop/products/light-green-front.png?v=1767125969') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-product_PixJ6j .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/light-green-front_620x.png?v=1767125969); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/light-green-front_620x.png?v=1767125969') 1x, url('//littlewolf.coffee/cdn/shop/products/light-green-front_620x@2x.png?v=1767125969') 2x, url('//littlewolf.coffee/cdn/shop/products/light-green-front_620x@3x.png?v=1767125969') 3x, url('//littlewolf.coffee/cdn/shop/products/light-green-front.png?v=1767125969') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-product_PixJ6j .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/light-green-front_512x.png?v=1767125969); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/light-green-front_512x.png?v=1767125969') 1x, url('//littlewolf.coffee/cdn/shop/products/light-green-front_512x@2x.png?v=1767125969') 2x, url('//littlewolf.coffee/cdn/shop/products/light-green-front_512x@3x.png?v=1767125969') 3x, url('//littlewolf.coffee/cdn/shop/products/light-green-front.png?v=1767125969') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-product_PixJ6j .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/light-green-front_375x.png?v=1767125969); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/light-green-front_375x.png?v=1767125969') 1x, url('//littlewolf.coffee/cdn/shop/products/light-green-front_375x@2x.png?v=1767125969') 2x, url('//littlewolf.coffee/cdn/shop/products/light-green-front_375x@3x.png?v=1767125969') 3x, url('//littlewolf.coffee/cdn/shop/products/light-green-front.png?v=1767125969') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-product_PixJ6j{ height: calc((100vw - 30px) * 1.5004840271055178); } }",
+      "href": "/products/little-wolf-mug"
+    },
+    {
+      "label": "Little Wolf 12oz Mug Little Wolf 12oz Mug $25.00 Shopnow",
+      "href": "/products/little-wolf-mug"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-4e97d605-c471-4dfd-b9e2-fea2509f4768 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/NavyHat_660x660.png?v=1765370878); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/NavyHat_660x660.png?v=1765370878') 1x, url('//littlewolf.coffee/cdn/shop/files/NavyHat_660x660@2x.png?v=1765370878') 2x, url('//littlewolf.coffee/cdn/shop/files/NavyHat_660x660@3x.png?v=1765370878') 3x, url('//littlewolf.coffee/cdn/shop/files/NavyHat.png?v=1765370878') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-4e97d605-c471-4dfd-b9e2-fea2509f4768 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/NavyHat_512x.png?v=1765370878); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/NavyHat_512x.png?v=1765370878') 1x, url('//littlewolf.coffee/cdn/shop/files/NavyHat_512x@2x.png?v=1765370878') 2x, url('//littlewolf.coffee/cdn/shop/files/NavyHat_512x@3x.png?v=1765370878') 3x, url('//littlewolf.coffee/cdn/shop/files/NavyHat.png?v=1765370878') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-4e97d605-c471-4dfd-b9e2-fea2509f4768 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/NavyHat_384x.png?v=1765370878); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/NavyHat_384x.png?v=1765370878') 1x, url('//littlewolf.coffee/cdn/shop/files/NavyHat_384x@2x.png?v=1765370878') 2x, url('//littlewolf.coffee/cdn/shop/files/NavyHat_384x@3x.png?v=1765370878') 3x, url('//littlewolf.coffee/cdn/shop/files/NavyHat.png?v=1765370878') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-4e97d605-c471-4dfd-b9e2-fea2509f4768 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/NavyHat_620x.png?v=1765370878); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/NavyHat_620x.png?v=1765370878') 1x, url('//littlewolf.coffee/cdn/shop/files/NavyHat_620x@2x.png?v=1765370878') 2x, url('//littlewolf.coffee/cdn/shop/files/NavyHat_620x@3x.png?v=1765370878') 3x, url('//littlewolf.coffee/cdn/shop/files/NavyHat.png?v=1765370878') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-4e97d605-c471-4dfd-b9e2-fea2509f4768 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/NavyHat_512x.png?v=1765370878); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/NavyHat_512x.png?v=1765370878') 1x, url('//littlewolf.coffee/cdn/shop/files/NavyHat_512x@2x.png?v=1765370878') 2x, url('//littlewolf.coffee/cdn/shop/files/NavyHat_512x@3x.png?v=1765370878') 3x, url('//littlewolf.coffee/cdn/shop/files/NavyHat.png?v=1765370878') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-4e97d605-c471-4dfd-b9e2-fea2509f4768 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/NavyHat_375x.png?v=1765370878); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/NavyHat_375x.png?v=1765370878') 1x, url('//littlewolf.coffee/cdn/shop/files/NavyHat_375x@2x.png?v=1765370878') 2x, url('//littlewolf.coffee/cdn/shop/files/NavyHat_375x@3x.png?v=1765370878') 3x, url('//littlewolf.coffee/cdn/shop/files/NavyHat.png?v=1765370878') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-4e97d605-c471-4dfd-b9e2-fea2509f4768{ height: calc((100vw - 30px) * 1.3839285714285714); } }",
+      "href": "/products/little-wolf-baseball-hat"
+    },
+    {
+      "label": "Baseball Hat Baseball Hat $22.00 Shopnow",
+      "href": "/products/little-wolf-baseball-hat"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-00e7fad1-f957-4b4f-8200-5f4c5da3da07 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/crewSweater_660x660.png?v=1597351379); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/crewSweater_660x660.png?v=1597351379') 1x, url('//littlewolf.coffee/cdn/shop/products/crewSweater_660x660@2x.png?v=1597351379') 2x, url('//littlewolf.coffee/cdn/shop/products/crewSweater_660x660@3x.png?v=1597351379') 3x, url('//littlewolf.coffee/cdn/shop/products/crewSweater.png?v=1597351379') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-00e7fad1-f957-4b4f-8200-5f4c5da3da07 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/crewSweater_512x.png?v=1597351379); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/crewSweater_512x.png?v=1597351379') 1x, url('//littlewolf.coffee/cdn/shop/products/crewSweater_512x@2x.png?v=1597351379') 2x, url('//littlewolf.coffee/cdn/shop/products/crewSweater_512x@3x.png?v=1597351379') 3x, url('//littlewolf.coffee/cdn/shop/products/crewSweater.png?v=1597351379') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-00e7fad1-f957-4b4f-8200-5f4c5da3da07 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/crewSweater_384x.png?v=1597351379); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/crewSweater_384x.png?v=1597351379') 1x, url('//littlewolf.coffee/cdn/shop/products/crewSweater_384x@2x.png?v=1597351379') 2x, url('//littlewolf.coffee/cdn/shop/products/crewSweater_384x@3x.png?v=1597351379') 3x, url('//littlewolf.coffee/cdn/shop/products/crewSweater.png?v=1597351379') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-00e7fad1-f957-4b4f-8200-5f4c5da3da07 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/crewSweater_620x.png?v=1597351379); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/crewSweater_620x.png?v=1597351379') 1x, url('//littlewolf.coffee/cdn/shop/products/crewSweater_620x@2x.png?v=1597351379') 2x, url('//littlewolf.coffee/cdn/shop/products/crewSweater_620x@3x.png?v=1597351379') 3x, url('//littlewolf.coffee/cdn/shop/products/crewSweater.png?v=1597351379') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-00e7fad1-f957-4b4f-8200-5f4c5da3da07 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/crewSweater_512x.png?v=1597351379); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/crewSweater_512x.png?v=1597351379') 1x, url('//littlewolf.coffee/cdn/shop/products/crewSweater_512x@2x.png?v=1597351379') 2x, url('//littlewolf.coffee/cdn/shop/products/crewSweater_512x@3x.png?v=1597351379') 3x, url('//littlewolf.coffee/cdn/shop/products/crewSweater.png?v=1597351379') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-00e7fad1-f957-4b4f-8200-5f4c5da3da07 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/crewSweater_375x.png?v=1597351379); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/crewSweater_375x.png?v=1597351379') 1x, url('//littlewolf.coffee/cdn/shop/products/crewSweater_375x@2x.png?v=1597351379') 2x, url('//littlewolf.coffee/cdn/shop/products/crewSweater_375x@3x.png?v=1597351379') 3x, url('//littlewolf.coffee/cdn/shop/products/crewSweater.png?v=1597351379') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-00e7fad1-f957-4b4f-8200-5f4c5da3da07{ height: calc((100vw - 30px) * 1.3333333333333333); } }",
+      "href": "/products/crewneck-sweater"
+    },
+    {
+      "label": "Crewneck Sweater Crewneck Sweater From $43.00 Shopnow",
+      "href": "/products/crewneck-sweater"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-13c1d385-a3ca-4b75-9d3c-1a5abfa074b6 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_660x660.png?v=1763478720); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_660x660.png?v=1763478720') 1x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_660x660@2x.png?v=1763478720') 2x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_660x660@3x.png?v=1763478720') 3x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296.png?v=1763478720') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-13c1d385-a3ca-4b75-9d3c-1a5abfa074b6 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_512x.png?v=1763478720); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_512x.png?v=1763478720') 1x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_512x@2x.png?v=1763478720') 2x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_512x@3x.png?v=1763478720') 3x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296.png?v=1763478720') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-13c1d385-a3ca-4b75-9d3c-1a5abfa074b6 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_384x.png?v=1763478720); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_384x.png?v=1763478720') 1x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_384x@2x.png?v=1763478720') 2x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_384x@3x.png?v=1763478720') 3x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296.png?v=1763478720') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-13c1d385-a3ca-4b75-9d3c-1a5abfa074b6 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_620x.png?v=1763478720); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_620x.png?v=1763478720') 1x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_620x@2x.png?v=1763478720') 2x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_620x@3x.png?v=1763478720') 3x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296.png?v=1763478720') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-13c1d385-a3ca-4b75-9d3c-1a5abfa074b6 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_512x.png?v=1763478720); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_512x.png?v=1763478720') 1x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_512x@2x.png?v=1763478720') 2x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_512x@3x.png?v=1763478720') 3x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296.png?v=1763478720') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-13c1d385-a3ca-4b75-9d3c-1a5abfa074b6 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_375x.png?v=1763478720); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_375x.png?v=1763478720') 1x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_375x@2x.png?v=1763478720') 2x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_375x@3x.png?v=1763478720') 3x, url('//littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296.png?v=1763478720') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-13c1d385-a3ca-4b75-9d3c-1a5abfa074b6{ height: calc((100vw - 30px) * 1.3839285714285714); } }",
+      "href": "/products/little-wolf-logo-hoodie"
+    },
+    {
+      "label": "Logo Hoodie Logo Hoodie From $57.50 Shopnow",
+      "href": "/products/little-wolf-logo-hoodie"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-fae2296e-747f-401b-aa2f-7c7407b0de07 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/newbluepockettee_660x660.png?v=1638905363); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_660x660.png?v=1638905363') 1x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_660x660@2x.png?v=1638905363') 2x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_660x660@3x.png?v=1638905363') 3x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee.png?v=1638905363') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-fae2296e-747f-401b-aa2f-7c7407b0de07 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/newbluepockettee_512x.png?v=1638905363); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_512x.png?v=1638905363') 1x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_512x@2x.png?v=1638905363') 2x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_512x@3x.png?v=1638905363') 3x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee.png?v=1638905363') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-fae2296e-747f-401b-aa2f-7c7407b0de07 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/newbluepockettee_384x.png?v=1638905363); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_384x.png?v=1638905363') 1x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_384x@2x.png?v=1638905363') 2x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_384x@3x.png?v=1638905363') 3x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee.png?v=1638905363') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-fae2296e-747f-401b-aa2f-7c7407b0de07 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/newbluepockettee_620x.png?v=1638905363); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_620x.png?v=1638905363') 1x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_620x@2x.png?v=1638905363') 2x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_620x@3x.png?v=1638905363') 3x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee.png?v=1638905363') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-fae2296e-747f-401b-aa2f-7c7407b0de07 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/newbluepockettee_512x.png?v=1638905363); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_512x.png?v=1638905363') 1x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_512x@2x.png?v=1638905363') 2x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_512x@3x.png?v=1638905363') 3x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee.png?v=1638905363') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-fae2296e-747f-401b-aa2f-7c7407b0de07 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/newbluepockettee_375x.png?v=1638905363); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_375x.png?v=1638905363') 1x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_375x@2x.png?v=1638905363') 2x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee_375x@3x.png?v=1638905363') 3x, url('//littlewolf.coffee/cdn/shop/products/newbluepockettee.png?v=1638905363') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-fae2296e-747f-401b-aa2f-7c7407b0de07{ height: calc((100vw - 30px) * 1.5003750937734435); } }",
+      "href": "/products/little-wolf-pocket-tee"
+    },
+    {
+      "label": "Pocket Tee Pocket Tee From $25.50 Shopnow",
+      "href": "/products/little-wolf-pocket-tee"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-17c67d3d-f59a-4fa8-939a-0353ed0e161e .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/IMG-2609_660x660.png?v=1605887681); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/IMG-2609_660x660.png?v=1605887681') 1x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609_660x660@2x.png?v=1605887681') 2x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609_660x660@3x.png?v=1605887681') 3x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609.png?v=1605887681') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-17c67d3d-f59a-4fa8-939a-0353ed0e161e .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/IMG-2609_512x.png?v=1605887681); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/IMG-2609_512x.png?v=1605887681') 1x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609_512x@2x.png?v=1605887681') 2x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609_512x@3x.png?v=1605887681') 3x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609.png?v=1605887681') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-17c67d3d-f59a-4fa8-939a-0353ed0e161e .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/IMG-2609_384x.png?v=1605887681); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/IMG-2609_384x.png?v=1605887681') 1x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609_384x@2x.png?v=1605887681') 2x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609_384x@3x.png?v=1605887681') 3x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609.png?v=1605887681') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-17c67d3d-f59a-4fa8-939a-0353ed0e161e .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/IMG-2609_620x.png?v=1605887681); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/IMG-2609_620x.png?v=1605887681') 1x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609_620x@2x.png?v=1605887681') 2x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609_620x@3x.png?v=1605887681') 3x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609.png?v=1605887681') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-17c67d3d-f59a-4fa8-939a-0353ed0e161e .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/IMG-2609_512x.png?v=1605887681); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/IMG-2609_512x.png?v=1605887681') 1x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609_512x@2x.png?v=1605887681') 2x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609_512x@3x.png?v=1605887681') 3x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609.png?v=1605887681') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-17c67d3d-f59a-4fa8-939a-0353ed0e161e .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/IMG-2609_375x.png?v=1605887681); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/IMG-2609_375x.png?v=1605887681') 1x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609_375x@2x.png?v=1605887681') 2x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609_375x@3x.png?v=1605887681') 3x, url('//littlewolf.coffee/cdn/shop/products/IMG-2609.png?v=1605887681') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-17c67d3d-f59a-4fa8-939a-0353ed0e161e{ height: calc((100vw - 30px) * 1.4965312190287414); } }",
+      "href": "/products/little-wolf-gas-station-tee"
+    },
+    {
+      "label": "Gas Station Tee Gas Station Tee From $25.50 Shopnow",
+      "href": "/products/little-wolf-gas-station-tee"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-product_3PVxBq .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_660x660.jpg?v=1732646183); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_660x660.jpg?v=1732646183') 1x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_660x660@2x.jpg?v=1732646183') 2x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_660x660@3x.jpg?v=1732646183') 3x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd.jpg?v=1732646183') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-product_3PVxBq .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_512x.jpg?v=1732646183); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_512x.jpg?v=1732646183') 1x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_512x@2x.jpg?v=1732646183') 2x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_512x@3x.jpg?v=1732646183') 3x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd.jpg?v=1732646183') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-product_3PVxBq .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_384x.jpg?v=1732646183); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_384x.jpg?v=1732646183') 1x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_384x@2x.jpg?v=1732646183') 2x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_384x@3x.jpg?v=1732646183') 3x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd.jpg?v=1732646183') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-product_3PVxBq .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_620x.jpg?v=1732646183); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_620x.jpg?v=1732646183') 1x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_620x@2x.jpg?v=1732646183') 2x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_620x@3x.jpg?v=1732646183') 3x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd.jpg?v=1732646183') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-product_3PVxBq .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_512x.jpg?v=1732646183); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_512x.jpg?v=1732646183') 1x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_512x@2x.jpg?v=1732646183') 2x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_512x@3x.jpg?v=1732646183') 3x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd.jpg?v=1732646183') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-product_3PVxBq .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_375x.jpg?v=1732646183); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_375x.jpg?v=1732646183') 1x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_375x@2x.jpg?v=1732646183') 2x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_375x@3x.jpg?v=1732646183') 3x, url('//littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd.jpg?v=1732646183') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-product_3PVxBq{ height: calc((100vw - 30px) * 1.0); } }",
+      "href": "/products/xbloom-studio"
+    },
+    {
+      "label": "xBloom Studio xBloom Studio $599.00 Shopnow",
+      "href": "/products/xbloom-studio"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-product_8UxybX .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_660x660.png?v=1735656332); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_660x660.png?v=1735656332') 1x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_660x660@2x.png?v=1735656332') 2x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_660x660@3x.png?v=1735656332') 3x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront.png?v=1735656332') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-product_8UxybX .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_512x.png?v=1735656332); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_512x.png?v=1735656332') 1x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_512x@2x.png?v=1735656332') 2x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_512x@3x.png?v=1735656332') 3x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront.png?v=1735656332') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-product_8UxybX .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_384x.png?v=1735656332); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_384x.png?v=1735656332') 1x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_384x@2x.png?v=1735656332') 2x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_384x@3x.png?v=1735656332') 3x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront.png?v=1735656332') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-product_8UxybX .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_620x.png?v=1735656332); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_620x.png?v=1735656332') 1x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_620x@2x.png?v=1735656332') 2x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_620x@3x.png?v=1735656332') 3x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront.png?v=1735656332') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-product_8UxybX .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_512x.png?v=1735656332); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_512x.png?v=1735656332') 1x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_512x@2x.png?v=1735656332') 2x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_512x@3x.png?v=1735656332') 3x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront.png?v=1735656332') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-product_8UxybX .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_375x.png?v=1735656332); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_375x.png?v=1735656332') 1x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_375x@2x.png?v=1735656332') 2x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront_375x@3x.png?v=1735656332') 3x, url('//littlewolf.coffee/cdn/shop/files/8ozCrCoFront.png?v=1735656332') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-product_8UxybX{ height: calc((100vw - 30px) * 1.5003750937734435); } }",
+      "href": "/products/winter-little-wolf-mug-8oz"
+    },
+    {
+      "label": "Winter Little Wolf Mug 8oz Winter Little Wolf Mug 8oz $31.50 Shopnow",
+      "href": "/products/winter-little-wolf-mug-8oz"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-product_bCEQbg .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/Carter24_660x660.png?v=1733152254); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/Carter24_660x660.png?v=1733152254') 1x, url('//littlewolf.coffee/cdn/shop/files/Carter24_660x660@2x.png?v=1733152254') 2x, url('//littlewolf.coffee/cdn/shop/files/Carter24_660x660@3x.png?v=1733152254') 3x, url('//littlewolf.coffee/cdn/shop/files/Carter24.png?v=1733152254') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-product_bCEQbg .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/Carter24_512x.png?v=1733152254); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/Carter24_512x.png?v=1733152254') 1x, url('//littlewolf.coffee/cdn/shop/files/Carter24_512x@2x.png?v=1733152254') 2x, url('//littlewolf.coffee/cdn/shop/files/Carter24_512x@3x.png?v=1733152254') 3x, url('//littlewolf.coffee/cdn/shop/files/Carter24.png?v=1733152254') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-product_bCEQbg .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/Carter24_384x.png?v=1733152254); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/Carter24_384x.png?v=1733152254') 1x, url('//littlewolf.coffee/cdn/shop/files/Carter24_384x@2x.png?v=1733152254') 2x, url('//littlewolf.coffee/cdn/shop/files/Carter24_384x@3x.png?v=1733152254') 3x, url('//littlewolf.coffee/cdn/shop/files/Carter24.png?v=1733152254') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-product_bCEQbg .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/Carter24_620x.png?v=1733152254); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/Carter24_620x.png?v=1733152254') 1x, url('//littlewolf.coffee/cdn/shop/files/Carter24_620x@2x.png?v=1733152254') 2x, url('//littlewolf.coffee/cdn/shop/files/Carter24_620x@3x.png?v=1733152254') 3x, url('//littlewolf.coffee/cdn/shop/files/Carter24.png?v=1733152254') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-product_bCEQbg .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/Carter24_512x.png?v=1733152254); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/Carter24_512x.png?v=1733152254') 1x, url('//littlewolf.coffee/cdn/shop/files/Carter24_512x@2x.png?v=1733152254') 2x, url('//littlewolf.coffee/cdn/shop/files/Carter24_512x@3x.png?v=1733152254') 3x, url('//littlewolf.coffee/cdn/shop/files/Carter24.png?v=1733152254') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-product_bCEQbg .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/Carter24_375x.png?v=1733152254); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/Carter24_375x.png?v=1733152254') 1x, url('//littlewolf.coffee/cdn/shop/files/Carter24_375x@2x.png?v=1733152254') 2x, url('//littlewolf.coffee/cdn/shop/files/Carter24_375x@3x.png?v=1733152254') 3x, url('//littlewolf.coffee/cdn/shop/files/Carter24.png?v=1733152254') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-product_bCEQbg{ height: calc((100vw - 30px) * 1.5003750937734435); } }",
+      "href": "/products/little-wolf-carter-mug"
+    },
+    {
+      "label": "Little Wolf Carter Mug 20oz Little Wolf Carter Mug 20oz $42.00 Shopnow",
+      "href": "/products/little-wolf-carter-mug"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-product_b6PgRV .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/sticker-sheet_660x660.png?v=1729079443); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_660x660.png?v=1729079443') 1x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_660x660@2x.png?v=1729079443') 2x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_660x660@3x.png?v=1729079443') 3x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet.png?v=1729079443') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-product_b6PgRV .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/sticker-sheet_512x.png?v=1729079443); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_512x.png?v=1729079443') 1x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_512x@2x.png?v=1729079443') 2x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_512x@3x.png?v=1729079443') 3x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet.png?v=1729079443') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-product_b6PgRV .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/sticker-sheet_384x.png?v=1729079443); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_384x.png?v=1729079443') 1x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_384x@2x.png?v=1729079443') 2x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_384x@3x.png?v=1729079443') 3x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet.png?v=1729079443') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-product_b6PgRV .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/sticker-sheet_620x.png?v=1729079443); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_620x.png?v=1729079443') 1x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_620x@2x.png?v=1729079443') 2x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_620x@3x.png?v=1729079443') 3x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet.png?v=1729079443') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-product_b6PgRV .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/sticker-sheet_512x.png?v=1729079443); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_512x.png?v=1729079443') 1x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_512x@2x.png?v=1729079443') 2x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_512x@3x.png?v=1729079443') 3x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet.png?v=1729079443') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-product_b6PgRV .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/sticker-sheet_375x.png?v=1729079443); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_375x.png?v=1729079443') 1x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_375x@2x.png?v=1729079443') 2x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet_375x@3x.png?v=1729079443') 3x, url('//littlewolf.coffee/cdn/shop/files/sticker-sheet.png?v=1729079443') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-product_b6PgRV{ height: calc((100vw - 30px) * 1.5003750937734435); } }",
+      "href": "/products/sticker-sheet"
+    },
+    {
+      "label": "Sig. Drinks Sticker Sheet Sig. Drinks Sticker Sheet $6.00 Shopnow",
+      "href": "/products/sticker-sheet"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-8f077e55-9125-4381-81ac-221f7c3cfaa3 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/unnamed_660x660.png?v=1690903546); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/unnamed_660x660.png?v=1690903546') 1x, url('//littlewolf.coffee/cdn/shop/files/unnamed_660x660@2x.png?v=1690903546') 2x, url('//littlewolf.coffee/cdn/shop/files/unnamed_660x660@3x.png?v=1690903546') 3x, url('//littlewolf.coffee/cdn/shop/files/unnamed.png?v=1690903546') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-8f077e55-9125-4381-81ac-221f7c3cfaa3 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/unnamed_512x.png?v=1690903546); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/unnamed_512x.png?v=1690903546') 1x, url('//littlewolf.coffee/cdn/shop/files/unnamed_512x@2x.png?v=1690903546') 2x, url('//littlewolf.coffee/cdn/shop/files/unnamed_512x@3x.png?v=1690903546') 3x, url('//littlewolf.coffee/cdn/shop/files/unnamed.png?v=1690903546') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-8f077e55-9125-4381-81ac-221f7c3cfaa3 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/unnamed_384x.png?v=1690903546); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/unnamed_384x.png?v=1690903546') 1x, url('//littlewolf.coffee/cdn/shop/files/unnamed_384x@2x.png?v=1690903546') 2x, url('//littlewolf.coffee/cdn/shop/files/unnamed_384x@3x.png?v=1690903546') 3x, url('//littlewolf.coffee/cdn/shop/files/unnamed.png?v=1690903546') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-8f077e55-9125-4381-81ac-221f7c3cfaa3 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/unnamed_620x.png?v=1690903546); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/unnamed_620x.png?v=1690903546') 1x, url('//littlewolf.coffee/cdn/shop/files/unnamed_620x@2x.png?v=1690903546') 2x, url('//littlewolf.coffee/cdn/shop/files/unnamed_620x@3x.png?v=1690903546') 3x, url('//littlewolf.coffee/cdn/shop/files/unnamed.png?v=1690903546') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-8f077e55-9125-4381-81ac-221f7c3cfaa3 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/unnamed_512x.png?v=1690903546); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/unnamed_512x.png?v=1690903546') 1x, url('//littlewolf.coffee/cdn/shop/files/unnamed_512x@2x.png?v=1690903546') 2x, url('//littlewolf.coffee/cdn/shop/files/unnamed_512x@3x.png?v=1690903546') 3x, url('//littlewolf.coffee/cdn/shop/files/unnamed.png?v=1690903546') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-8f077e55-9125-4381-81ac-221f7c3cfaa3 .picture{ background-image: url(//littlewolf.coffee/cdn/shop/files/unnamed_375x.png?v=1690903546); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/files/unnamed_375x.png?v=1690903546') 1x, url('//littlewolf.coffee/cdn/shop/files/unnamed_375x@2x.png?v=1690903546') 2x, url('//littlewolf.coffee/cdn/shop/files/unnamed_375x@3x.png?v=1690903546') 3x, url('//littlewolf.coffee/cdn/shop/files/unnamed.png?v=1690903546') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-8f077e55-9125-4381-81ac-221f7c3cfaa3{ height: calc((100vw - 30px) * 1.3987366758784052); } }",
+      "href": "/products/illustration-tote-bag"
+    },
+    {
+      "label": "Tote Bag Tote Bag $22.00 Shopnow",
+      "href": "/products/illustration-tote-bag"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-9ab98105-c119-4350-939b-b720ee108d2b .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Blue_Onesie_660x660.png?v=1575562630); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_660x660.png?v=1575562630') 1x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_660x660@2x.png?v=1575562630') 2x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_660x660@3x.png?v=1575562630') 3x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie.png?v=1575562630') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-9ab98105-c119-4350-939b-b720ee108d2b .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Blue_Onesie_512x.png?v=1575562630); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_512x.png?v=1575562630') 1x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_512x@2x.png?v=1575562630') 2x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_512x@3x.png?v=1575562630') 3x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie.png?v=1575562630') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-9ab98105-c119-4350-939b-b720ee108d2b .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Blue_Onesie_384x.png?v=1575562630); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_384x.png?v=1575562630') 1x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_384x@2x.png?v=1575562630') 2x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_384x@3x.png?v=1575562630') 3x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie.png?v=1575562630') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-9ab98105-c119-4350-939b-b720ee108d2b .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Blue_Onesie_620x.png?v=1575562630); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_620x.png?v=1575562630') 1x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_620x@2x.png?v=1575562630') 2x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_620x@3x.png?v=1575562630') 3x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie.png?v=1575562630') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-9ab98105-c119-4350-939b-b720ee108d2b .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Blue_Onesie_512x.png?v=1575562630); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_512x.png?v=1575562630') 1x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_512x@2x.png?v=1575562630') 2x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_512x@3x.png?v=1575562630') 3x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie.png?v=1575562630') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-9ab98105-c119-4350-939b-b720ee108d2b .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Blue_Onesie_375x.png?v=1575562630); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_375x.png?v=1575562630') 1x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_375x@2x.png?v=1575562630') 2x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie_375x@3x.png?v=1575562630') 3x, url('//littlewolf.coffee/cdn/shop/products/Blue_Onesie.png?v=1575562630') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-9ab98105-c119-4350-939b-b720ee108d2b{ height: calc((100vw - 30px) * 1.5003750937734435); } }",
+      "href": "/products/little-wolf-baby-onesie"
+    },
+    {
+      "label": "Baby Onesie Baby Onesie $16.50 Shopnow",
+      "href": "/products/little-wolf-baby-onesie"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-249d59c5-0ddc-4d1d-bf9a-048da9e9be8a .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_660x660.png?v=1575748716); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_660x660.png?v=1575748716') 1x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_660x660@2x.png?v=1575748716') 2x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_660x660@3x.png?v=1575748716') 3x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt.png?v=1575748716') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-249d59c5-0ddc-4d1d-bf9a-048da9e9be8a .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_512x.png?v=1575748716); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_512x.png?v=1575748716') 1x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_512x@2x.png?v=1575748716') 2x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_512x@3x.png?v=1575748716') 3x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt.png?v=1575748716') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-249d59c5-0ddc-4d1d-bf9a-048da9e9be8a .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_384x.png?v=1575748716); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_384x.png?v=1575748716') 1x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_384x@2x.png?v=1575748716') 2x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_384x@3x.png?v=1575748716') 3x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt.png?v=1575748716') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-249d59c5-0ddc-4d1d-bf9a-048da9e9be8a .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_620x.png?v=1575748716); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_620x.png?v=1575748716') 1x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_620x@2x.png?v=1575748716') 2x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_620x@3x.png?v=1575748716') 3x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt.png?v=1575748716') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-249d59c5-0ddc-4d1d-bf9a-048da9e9be8a .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_512x.png?v=1575748716); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_512x.png?v=1575748716') 1x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_512x@2x.png?v=1575748716') 2x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_512x@3x.png?v=1575748716') 3x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt.png?v=1575748716') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-249d59c5-0ddc-4d1d-bf9a-048da9e9be8a .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_375x.png?v=1575748716); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_375x.png?v=1575748716') 1x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_375x@2x.png?v=1575748716') 2x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_375x@3x.png?v=1575748716') 3x, url('//littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt.png?v=1575748716') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-249d59c5-0ddc-4d1d-bf9a-048da9e9be8a{ height: calc((100vw - 30px) * 1.5003750937734435); } }",
+      "href": "/products/little-wolf-toddler-shirt-1"
+    },
+    {
+      "label": "Toddler Shirt Toddler Shirt $17.50 Shopnow",
+      "href": "/products/little-wolf-toddler-shirt-1"
+    },
+    {
+      "label": "#image-template--16036021960881__1647790432833f2e5c-da918fc7-f995-4211-a276-10bc400691ed .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_660x660.png?v=1575563574); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_660x660.png?v=1575563574') 1x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_660x660@2x.png?v=1575563574') 2x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_660x660@3x.png?v=1575563574') 3x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt.png?v=1575563574') 4x ); } @media screen and (max-width: 1024px) { #image-template--16036021960881__1647790432833f2e5c-da918fc7-f995-4211-a276-10bc400691ed .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_512x.png?v=1575563574); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_512x.png?v=1575563574') 1x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_512x@2x.png?v=1575563574') 2x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_512x@3x.png?v=1575563574') 3x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt.png?v=1575563574') 4x ); } } @media screen and (max-width: 768px) { #image-template--16036021960881__1647790432833f2e5c-da918fc7-f995-4211-a276-10bc400691ed .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_384x.png?v=1575563574); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_384x.png?v=1575563574') 1x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_384x@2x.png?v=1575563574') 2x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_384x@3x.png?v=1575563574') 3x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt.png?v=1575563574') 4x ); } } @media screen and (max-width: 620px) { #image-template--16036021960881__1647790432833f2e5c-da918fc7-f995-4211-a276-10bc400691ed .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_620x.png?v=1575563574); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_620x.png?v=1575563574') 1x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_620x@2x.png?v=1575563574') 2x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_620x@3x.png?v=1575563574') 3x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt.png?v=1575563574') 4x ); } } @media screen and (max-width: 512px) { #image-template--16036021960881__1647790432833f2e5c-da918fc7-f995-4211-a276-10bc400691ed .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_512x.png?v=1575563574); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_512x.png?v=1575563574') 1x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_512x@2x.png?v=1575563574') 2x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_512x@3x.png?v=1575563574') 3x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt.png?v=1575563574') 4x ); } } @media screen and (max-width: 375px) { #image-template--16036021960881__1647790432833f2e5c-da918fc7-f995-4211-a276-10bc400691ed .picture{ background-image: url(//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_375x.png?v=1575563574); background-image: -webkit-image-set( url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_375x.png?v=1575563574') 1x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_375x@2x.png?v=1575563574') 2x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_375x@3x.png?v=1575563574') 3x, url('//littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt.png?v=1575563574') 4x ); } } @media (max-width: 620px){ #image-template--16036021960881__1647790432833f2e5c-da918fc7-f995-4211-a276-10bc400691ed{ height: calc((100vw - 30px) * 1.5003750937734435); } }",
+      "href": "/products/little-wolf-toddler-shirt"
+    },
+    {
+      "label": "Children's Shirt Children's Shirt $17.50 Shopnow",
+      "href": "/products/little-wolf-toddler-shirt"
+    },
+    {
+      "label": "Wholesale Inquiry",
+      "href": "/pages/wholesale"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/pages/contact"
+    },
+    {
+      "label": "Little Wolf Coffee",
+      "href": "/"
+    },
+    {
+      "label": "Powered by Shopify",
+      "href": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+    }
+  ],
+  "links": [
+    "https://littlewolf.coffee/pages/merch#MainContent",
+    "https://littlewolf.coffee/collections/coffee",
+    "https://littlewolf.coffee/pages/merch",
+    "https://littlewolf.coffee/pages/subscriptions-1",
+    "https://littlewolf.coffee/pages/faq",
+    "https://littlewolf.coffee/pages/wholesale",
+    "https://littlewolf.coffee/pages/careers",
+    "https://littlewolf.coffee/pages/cafe",
+    "https://littlewolf.coffee/pages/about-us",
+    "https://littlewolf.coffee/a/account/login",
+    "https://www.facebook.com/LittleWolfCoffee/",
+    "https://www.twitter.com/lilwolfcoffee",
+    "https://instagram.com/lilwolfcoffee",
+    "https://apps.apple.com/us/app/id1287514760",
+    "https://littlewolf.coffee/search",
+    "https://littlewolf.coffee/cart",
+    "https://littlewolf.coffee/",
+    "https://littlewolf.coffee/pages/merch#",
+    "https://littlewolf.coffee/products/little-wolf-candle",
+    "https://littlewolf.coffee/products/logo-ornament",
+    "https://littlewolf.coffee/products/little-wolf-mug",
+    "https://littlewolf.coffee/products/little-wolf-baseball-hat",
+    "https://littlewolf.coffee/products/crewneck-sweater",
+    "https://littlewolf.coffee/products/little-wolf-logo-hoodie",
+    "https://littlewolf.coffee/products/little-wolf-pocket-tee",
+    "https://littlewolf.coffee/products/little-wolf-gas-station-tee",
+    "https://littlewolf.coffee/products/xbloom-studio",
+    "https://littlewolf.coffee/products/winter-little-wolf-mug-8oz",
+    "https://littlewolf.coffee/products/little-wolf-carter-mug",
+    "https://littlewolf.coffee/products/sticker-sheet",
+    "https://littlewolf.coffee/products/illustration-tote-bag",
+    "https://littlewolf.coffee/products/little-wolf-baby-onesie",
+    "https://littlewolf.coffee/products/little-wolf-toddler-shirt-1",
+    "https://littlewolf.coffee/products/little-wolf-toddler-shirt",
+    "https://littlewolf.coffee/pages/contact",
+    "https://www.shopify.com/?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      },
+      {
+        "src": "https://littlewolf.coffee/cdn/shop/files/LOGO_copy_3x_2a08bc5d-61b0-4e21-81a2-eabe9afeb815_300x.png?v=1613662133",
+        "alt": "Little Wolf Coffee",
+        "w": 300,
+        "h": 49
+      }
+    ],
+    "allImgCount": 2,
+    "cssBackgrounds": [
+      "https://littlewolf.coffee/cdn/shop/files/candle_660x660.png?v=1794841286",
+      "https://littlewolf.coffee/cdn/shop/files/2025ornament_660x660.png?v=1765227073",
+      "https://littlewolf.coffee/cdn/shop/products/light-green-front_660x660.png?v=1767125969",
+      "https://littlewolf.coffee/cdn/shop/files/NavyHat_660x660.png?v=1765370878",
+      "https://littlewolf.coffee/cdn/shop/products/crewSweater_660x660.png?v=1597351379",
+      "https://littlewolf.coffee/cdn/shop/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296_660x660.png?v=1763478720",
+      "https://littlewolf.coffee/cdn/shop/products/newbluepockettee_660x660.png?v=1638905363",
+      "https://littlewolf.coffee/cdn/shop/products/IMG-2609_660x660.png?v=1605887681",
+      "https://littlewolf.coffee/cdn/shop/files/01_f24022fa-8b43-460a-bc44-d29120f95edd_660x660.jpg?v=1732646183",
+      "https://littlewolf.coffee/cdn/shop/files/8ozCrCoFront_660x660.png?v=1735656332",
+      "https://littlewolf.coffee/cdn/shop/files/Carter24_660x660.png?v=1733152254",
+      "https://littlewolf.coffee/cdn/shop/files/sticker-sheet_660x660.png?v=1729079443",
+      "https://littlewolf.coffee/cdn/shop/files/unnamed_660x660.png?v=1690903546",
+      "https://littlewolf.coffee/cdn/shop/products/Blue_Onesie_660x660.png?v=1575562630",
+      "https://littlewolf.coffee/cdn/shop/products/Toddler_White_Shirt_660x660.png?v=1575748716",
+      "https://littlewolf.coffee/cdn/shop/products/Toddler_Blue_Shirt_660x660.png?v=1575563574"
+    ],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 3,
+    "mainTextLen": 68274,
+    "realImageCount": 2,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "duplicateOf": "collections-all"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/api/collect",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/api/collect",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_remote_ip.json",
+        "query": [
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 63,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_remote_ip.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/logs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 4,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/logs",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "otlp-http-production.shopifysvc.com",
+        "path": "/v1/metrics",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 6,
+        "example": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/monorail/unstable/produce_batch",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 7,
+        "example": "https://littlewolf.coffee/.well-known/shopify/monorail/unstable/produce_batch",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "chimpstatic.com",
+        "path": "/pixel/v1/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/xml",
+        "status": 201,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://chimpstatic.com/pixel/v1/track",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/get_geolocation_info.json",
+        "query": [
+          "product_id",
+          "shop"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 81,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/get_geolocation_info.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "littlewolf.coffee",
+        "path": "/browsing_context_suggestions.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/browsing_context_suggestions.json",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "api.skio.com",
+        "path": "/storefront-http/get-skio-info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 16,
+        "hits": 1,
+        "example": "https://api.skio.com/storefront-http/get-skio-info",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "deliverytimer.herokuapp.com",
+        "path": "/output/view.json",
+        "query": [
+          "country_code",
+          "product_id",
+          "province",
+          "routes",
+          "shop",
+          "shop_locale",
+          "variant_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1341,
+        "hits": 1,
+        "example": "https://deliverytimer.herokuapp.com/output/view.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "ro.boldapps.net",
+        "path": "/api_public/checkout_processing",
+        "query": [
+          "_",
+          "shop_url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ro.boldapps.net/api_public/checkout_processing",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "littlewolf.coffee",
+        "path": "/.well-known/shopify/fec/produce",
+        "query": [],
+        "resourceType": "ping",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://littlewolf.coffee/.well-known/shopify/fec/produce",
+        "sameSite": true
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn.shopify.com",
+        "count": 21
+      },
+      {
+        "host": "mcjs.prd.a.intuit.com",
+        "count": 10
+      },
+      {
+        "host": "static.klaviyo.com",
+        "count": 8
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 3
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "code.jquery.com",
+        "count": 1
+      },
+      {
+        "host": "ro.boldapps.net",
+        "count": 1
+      },
+      {
+        "host": "cdn.skio.com",
+        "count": 1
+      },
+      {
+        "host": "shop.app",
+        "count": 1
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      },
+      {
+        "host": "chimpstatic.com",
+        "count": 1
+      },
+      {
+        "host": "formbuilder.hulkapps.com",
+        "count": 1
+      },
+      {
+        "host": "shopify.covet.pics",
+        "count": 1
+      },
+      {
+        "host": "www.powr.io",
+        "count": 1
+      },
+      {
+        "host": "pc-quiz.s3.us-east-2.amazonaws.com",
+        "count": 1
+      },
+      {
+        "host": "deliverytimer.herokuapp.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "apple-pay-shop-capabilities",
+        "type": "application/json",
+        "bytes": 525,
+        "topLevelKeys": [
+          "shopId",
+          "countryCode",
+          "currencyCode",
+          "merchantCapabilities",
+          "merchantId",
+          "merchantName",
+          "requiredBillingContactFields",
+          "requiredShippingContactFields",
+          "shippingType",
+          "supportedNetworks",
+          "total",
+          "shopifyPaymentsEnabled"
+        ]
+      },
+      {
+        "id": "shopify-features",
+        "type": "application/json",
+        "bytes": 179,
+        "topLevelKeys": [
+          "accessToken",
+          "betas",
+          "domain",
+          "predictiveSearch",
+          "shopId",
+          "locale"
+        ]
+      },
+      {
+        "id": "shop-js-analytics",
+        "type": "application/json",
+        "bytes": 19,
+        "topLevelKeys": [
+          "pageType"
+        ]
+      }
+    ],
+    "globalState": [
+      "Shopify"
+    ],
+    "frameworkHints": [
+      "shopify"
+    ],
+    "forms": [
+      {
+        "action": "https://littlewolf.coffee/contact",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "contact[email]"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 4,
+      "thirdPartyEndpoints": 8,
+      "thirdPartyScriptHosts": 17,
+      "inlineDataBlobs": 3,
+      "forms": 1,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/pages-merch.png",
+  "renderedHtml": "pages/pages-merch.html",
+  "type": "unique",
+  "template": "page.merch (featured-products)",
+  "slots": {
+    "feature-rows": [
+      {
+        "title": "Little Wolf Candle",
+        "price": "$35.00",
+        "href": "/products/little-wolf-candle"
+      },
+      {
+        "title": "Logo Ornament",
+        "price": "$13.50",
+        "href": "/products/logo-ornament"
+      },
+      {
+        "title": "Little Wolf 12oz Mug",
+        "price": "$25.00",
+        "href": "/products/little-wolf-mug"
+      },
+      {
+        "title": "Baseball Hat",
+        "price": "$22.00",
+        "href": "/products/little-wolf-baseball-hat"
+      },
+      {
+        "title": "Crewneck Sweater",
+        "price": "From $43.00",
+        "href": "/products/crewneck-sweater"
+      },
+      {
+        "title": "Logo Hoodie",
+        "price": "From $57.50",
+        "href": "/products/little-wolf-logo-hoodie"
+      },
+      {
+        "title": "Pocket Tee",
+        "price": "From $25.50",
+        "href": "/products/little-wolf-pocket-tee"
+      },
+      {
+        "title": "Gas Station Tee",
+        "price": "From $25.50",
+        "href": "/products/little-wolf-gas-station-tee"
+      },
+      {
+        "title": "xBloom Studio",
+        "price": "$599.00",
+        "href": "/products/xbloom-studio"
+      },
+      {
+        "title": "Winter Little Wolf Mug 8oz",
+        "price": "$31.50",
+        "href": "/products/winter-little-wolf-mug-8oz"
+      },
+      {
+        "title": "Little Wolf Carter Mug 20oz",
+        "price": "$42.00",
+        "href": "/products/little-wolf-carter-mug"
+      },
+      {
+        "title": "Sig. Drinks Sticker Sheet",
+        "price": "$6.00",
+        "href": "/products/sticker-sheet"
+      },
+      {
+        "title": "Tote Bag",
+        "price": "$22.00",
+        "href": "/products/illustration-tote-bag"
+      },
+      {
+        "title": "Baby Onesie",
+        "price": "$16.50",
+        "href": "/products/little-wolf-baby-onesie"
+      },
+      {
+        "title": "Toddler Shirt",
+        "price": "$17.50",
+        "href": "/products/little-wolf-toddler-shirt-1"
+      },
+      {
+        "title": "Children's Shirt",
+        "price": "$17.50",
+        "href": "/products/little-wolf-toddler-shirt"
+      }
+    ]
+  }
+}
