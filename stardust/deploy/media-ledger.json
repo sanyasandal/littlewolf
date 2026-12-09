@@ -1,0 +1,86 @@
+{
+  "media/home/dive-wolf.png": {
+    "status": "uploaded",
+    "file": "stardust/first-page/current/assets/media/dive-wolf.png",
+    "size": 295509,
+    "sha256": "eb32ab7bfa3426776328a8974c8e82b0b99bbfe03be4b86be98cf975e507f858",
+    "contentType": "image/png",
+    "source": null,
+    "contentUrl": "https://content.da.live/sanyasandal/littlewolf/media/home/dive-wolf.png",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-09T11:02:29.149Z"
+  },
+  "media/home/hero-good-coffee-companions.jpg": {
+    "status": "uploaded",
+    "file": "stardust/first-page/current/assets/media/hero-good-coffee-companions.jpg",
+    "size": 182985,
+    "sha256": "22b9811db8129b6684c02057bfdfe4aa768818395f475509834bddee36ef02c4",
+    "contentType": "image/jpeg",
+    "source": null,
+    "contentUrl": "https://content.da.live/sanyasandal/littlewolf/media/home/hero-good-coffee-companions.jpg",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-09T11:02:30.717Z"
+  },
+  "media/home/hero-shop-coffee.jpg": {
+    "status": "uploaded",
+    "file": "stardust/first-page/current/assets/media/hero-shop-coffee.jpg",
+    "size": 217935,
+    "sha256": "9433f0c94013d19e7b032156c161e8deaadbf64534fbb355da01045555db7531",
+    "contentType": "image/jpeg",
+    "source": null,
+    "contentUrl": "https://content.da.live/sanyasandal/littlewolf/media/home/hero-shop-coffee.jpg",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-09T11:02:30.739Z"
+  },
+  "media/home/hoodie-wolf.png": {
+    "status": "uploaded",
+    "file": "stardust/first-page/current/assets/media/hoodie-wolf.png",
+    "size": 251540,
+    "sha256": "901d448c9eb53a0376d02edce1a851bfc243e6a9828b87470978467f89b2f8a5",
+    "contentType": "image/png",
+    "source": null,
+    "contentUrl": "https://content.da.live/sanyasandal/littlewolf/media/home/hoodie-wolf.png",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-09T11:02:30.765Z"
+  },
+  "media/home/little-wolf-logo.png": {
+    "status": "uploaded",
+    "file": "stardust/first-page/current/assets/media/little-wolf-logo.png",
+    "size": 8564,
+    "sha256": "8821a128250cb96fa098959cd6773514d11eda74dc16df3db022bdb153ac1cc9",
+    "contentType": "image/png",
+    "source": null,
+    "contentUrl": "https://content.da.live/sanyasandal/littlewolf/media/home/little-wolf-logo.png",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-09T11:02:32.165Z"
+  },
+  "media/home/juggle-wolf.png": {
+    "status": "uploaded",
+    "file": "stardust/first-page/current/assets/media/juggle-wolf.png",
+    "size": 376432,
+    "sha256": "906076839901f85188ed1b684760fc2c33ef172ac2f2d6d585e69638c3ea02ab",
+    "contentType": "image/png",
+    "source": null,
+    "contentUrl": "https://content.da.live/sanyasandal/littlewolf/media/home/juggle-wolf.png",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-09T11:02:32.258Z"
+  },
+  "media/home/hero-shop-merch.jpg": {
+    "status": "uploaded",
+    "file": "stardust/first-page/current/assets/media/hero-shop-merch.jpg",
+    "size": 418721,
+    "sha256": "291a8fd9ffa877b49356aabfeb6cc210bd8948b56d719909b1db0c3b07a269b8",
+    "contentType": "image/jpeg",
+    "source": null,
+    "contentUrl": "https://content.da.live/sanyasandal/littlewolf/media/home/hero-shop-merch.jpg",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-09T11:02:32.592Z"
+  }
+}

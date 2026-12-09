@@ -1,0 +1,77 @@
+
+/*----*/
+ .powrLoaded iframe { visibility: hidden; } 
+/*----*/
+covet-pics-checkbox,covet-pics-crop-text,covet-pics-direct-buy,covet-pics-gallery-grid,covet-pics-gallery-header,covet-pics-gallery-item,covet-pics-gallery-item-detail,covet-pics-gallery-slider,covet-pics-gallery-slider-marquee,covet-pics-highlighted,covet-pics-highlighted-hotspots,covet-pics-highlighted-page,covet-pics-hotspots,covet-pics-notifications,covet-pics-popup,covet-pics-popup-freeflow,covet-pics-popup-freeflow-carousel,covet-pics-popup-freeflow-links,covet-pics-popup-links,covet-pics-popup-review,covet-pics-popup-shared-links,covet-pics-popup-slide,covet-pics-popup-slider,covet-pics-post,covet-pics-select,covet-pics-shop-cart,covet-pics-star-rating,covet-pics-upload,covet-pics-widget{visibility:hidden}.hydrated{visibility:inherit}
+/*----*/
+
+        #shopify-buyer-consent {
+  margin-top: 1em;
+  display: inline-block;
+  width: 100%;
+}
+
+#shopify-buyer-consent.hidden {
+  display: none;
+}
+
+#shopify-subscription-policy-button {
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+#shopify-subscription-policy-button::before {
+  box-shadow: none;
+}
+
+      
+/*----*/
+.dropdown__arrow{margin-left:3px;border-left: 2px solid #858585;border-bottom: 2px solid #858585;height: 10px;width: 10px;transform: translate(2px, -2px) rotate(-45deg); -webkit-transform: translate(2px, -2px) rotate(-45deg);border-right: 2px solid transparent;border-top: 2px solid transparent;display: inline-block;-moz-transform: translate(2px, -2px) rotate(-45deg);-ms-transform: translate(2px, -2px) rotate(-45deg);-o-transform: translate(2px, -2px) rotate(-45deg);}@media only screen and (max-width: 375px) {#visual_timer_wrapper1 #dlt_cname_label b {display: none;}}
+/*----*/
+
+  .header a.logo h1 img {
+    width: 300px;
+  }
+  
+  
+    .header.solid .fixed a.logo h1 img {
+      width: 150px;
+    }
+  
+  .header .top-banner .bg{
+    background: #f4f2f1;
+  }
+  .header .top-banner .text p {
+    color: #ffffff;
+  }
+  .browsing .header .top-banner .background,
+  .shopping .header .top-banner .background,
+  .picking .header .top-banner .background{
+    opacity: 0.80;
+  }
+
+/*----*/
+
+          .header .nav ul li a {
+            text-transform: lowercase;
+            letter-spacing: 1px;
+            font-weight: 400;
+            font-size: 18px;
+          }
+          .header .nav ul li {
+            line-height: 20px;
+          }
+        
+/*----*/
+<!--
+#rte p {
+    max-width: 750px;
+}
+#rte img {
+    max-height: 350px;
+}
+-->

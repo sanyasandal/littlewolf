@@ -1,32 +1,429 @@
 {
-  "_provenance": { "writtenBy": "stardust:replica", "writtenAt": "2026-12-09T10:10:00Z", "track": "first-page" },
+  "_provenance": {
+    "writtenBy": "stardust:replica",
+    "writtenAt": "2026-12-09T10:10:00Z",
+    "track": "first-page"
+  },
   "types": {
     "home": {
       "archetype": "index",
       "url": "https://littlewolf.coffee/",
       "prototype": "stardust/prototypes/index-proposed.html",
-      "css": ["stardust/prototypes/shared.css", "stardust/prototypes/index-proposed.css"],
-      "iterations": { "1440": 3, "360": 4 },
+      "css": [
+        "stardust/prototypes/shared.css",
+        "stardust/prototypes/index-proposed.css"
+      ],
+      "iterations": {
+        "1440": 3,
+        "360": 4
+      },
       "gate": {
-        "1440": { "pixelPct": 0.84, "heightDelta": 0, "contentDiff": { "red": 0, "nothingLost": 0, "accepted": 12 }, "visualDiff": "2 advisory, justified (CONTENT GAP = source empty slide headings + Slick clones; FLUSH-LEFT = source clone at x -1360)", "chromeParity": "✓ (explicit regions .header/.footer — the live site has no <header>/<footer> element)", "chromeCrop": { "header": 0.32, "footer": 0.10 }, "clipped": 0, "overflow": "ok", "evidence": "stardust/replica/gates/index-1440/verdict-iter3.json" },
-        "360": { "pixelPct": 0.49, "heightDelta": 0, "contentDiff": { "red": 0, "nothingLost": 0, "accepted": 12 }, "visualDiff": "2 advisory, justified (as 1440)", "chromeParity": "✓ (explicit regions)", "chromeCrop": { "header": 0.02, "footer": 0.43 }, "clipped": 0, "overflow": "ok", "evidence": "stardust/replica/gates/index-360/verdict-iter3.json + iter4 pixel round" },
-        "capProbe": { "width": 2560, "verdict": "PASS", "rows": "5/5", "evidence": "stardust/replica/gates/index-2560/cap-iter.json" },
-        "prototypeRow": { "1440": 8.4, "360": 5.39, "evidence": "stardust/first-page/gates/prototypes-<w>/summary.json" }
+        "1440": {
+          "pixelPct": 0.84,
+          "heightDelta": 0,
+          "contentDiff": {
+            "red": 0,
+            "nothingLost": 0,
+            "accepted": 12
+          },
+          "visualDiff": "2 advisory, justified (CONTENT GAP = source empty slide headings + Slick clones; FLUSH-LEFT = source clone at x -1360)",
+          "chromeParity": "\u2713 (explicit regions .header/.footer \u2014 the live site has no <header>/<footer> element)",
+          "chromeCrop": {
+            "header": 0.32,
+            "footer": 0.1
+          },
+          "clipped": 0,
+          "overflow": "ok",
+          "evidence": "stardust/replica/gates/index-1440/verdict-iter3.json"
+        },
+        "360": {
+          "pixelPct": 0.49,
+          "heightDelta": 0,
+          "contentDiff": {
+            "red": 0,
+            "nothingLost": 0,
+            "accepted": 12
+          },
+          "visualDiff": "2 advisory, justified (as 1440)",
+          "chromeParity": "\u2713 (explicit regions)",
+          "chromeCrop": {
+            "header": 0.02,
+            "footer": 0.43
+          },
+          "clipped": 0,
+          "overflow": "ok",
+          "evidence": "stardust/replica/gates/index-360/verdict-iter3.json + iter4 pixel round"
+        },
+        "capProbe": {
+          "width": 2560,
+          "verdict": "PASS",
+          "rows": "5/5",
+          "evidence": "stardust/replica/gates/index-2560/cap-iter.json"
+        },
+        "prototypeRow": {
+          "1440": 8.4,
+          "360": 5.39,
+          "evidence": "stardust/first-page/gates/prototypes-<w>/summary.json"
+        }
       },
       "residuals": [
         "360 used a 4th round (iter4) for a chrome-parity fix in the footer bottom row (flex column alignment); logged, not a pixel iteration.",
         "gate-all prototype rows read 8.4% / 5.39%: the build autoplayed to slide 2 during gate-all's longer settle pass (the live stayed on slide 1); the timer-frozen gate.sh rounds measure slide 1 at 0.84% / 0.49%."
       ],
       "captureState": [
-        { "what": "hero slideshow", "freeze": "slide 1 at rest for the capture", "restoreAtDelivery": "autoplay every 5 s, slide transition 1200 ms, pause on hover/focus, arrows + dots (Slick config: data-autoplay true, data-speed 5, use-fade false)" },
-        { "what": "Google map", "freeze": "none — live Maps JS on both sides", "restoreAtDelivery": "Maps JS with the site's key + mapId 1814adab743a69f2, zoom 15, geocoded marker; the key must allow the EDS hosts" }
+        {
+          "what": "hero slideshow",
+          "freeze": "slide 1 at rest for the capture",
+          "restoreAtDelivery": "autoplay every 5 s, slide transition 1200 ms, pause on hover/focus, arrows + dots (Slick config: data-autoplay true, data-speed 5, use-fade false)"
+        },
+        {
+          "what": "Google map",
+          "freeze": "none \u2014 live Maps JS on both sides",
+          "restoreAtDelivery": "Maps JS with the site's key + mapId 1814adab743a69f2, zoom 15, geocoded marker; the key must allow the EDS hosts"
+        }
       ],
-      "fonts": { "rehosted": ["Cardo 700", "Poppins 400/700", "Work Sans 400"], "notRehosted": ["Maison Regular (licensed body default; no visible text uses it on home)", "fortescue-bold (logo is an image)"], "icons": "FontColors theme glyphs exported to SVG (assets/icons)" },
+      "fonts": {
+        "rehosted": [
+          "Cardo 700",
+          "Poppins 400/700",
+          "Work Sans 400"
+        ],
+        "notRehosted": [
+          "Maison Regular (licensed body default; no visible text uses it on home)",
+          "fortescue-bold (logo is an image)"
+        ],
+        "icons": "FontColors theme glyphs exported to SVG (assets/icons)"
+      },
       "motion": {
-        "observed": ["header .scrolled (> top-banner height) / .solid (+50px) with 350ms opacity/left/right/width/background transitions", "slideshow transform 1200ms via arrows/dots/autoplay", "side-nav drawer: body.browsing pushes .header/.main 400px, 450ms"],
-        "implemented": ["header scroll morph", "slideshow (autoplay 5 s, pauseOnHover/Focus, arrows, dots)", "side-nav push drawer"],
-        "dead": ["logo h1 font-size transition (the logo is an image; the text size never paints)", "slick-active / slick-current class bookkeeping (build uses aria-selected)"]
+        "observed": [
+          "header .scrolled (> top-banner height) / .solid (+50px) with 350ms opacity/left/right/width/background transitions",
+          "slideshow transform 1200ms via arrows/dots/autoplay",
+          "side-nav drawer: body.browsing pushes .header/.main 400px, 450ms"
+        ],
+        "implemented": [
+          "header scroll morph",
+          "slideshow (autoplay 5 s, pauseOnHover/Focus, arrows, dots)",
+          "side-nav push drawer"
+        ],
+        "dead": [
+          "logo h1 font-size transition (the logo is an image; the text size never paints)",
+          "slick-active / slick-current class bookkeeping (build uses aria-selected)"
+        ]
       }
+    },
+    "listing": {
+      "archetype": "collections-coffee",
+      "url": "https://littlewolf.coffee/collections/coffee",
+      "prototype": "stardust/prototypes/collections-coffee-proposed.html",
+      "iterations": {
+        "1440": 3,
+        "360": 3
+      },
+      "gate": {
+        "1440": {
+          "pixelPct": 0.19,
+          "heightDelta": 1
+        },
+        "360": {
+          "pixelPct": 0.86,
+          "heightDelta": 0
+        },
+        "contentDiff": {
+          "red": 0,
+          "nothingLost": 0
+        },
+        "capProbe": "PASS 14/14",
+        "clipped": 0
+      },
+      "residuals": [
+        "Live drift: the grid lists 13 products today vs 16 in the 09:55 crawl (La Joya, La Josefina, Carlos Amaya gone; Companion Blend \u2192 companion-blend-subscription). Prototype rebuilt from the live listing (stardust/replica/capture/collections-coffee/cards.json)."
+      ],
+      "modules": {
+        "product-card": ".product-card \u2014 4:5 cover image (text baked into the art), hover opacity .7, blue 46px circle tag (New / Sold<br>Out), title/price/vendor hidden on this grid; 4 cols, 3 \u2264960, 2 \u2264620, 10px gutters"
+      }
+    },
+    "listing-blog": {
+      "archetype": "blogs-blog",
+      "url": "https://littlewolf.coffee/blogs/blog",
+      "prototype": "stardust/prototypes/blogs-blog-proposed.html",
+      "iterations": {
+        "1440": 2,
+        "360": 2
+      },
+      "gate": {
+        "1440": {
+          "pixelPct": 2.07,
+          "heightDelta": 0
+        },
+        "360": {
+          "pixelPct": 4.72,
+          "heightDelta": 0
+        },
+        "contentDiff": {
+          "red": 0,
+          "nothingLost": 0
+        },
+        "capProbe": "PASS 4/4",
+        "clipped": 0
+      },
+      "residuals": [
+        "Excerpt body is Maison Regular (licensed): Work Sans size-adjust 93.78% substitute keeps every wrap; remaining % is glyph shape (justified font fork)."
+      ],
+      "modules": {
+        "post-excerpt": ".post \u2014 Cardo 40/normal title (32 \u2264960), Cardo 18/22 date, 70\u00d73 blue rule, Maison 15/28 excerpt, bordered 'read entire article', Poppins 15 meta row with comment/tag icons"
+      }
+    },
+    "article": {
+      "archetype": "blogs-blog-lorem-ipsum-1",
+      "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+      "prototype": "stardust/prototypes/blogs-blog-lorem-ipsum-1-proposed.html",
+      "iterations": {
+        "1440": 2,
+        "360": 2
+      },
+      "gate": {
+        "1440": {
+          "pixelPct": 1.1,
+          "heightDelta": 4
+        },
+        "360": {
+          "pixelPct": 3.07,
+          "heightDelta": 5
+        },
+        "contentDiff": {
+          "red": 0,
+          "nothingLost": 0
+        },
+        "capProbe": "PASS 6/6",
+        "clipped": 0
+      },
+      "residuals": [
+        "'Leave a comment:' is fortescue-bold (licensed): Cardo 700 size-adjust 107.06% substitute."
+      ],
+      "captureState": [
+        {
+          "what": "comment form",
+          "freeze": "static form",
+          "restoreAtDelivery": "posting to the Shopify blog comments endpoint is dynamic-features row 14 (owner D5)"
+        }
+      ]
+    },
+    "static": {
+      "archetype": "pages-about-us",
+      "url": "https://littlewolf.coffee/pages/about-us",
+      "prototype": "stardust/prototypes/pages-about-us-proposed.html",
+      "iterations": {
+        "1440": 3,
+        "360": 3
+      },
+      "gate": {
+        "1440": {
+          "pixelPct": 1.25,
+          "heightDelta": 125
+        },
+        "360": {
+          "pixelPct": 3.44,
+          "heightDelta": 39
+        },
+        "contentDiff": {
+          "red": 0,
+          "nothingLost": 0
+        },
+        "clipped": 0
+      },
+      "residuals": [
+        "Height delta is the footer band only: register R-02 (applied) \u2014 the page's inline h1 rule inflates the live footer on this page alone."
+      ],
+      "modules": {
+        "page-body": ".page-body .rte \u2014 fortescue 90/100 h1 (48/58 \u2264620), fortescue 32/40 h2, Maison 15/28 centred copy; inline-block two-column rows (theme helpers: 50/50 \u2265421, stacked below)",
+        "faq": ".faq \u2014 Cardo 90/100 heading (48/58 \u2264620), <details> accordions 1px blue rules, fortescue 18.72/23 titles, + rotates 45\u00b0 open"
+      }
+    },
+    "form": {
+      "archetype": "pages-wholesale",
+      "url": "https://littlewolf.coffee/pages/wholesale",
+      "prototype": "stardust/prototypes/pages-wholesale-proposed.html",
+      "iterations": {
+        "1440": 3,
+        "360": 3
+      },
+      "gate": {
+        "1440": {
+          "pixelPct": 0.74,
+          "heightDelta": 0
+        },
+        "360": {
+          "pixelPct": 2.08,
+          "heightDelta": 0
+        },
+        "contentDiff": {
+          "red": 0,
+          "nothingLost": 0
+        },
+        "capProbe": "PASS 3/3",
+        "clipped": 0
+      },
+      "modules": {
+        "page-body": "page-modules.css (shared with static)",
+        "faq": "page-modules.css",
+        "embed-form": ".embed-form \u2014 HubSpot v2 embed (region na1, portal 39763236, form fb8bec93-aeaf-43b5-8e98-0011dc542e22): embed-passthrough, the live form renders as on the source"
+      },
+      "captureState": [
+        {
+          "what": "HubSpot form",
+          "freeze": "none \u2014 live embed both sides",
+          "restoreAtDelivery": "same embed on EDS; the HubSpot form must allow the EDS hosts if domain-restricted"
+        }
+      ]
+    },
+    "program": {
+      "archetype": "products-kercha",
+      "url": "https://littlewolf.coffee/products/kercha",
+      "prototype": "stardust/prototypes/products-kercha-proposed.html",
+      "iterations": {
+        "1440": 3,
+        "360": 3
+      },
+      "gate": {
+        "1440": {
+          "pixelPct": 0.76,
+          "pixelPctUnmasked": 14.16,
+          "heightDelta": 1,
+          "mask": "1314:422 (rail cards)"
+        },
+        "360": {
+          "pixelPct": 2.55,
+          "pixelPctUnmasked": 9.18,
+          "heightDelta": 1,
+          "mask": "1492:420 (rail cards)"
+        },
+        "contentDiff": {
+          "red": 0,
+          "nothingLost": 0,
+          "accepted": 6
+        },
+        "clipped": 0,
+        "main": ".product,.product-related-products (the theme nests the footer inside .layout on product pages)"
+      },
+      "residuals": [
+        "'You may also like' is Shopify's randomized recommendation set (pr_seq=uniform): different products on every load \u2014 masked as authored-volatile; delivery = index-backed rail (dynamic-features row 12)."
+      ],
+      "captureState": [
+        {
+          "what": "delivery countdown",
+          "freeze": "captured text (5 Day(s), 19 hours, 17 minutes)",
+          "restoreAtDelivery": "live countdown (delivery-timer app or rebuilt rule, owner D4)"
+        },
+        {
+          "what": "recommendations",
+          "freeze": "one observed draw",
+          "restoreAtDelivery": "index-backed related products"
+        },
+        {
+          "what": "Add to cart",
+          "freeze": "no backend",
+          "restoreAtDelivery": "posts the variant id to the Shopify cart (D1)"
+        }
+      ],
+      "modules": {
+        "product-detail": ".product .item \u2014 50/50 image + buy box: blue countdown box (Maison 20/23, 5px border), fortescue 40/51 title, Cardo 30 price, Size pills (Poppins 16 700, 2px, radius 40), full-width Add to cart (Poppins 18 700, radius 3), Maison 15/21 description, leaf-icon accordions",
+        "product-card": "collections-coffee-proposed.css"
+      }
+    },
+    "unique-merch": {
+      "archetype": "pages-merch",
+      "url": "https://littlewolf.coffee/pages/merch",
+      "prototype": "stardust/prototypes/pages-merch-proposed.html",
+      "iterations": {
+        "1440": 3,
+        "360": 3
+      },
+      "gate": {
+        "1440": {
+          "pixelPct": 0.07,
+          "heightDelta": 0
+        },
+        "360": {
+          "pixelPct": 0.02,
+          "heightDelta": 0
+        },
+        "contentDiff": {
+          "red": 0,
+          "nothingLost": 0,
+          "accepted": 32
+        },
+        "capProbe": "PASS 17/17",
+        "clipped": 0
+      },
+      "modules": {
+        "featured": "index-proposed.css featured rows + variant .featured-products.merch (50/50, price line); 16 rows from the live page (stardust/replica/capture/pages-merch/rows.json)"
+      }
+    },
+    "unique-subscribe": {
+      "archetype": "pages-subscribe",
+      "url": "https://littlewolf.coffee/pages/subscribe",
+      "prototype": "stardust/prototypes/pages-subscribe-proposed.html",
+      "iterations": {
+        "1440": 2,
+        "360": 2
+      },
+      "gate": {
+        "1440": {
+          "pixelPct": 1.29,
+          "heightDelta": 70
+        },
+        "360": {
+          "pixelPct": 3.75,
+          "heightDelta": 149
+        },
+        "contentDiff": {
+          "red": 0,
+          "nothingLost": 0
+        },
+        "clipped": 0
+      },
+      "residuals": [
+        "Height delta = footer band only: register R-03 (Smartrr's global h1 CSS)",
+        "360 option cards within 3px of live (flex-shrink of the app's percentage widths)"
+      ],
+      "captureState": [
+        {
+          "what": "Smartrr builder",
+          "freeze": "step 1 visible, steps 2\u20135 hidden with their headings",
+          "restoreAtDelivery": "Smartrr embed or rebuilt builder (owner D2)"
+        }
+      ]
+    },
+    "unique-quiz": {
+      "archetype": "pages-subscriptions-1",
+      "url": "https://littlewolf.coffee/pages/subscriptions-1",
+      "prototype": "stardust/prototypes/pages-subscriptions-1-proposed.html",
+      "iterations": {
+        "1440": 1,
+        "360": 1
+      },
+      "gate": {
+        "1440": {
+          "pixelPct": 0.06,
+          "heightDelta": 0
+        },
+        "360": {
+          "pixelPct": 0.17,
+          "heightDelta": 0
+        },
+        "contentDiff": {
+          "red": 0,
+          "nothingLost": 0
+        },
+        "clipped": 0
+      },
+      "captureState": [
+        {
+          "what": "Quiz Kit landing",
+          "freeze": "static landing, Get started inert",
+          "restoreAtDelivery": "Quiz Kit embed (embed-passthrough, row 7; owner D2)"
+        }
+      ]
     }
   }
 }

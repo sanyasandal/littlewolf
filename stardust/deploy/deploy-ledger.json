@@ -1,0 +1,26 @@
+{
+  "/footer": {
+    "status": "previewed",
+    "attempts": 1,
+    "ts": "2026-12-09T11:03:05.861Z",
+    "put": 200,
+    "preview": 200,
+    "verify": "ok"
+  },
+  "/index": {
+    "status": "previewed",
+    "attempts": 1,
+    "ts": "2026-12-09T11:03:05.866Z",
+    "put": 200,
+    "preview": 200,
+    "verify": "ok"
+  },
+  "/nav": {
+    "status": "previewed",
+    "attempts": 1,
+    "ts": "2026-12-09T11:03:05.866Z",
+    "put": 200,
+    "preview": 200,
+    "verify": "ok"
+  }
+}

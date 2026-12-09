@@ -32,3 +32,23 @@
   font-display: swap;
   src: url('../fonts/worksans-400.woff2') format('woff2');
 }
+
+/* Maison Regular (licensed) substitute: Work Sans at Maison's measured advance */
+@font-face {
+  font-family: maison-substitute;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 93.78%;
+  src: url('../fonts/worksans-400.woff2') format('woff2');
+}
+
+/* fortescue-bold (licensed) substitute: Cardo 700 at fortescue's measured advance */
+@font-face {
+  font-family: fortescue-substitute;
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 107.06%;
+  src: url('../fonts/cardo-700.woff2') format('woff2');
+}

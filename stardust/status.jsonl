@@ -31,3 +31,8 @@
 {"ts":"2026-12-09T10:23:26Z","skill":"stardust:replica","phase":"reconcile-first-page","event":"end","detail":"6 confirmed · 1 corrected · index approved"}
 {"ts":"2026-12-09T10:23:41Z","skill":"stardust:replica","phase":"handoff","event":"start","track":"first-page","detail":"C-deliver home: blocks header/footer/slideshow/featured/map + content index/nav/footer authored; lint clean; block-roundtrip --ew closed"}
 {"ts":"2026-12-09T10:23:41Z","skill":"stardust:replica","phase":"handoff","event":"blocked","track":"first-page","detail":"DA_TOKEN missing (content.da.live source); code branch replica-home not pushed (needs user OK)","owner":"user"}
+{"ts":"2026-12-09T11:03:34Z","skill":"stardust:replica","phase":"handoff","event":"blocked","track":"first-page","detail":"content previewed (index/nav/footer, 7 media); code edb7001 not on origin: push 403 for ssandal_adobe","owner":"user"}
+{"ts":"2026-12-09T11:06:23Z","skill":"stardust:replica","phase":"recreate","event":"start","track":"site-scope","detail":"fan-out: product, listing+blog+article, static+form, unique×3"}
+{"ts":"2026-12-09T15:59:48Z","skill":"stardust:replica","phase":"recreate","event":"end","track":"site-scope","detail":"9 archetypes + home; shared layers shared.css/page-modules.css/product-card/featured"}
+{"ts":"2026-12-09T15:59:48Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"site-scope"}
+{"ts":"2026-12-09T15:59:48Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"site-scope","detail":"10/10 archetypes pass 1440+360; R-02/R-03 applied; product rail masked"}

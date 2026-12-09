@@ -1,0 +1,134 @@
+measure  https://littlewolf.coffee/blogs/blog/lorem-ipsum-1
+  widths 1440, 360 · 21 selector(s) · 15 props · first match
+
+@ 1440px
+  root  scrollWidth  1440  viewport 1440  scrollHeight   1884
+  .layout .content
+       x     0  y    165  w  1440  h  1520  vis  "Blog Lorem Ipsum Posted on December 30,…"
+      display: block; width: 1440px; height: 1519.75px; margin: 0px; padding: 30px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgb(244, 242, 241); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .article .post
+       x   295  y    250  w   850  h   847  vis  "Lorem Ipsum Posted on December 30, 2016…"
+      display: block; width: 850px; height: 846.891px; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .post .rte
+       x   295  y    400  w   850  h   562  vis  "Lorem ipsum dolor sit amet, consectetur…"
+      display: block; width: 850px; height: 562px; margin: 0px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 28px; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .post .rte p [1 of 2]
+       x   295  y    400  w   850  h   224  vis  "Lorem ipsum dolor sit amet, consectetur…"
+      display: block; width: 850px; height: 224px; margin: 0px 0px 20px; padding: 0px; fontFamily: "Maison Regular"; fontSize: 15px; fontWeight: 400; lineHeight: 28px; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .post .rte img
+       x   295  y    644  w   600  h   318  vis  ""  img 600×318 …/Little_Wolf_Coffee-Edits-0056-squashed_grande.jpg
+      display: block; width: 600px; height: 318px; margin: 0px; padding: 0px; fontFamily: "Maison Regular"; fontSize: 15px; fontWeight: 400; lineHeight: 28px; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .post .extra
+       x   295  y    982  w   850  h    24  vis  "Education"
+      display: block; width: 850px; height: 23.8906px; margin: 20px 0px 10px; padding: 0px; fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .share
+       x   295  y   1041  w   850  h    56  vis  ""
+      display: block; width: 850px; height: 56px; margin: 35px 0px 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .share a [1 of 2]
+       x   295  y   1041  w    36  h    36  vis  ""
+      display: inline-block; width: 36px; height: 36px; margin: 0px 5px 0px 0px; padding: 7px 0px 0px; fontFamily: monospace; fontSize: 28px; fontWeight: 400; lineHeight: normal; color: rgb(255, 255, 255); backgroundColor: rgb(59, 89, 152); border: 0px none rgb(255, 255, 255); borderRadius: 50%; textAlign: center; fontStyle: normal
+  .share a.facebook
+       x   295  y   1041  w    36  h    36  vis  ""
+      display: inline-block; width: 36px; height: 36px; margin: 0px 5px 0px 0px; padding: 7px 0px 0px; fontFamily: monospace; fontSize: 28px; fontWeight: 400; lineHeight: normal; color: rgb(255, 255, 255); backgroundColor: rgb(59, 89, 152); border: 0px none rgb(255, 255, 255); borderRadius: 50%; textAlign: center; fontStyle: normal
+  .share i [1 of 2]
+       x   299  y   1048  w    28  h    28  vis  ""
+      display: inline-block; width: 28px; height: 28px; margin: 0px; padding: 0px; fontFamily: FontColors; fontSize: 28px; fontWeight: 400; lineHeight: 28px; color: rgb(255, 255, 255); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(255, 255, 255); borderRadius: 0px; textAlign: center; fontStyle: normal
+  .comments
+       x   295  y   1097  w   850  h   493  vis  "Leave a comment: Please note, comments …"
+      display: block; width: 850px; height: 492.859px; margin: 0px; padding: 30px 0px 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .comments h3
+       x   295  y   1127  w   850  h    23  vis  "Leave a comment:"
+      display: block; width: 850px; height: 23px; margin: 0px; padding: 0px; fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 18.72px; fontWeight: 700; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .comments .row [1 of 5]
+       x   295  y   1175  w   850  h    42  vis  ""
+      display: block; width: 850px; height: 42px; margin: 0px 0px 10px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .comments input.text [1 of 2]
+       x   295  y   1175  w   850  h    42  vis  ""
+      display: inline-block; width: 850px; height: 42px; margin: 0px; padding: 8px 10px 7px; fontFamily: Poppins, sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgb(255, 255, 255); border: 1px solid rgb(124, 192, 253); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .comments textarea
+       x   295  y   1279  w   850  h   200  vis  ""
+      display: inline-block; width: 850px; height: 200px; margin: 0px; padding: 8px 10px 7px; fontFamily: Poppins, sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: 22px; color: rgb(24, 143, 251); backgroundColor: rgb(255, 255, 255); border: 1px solid rgb(124, 192, 253); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .comments h4
+       x   295  y   1493  w   850  h    19  vis  "Please note, comments must be approved …"
+      display: block; width: 850px; height: 19px; margin: 0px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: italic
+  .comments .btn
+       x   295  y   1522  w    68  h    68  vis  "Send"
+      display: block; width: 67.8594px; height: 67.8594px; margin: 0px; padding: 0px; fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 20px; color: rgb(255, 255, 255); backgroundColor: rgb(24, 143, 251); border: 0px none rgb(24, 143, 251); borderRadius: 50%; textAlign: center; fontStyle: normal
+  .pagination
+       x   295  y   1590  w   850  h    65  vis  "← Older Post / Newer Post →"
+      display: block; width: 850px; height: 65px; margin: 0px; padding: 30px 0px 10px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .pagination a [1 of 2]
+       x   295  y   1624  w   113  h    18  vis  "← Older Post"
+      display: inline; width: auto; height: auto; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .pagination h2 [1 of 3]
+       x   295  y   1620  w   108  h    25  vis  "← Older Post"
+      display: inline; width: auto; height: auto; margin: 0px; padding: 0px; fontFamily: Cardo, serif; fontSize: 18px; fontWeight: 700; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .pagination .divider
+       x   408  y   1620  w    20  h    25  vis  "/"
+      display: inline; width: auto; height: auto; margin: 0px; padding: 0px 6px 0px 8px; fontFamily: Cardo, serif; fontSize: 18px; fontWeight: 700; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+
+@ 360px
+  root  scrollWidth   360  viewport 360  scrollHeight   2320
+  .layout .content
+       x     0  y     90  w   360  h  1719  vis  "Blog Lorem Ipsum Posted on December 30,…"
+      display: block; width: 360px; height: 1718.64px; margin: 0px; padding: 15px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgb(244, 242, 241); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .article .post
+       x    15  y    160  w   330  h  1057  vis  "Lorem Ipsum Posted on December 30, 2016…"
+      display: block; width: 330px; height: 1056.78px; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .post .rte
+       x    15  y    299  w   330  h   783  vis  "Lorem ipsum dolor sit amet, consectetur…"
+      display: block; width: 330px; height: 782.891px; margin: 0px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 28px; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .post .rte p [1 of 2]
+       x    15  y    299  w   330  h   588  vis  "Lorem ipsum dolor sit amet, consectetur…"
+      display: block; width: 330px; height: 588px; margin: 0px 0px 20px; padding: 0px; fontFamily: "Maison Regular"; fontSize: 15px; fontWeight: 400; lineHeight: 28px; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .post .rte img
+       x    15  y    907  w   330  h   175  vis  ""  img 600×318 …/Little_Wolf_Coffee-Edits-0056-squashed_grande.jpg
+      display: block; width: 329.969px; height: 174.891px; margin: 0px; padding: 0px; fontFamily: "Maison Regular"; fontSize: 15px; fontWeight: 400; lineHeight: 28px; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .post .extra
+       x    15  y   1102  w   330  h    24  vis  "Education"
+      display: block; width: 330px; height: 23.8906px; margin: 20px 0px 10px; padding: 0px; fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .share
+       x    15  y   1161  w   330  h    56  vis  ""
+      display: block; width: 330px; height: 56px; margin: 35px 0px 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .share a [1 of 2]
+       x    15  y   1161  w    36  h    36  vis  ""
+      display: inline-block; width: 36px; height: 36px; margin: 0px 5px 0px 0px; padding: 7px 0px 0px; fontFamily: monospace; fontSize: 28px; fontWeight: 400; lineHeight: normal; color: rgb(255, 255, 255); backgroundColor: rgb(59, 89, 152); border: 0px none rgb(255, 255, 255); borderRadius: 50%; textAlign: center; fontStyle: normal
+  .share a.facebook
+       x    15  y   1161  w    36  h    36  vis  ""
+      display: inline-block; width: 36px; height: 36px; margin: 0px 5px 0px 0px; padding: 7px 0px 0px; fontFamily: monospace; fontSize: 28px; fontWeight: 400; lineHeight: normal; color: rgb(255, 255, 255); backgroundColor: rgb(59, 89, 152); border: 0px none rgb(255, 255, 255); borderRadius: 50%; textAlign: center; fontStyle: normal
+  .share i [1 of 2]
+       x    19  y   1168  w    28  h    28  vis  ""
+      display: inline-block; width: 28px; height: 28px; margin: 0px; padding: 0px; fontFamily: FontColors; fontSize: 28px; fontWeight: 400; lineHeight: 28px; color: rgb(255, 255, 255); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(255, 255, 255); borderRadius: 0px; textAlign: center; fontStyle: normal
+  .comments
+       x    15  y   1217  w   330  h   512  vis  "Leave a comment: Please note, comments …"
+      display: block; width: 330px; height: 511.859px; margin: 0px; padding: 30px 0px 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .comments h3
+       x    15  y   1247  w   330  h    23  vis  "Leave a comment:"
+      display: block; width: 330px; height: 23px; margin: 0px; padding: 0px; fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 18.72px; fontWeight: 700; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .comments .row [1 of 5]
+       x    15  y   1295  w   330  h    42  vis  ""
+      display: block; width: 330px; height: 42px; margin: 0px 0px 10px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .comments input.text [1 of 2]
+       x    15  y   1295  w   330  h    42  vis  ""
+      display: inline-block; width: 330px; height: 42px; margin: 0px; padding: 8px 10px 7px; fontFamily: Poppins, sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgb(255, 255, 255); border: 1px solid rgb(124, 192, 253); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .comments textarea
+       x    15  y   1399  w   330  h   200  vis  ""
+      display: inline-block; width: 330px; height: 200px; margin: 0px; padding: 8px 10px 7px; fontFamily: Poppins, sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: 22px; color: rgb(24, 143, 251); backgroundColor: rgb(255, 255, 255); border: 1px solid rgb(124, 192, 253); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .comments h4
+       x    15  y   1613  w   330  h    38  vis  "Please note, comments must be approved …"
+      display: block; width: 330px; height: 38px; margin: 0px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: italic
+  .comments .btn
+       x    15  y   1661  w    68  h    68  vis  "Send"
+      display: block; width: 67.8594px; height: 67.8594px; margin: 0px; padding: 0px; fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 20px; color: rgb(255, 255, 255); backgroundColor: rgb(24, 143, 251); border: 0px none rgb(24, 143, 251); borderRadius: 50%; textAlign: center; fontStyle: normal
+  .pagination
+       x    15  y   1729  w   330  h    65  vis  "← Older Post / Newer Post →"
+      display: block; width: 330px; height: 65px; margin: 0px; padding: 30px 0px 10px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .pagination a [1 of 2]
+       x    15  y   1763  w   113  h    18  vis  "← Older Post"
+      display: inline; width: auto; height: auto; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .pagination h2 [1 of 3]
+       x    15  y   1759  w   108  h    25  vis  "← Older Post"
+      display: inline; width: auto; height: auto; margin: 0px; padding: 0px; fontFamily: Cardo, serif; fontSize: 18px; fontWeight: 700; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal
+  .pagination .divider
+       x   128  y   1759  w    20  h    25  vis  "/"
+      display: inline; width: auto; height: auto; margin: 0px; padding: 0px 6px 0px 8px; fontFamily: Cardo, serif; fontSize: 18px; fontWeight: 700; lineHeight: normal; color: rgb(24, 143, 251); backgroundColor: rgba(0, 0, 0, 0); border: 0px none rgb(24, 143, 251); borderRadius: 0px; textAlign: start; fontStyle: normal

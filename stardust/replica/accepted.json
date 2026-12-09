@@ -4,7 +4,7 @@
       "kind": "MISSING CTA",
       "text": "Shop Merch",
       "root": ".layout",
-      "reason": "Slick loop clones: the source DOM carries 2 cloned copies of slide 3 (and 1 of slide 2) beside the real slides; the build has one real slide each. Loop clones are presentational (recreation-procedure \u00a7 Carousels) \u2014 the real CTA is present."
+      "reason": "Slick loop clones: the source DOM carries 2 cloned copies of slide 3 (and 1 of slide 2) beside the real slides; the build has one real slide each. Loop clones are presentational (recreation-procedure § Carousels) — the real CTA is present."
     },
     {
       "kind": "MISSING CTA",
@@ -74,6 +74,216 @@
       "text": "Sign up to our mailing list",
       "root": "footer",
       "reason": "Role parity: the source marks every footer column title as <h1>; the build uses <h2> with the identical look (same face, size, colour, line-height)."
+    },
+    {
+      "kind": "ROLE SWAP",
+      "text": "Kercha",
+      "root": ".product",
+      "reason": "The theme renders the product title twice: a hidden h1.with-link inside a link (0×0) and the visible h1.without-link; the build has the one visible h1 (same look)."
+    },
+    {
+      "kind": "MISSING HEADING",
+      "text": "Kercha",
+      "root": ".product",
+      "reason": "Pair of the ROLE SWAP above: the visible title is present as the build h1."
+    },
+    {
+      "kind": "MISSING ICON",
+      "text": "add to cart",
+      "root": ".product",
+      "reason": "The Add to cart loading spinner is a 0×0 hidden svg on both sides (shown only while the cart request runs)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Little Wolf Candle",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Logo Ornament",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Little Wolf 12oz Mug",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Baseball Hat",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Crewneck Sweater",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Logo Hoodie",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Pocket Tee",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Gas Station Tee",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "xBloom Studio",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Winter Little Wolf Mug 8oz",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Little Wolf Carter Mug 20oz",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Sig. Drinks Sticker Sheet",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Tote Bag",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Baby Onesie",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Toddler Shirt",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "Children's Shirt",
+      "root": ".layout",
+      "reason": "The theme repeats each featured title as a hidden .title.mobile twin; the build restyles one title per breakpoint (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Little Wolf Candle",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Logo Ornament",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Little Wolf 12oz Mug",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Baseball Hat",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Crewneck Sweater",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Logo Hoodie",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Pocket Tee",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Gas Station Tee",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "xBloom Studio",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Winter Little Wolf Mug 8oz",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Little Wolf Carter Mug 20oz",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Sig. Drinks Sticker Sheet",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Tote Bag",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Baby Onesie",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Toddler Shirt",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Children's Shirt",
+      "root": ".layout",
+      "reason": "JOIN (#87): the source wraps each merch row in two links to the same product, both labelled; the build has one link around the whole row with the same aria-label (as home)."
     }
   ]
 }

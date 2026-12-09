@@ -1,0 +1,128 @@
+measure  https://littlewolf.coffee/blogs/blog
+  widths 1440, 360 · 20 selector(s) · 16 props · first match
+
+@ 1440px
+  root  scrollWidth  1440  viewport 1440  scrollHeight   2519
+  .layout .content
+       x     0  y    165  w  1440  h  2155  vis  "Blog Lorem Ipsum Posted on December 30,…"
+      display: block; width: 1440px; height: 2154.56px; margin: 0px; padding: 30px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .blog .inner
+       x   295  y    195  w   850  h  2095  vis  "Blog Lorem Ipsum Posted on December 30,…"
+      display: block; width: 850px; height: 2094.56px; margin: 0px 265px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: 850px
+  .section-header
+       x   295  y    195  w   850  h    55  vis  "Blog"
+      display: block; width: 850px; height: 55px; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .section-header h2 [1 of 2]
+       x   295  y    195  w    62  h    40  vis  "Blog"
+      display: inline-block; width: 61.9375px; height: 40px; margin: 0px 0px 15px; padding: 0px; fontFamily: Cardo, serif; fontSize: 29px; fontWeight: 700; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .section-header .rss
+       x   365  y    204  w    20  h    27  vis  ""
+      display: inline-block; width: 20px; height: 27px; margin: 0px 0px 15px 3px; padding: 0px; fontFamily: Cardo, serif; fontSize: 20px; fontWeight: 700; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .section-header .rss i
+       x   365  y    204  w    20  h    20  vis  ""
+      display: inline-block; width: 20px; height: 20px; margin: 0px; padding: 0px; fontFamily: FontColors; fontSize: 20px; fontWeight: 400; lineHeight: 20px; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .excerpts
+       x   295  y    250  w   850  h  2040  vis  "Lorem Ipsum Posted on December 30, 2016…"
+      display: block; width: 850px; height: 2039.56px; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post [1 of 4]
+       x   295  y    250  w   850  h   450  vis  "Lorem Ipsum Posted on December 30, 2016…"
+      display: block; width: 850px; height: 449.891px; margin: 0px 0px 60px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post h1 [1 of 4]
+       x   295  y    250  w   850  h    55  vis  "Lorem Ipsum"
+      display: block; width: 850px; height: 55px; margin: 0px; padding: 0px; fontFamily: Cardo, serif; fontSize: 40px; fontWeight: 700; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post h1 a [1 of 4]
+       x   295  y    250  w   244  h    55  vis  "Lorem Ipsum"
+      display: inline; width: auto; height: auto; margin: 0px; padding: 0px; fontFamily: Cardo, serif; fontSize: 40px; fontWeight: 700; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post h2 [1 of 4]
+       x   297  y    315  w   848  h    22  vis  "Posted on December 30, 2016"
+      display: block; width: 848px; height: 22px; margin: 10px 0px 30px 2px; padding: 0px; fontFamily: Cardo, serif; fontSize: 18px; fontWeight: 700; lineHeight: 22px; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post hr [1 of 4]
+       x   295  y    367  w    70  h     3  vis  ""
+      display: block; width: 70px; height: 3px; margin: 0px 0px 30px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(128, 128, 128); letterSpacing: normal; textTransform: none; textAlign: left; border: 0px none rgb(128, 128, 128); borderTop: 0px none rgb(128, 128, 128); maxWidth: 70px
+  .post .rte [1 of 4]
+       x   295  y    400  w   850  h   196  vis  "Lorem ipsum dolor sit amet, consectetur…"
+      display: block; width: 850px; height: 196px; margin: 0px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 28px; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post .rte p [1 of 4]
+       x   295  y    400  w   850  h   196  vis  "Lorem ipsum dolor sit amet, consectetur…"
+      display: block; width: 850px; height: 196px; margin: 0px; padding: 0px; fontFamily: "Maison Regular"; fontSize: 15px; fontWeight: 400; lineHeight: 28px; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post .btn [1 of 4]
+       x   295  y    616  w   173  h    40  vis  "read entire article"
+      display: inline-block; width: 173.125px; height: 40px; margin: 20px 0px 0px; padding: 8px 18px; fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 20px; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: center; border: 2px solid rgb(24, 143, 251); borderTop: 2px solid rgb(24, 143, 251); maxWidth: none
+  .post .extra [1 of 4]
+       x   295  y    676  w   850  h    24  vis  "1 Education"
+      display: block; width: 850px; height: 23.8906px; margin: 20px 0px 10px; padding: 0px; fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post .extra .comments
+       x   295  y    676  w    33  h    24  vis  "1"
+      display: inline-block; width: 32.8281px; height: 23.8906px; margin: 0px 14px 0px 0px; padding: 0px; fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post .extra i [1 of 5]
+       x   295  y    678  w    22  h    22  vis  ""
+      display: inline-block; width: 22px; height: 22px; margin: 0px 2px 0px 0px; padding: 0px; fontFamily: FontColors; fontSize: 22px; fontWeight: 400; lineHeight: 22px; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post .extra a [1 of 5]
+       x   295  y    677  w    33  h    21  vis  "1"
+      display: inline; width: auto; height: auto; margin: 0px; padding: 0px; fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post .tags [1 of 4]
+       x   346  y    676  w   111  h    24  vis  "Education"
+      display: inline-block; width: 111.047px; height: 23.8906px; margin: 0px; padding: 0px; fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+
+@ 360px
+  root  scrollWidth   360  viewport 360  scrollHeight   3845
+  .layout .content
+       x     0  y     90  w   360  h  3245  vis  "Blog Lorem Ipsum Posted on December 30,…"
+      display: block; width: 360px; height: 3244.56px; margin: 0px; padding: 15px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .blog .inner
+       x    15  y    105  w   330  h  3215  vis  "Blog Lorem Ipsum Posted on December 30,…"
+      display: block; width: 330px; height: 3214.56px; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: 850px
+  .section-header
+       x    15  y    105  w   330  h    55  vis  "Blog"
+      display: block; width: 330px; height: 55px; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .section-header h2 [1 of 2]
+       x    15  y    105  w    62  h    40  vis  "Blog"
+      display: inline-block; width: 61.9375px; height: 40px; margin: 0px 0px 15px; padding: 0px; fontFamily: Cardo, serif; fontSize: 29px; fontWeight: 700; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .section-header .rss
+       x    85  y    114  w    20  h    27  vis  ""
+      display: inline-block; width: 20px; height: 27px; margin: 0px 0px 15px 3px; padding: 0px; fontFamily: Cardo, serif; fontSize: 20px; fontWeight: 700; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .section-header .rss i
+       x    85  y    114  w    20  h    20  vis  ""
+      display: inline-block; width: 20px; height: 20px; margin: 0px; padding: 0px; fontFamily: FontColors; fontSize: 20px; fontWeight: 400; lineHeight: 20px; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .excerpts
+       x    15  y    160  w   330  h  3160  vis  "Lorem Ipsum Posted on December 30, 2016…"
+      display: block; width: 330px; height: 3159.56px; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post [1 of 4]
+       x    15  y    160  w   330  h   775  vis  "Lorem Ipsum Posted on December 30, 2016…"
+      display: block; width: 330px; height: 774.891px; margin: 0px 0px 15px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post h1 [1 of 4]
+       x    15  y    160  w   330  h    44  vis  "Lorem Ipsum"
+      display: block; width: 330px; height: 44px; margin: 0px; padding: 0px; fontFamily: Cardo, serif; fontSize: 32px; fontWeight: 700; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post h1 a [1 of 4]
+       x    15  y    160  w   195  h    44  vis  "Lorem Ipsum"
+      display: inline; width: auto; height: auto; margin: 0px; padding: 0px; fontFamily: Cardo, serif; fontSize: 32px; fontWeight: 700; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post h2 [1 of 4]
+       x    17  y    214  w   328  h    22  vis  "Posted on December 30, 2016"
+      display: block; width: 328px; height: 22px; margin: 10px 0px 30px 2px; padding: 0px; fontFamily: Cardo, serif; fontSize: 18px; fontWeight: 700; lineHeight: 22px; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post hr [1 of 4]
+       x    15  y    266  w    70  h     3  vis  ""
+      display: block; width: 70px; height: 3px; margin: 0px 0px 30px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; color: rgb(128, 128, 128); letterSpacing: normal; textTransform: none; textAlign: left; border: 0px none rgb(128, 128, 128); borderTop: 0px none rgb(128, 128, 128); maxWidth: 70px
+  .post .rte [1 of 4]
+       x    15  y    299  w   330  h   532  vis  "Lorem ipsum dolor sit amet, consectetur…"
+      display: block; width: 330px; height: 532px; margin: 0px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 28px; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post .rte p [1 of 4]
+       x    15  y    299  w   330  h   532  vis  "Lorem ipsum dolor sit amet, consectetur…"
+      display: block; width: 330px; height: 532px; margin: 0px; padding: 0px; fontFamily: "Maison Regular"; fontSize: 15px; fontWeight: 400; lineHeight: 28px; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post .btn [1 of 4]
+       x    15  y    851  w   173  h    40  vis  "read entire article"
+      display: inline-block; width: 173.125px; height: 40px; margin: 20px 0px 0px; padding: 8px 18px; fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 20px; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: center; border: 2px solid rgb(24, 143, 251); borderTop: 2px solid rgb(24, 143, 251); maxWidth: none
+  .post .extra [1 of 4]
+       x    15  y    911  w   330  h    24  vis  "1 Education"
+      display: block; width: 330px; height: 23.8906px; margin: 20px 0px 10px; padding: 0px; fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post .extra .comments
+       x    15  y    911  w    33  h    24  vis  "1"
+      display: inline-block; width: 32.8281px; height: 23.8906px; margin: 0px 14px 0px 0px; padding: 0px; fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post .extra i [1 of 5]
+       x    15  y    913  w    22  h    22  vis  ""
+      display: inline-block; width: 22px; height: 22px; margin: 0px 2px 0px 0px; padding: 0px; fontFamily: FontColors; fontSize: 22px; fontWeight: 400; lineHeight: 22px; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post .extra a [1 of 5]
+       x    15  y    912  w    33  h    21  vis  "1"
+      display: inline; width: auto; height: auto; margin: 0px; padding: 0px; fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none
+  .post .tags [1 of 4]
+       x    66  y    911  w   111  h    24  vis  "Education"
+      display: inline-block; width: 111.047px; height: 23.8906px; margin: 0px; padding: 0px; fontFamily: Poppins, sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; color: rgb(24, 143, 251); letterSpacing: normal; textTransform: none; textAlign: start; border: 0px none rgb(24, 143, 251); borderTop: 0px none rgb(24, 143, 251); maxWidth: none

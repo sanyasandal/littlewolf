@@ -125,7 +125,8 @@ header .header .main-nav a {
   color: var(--lw-blue);
 }
 
-header .header .main-nav a:hover span {
+header .header .main-nav a:hover span,
+header .header .main-nav a.active span {
   border-bottom: 2px solid var(--lw-blue);
 }
 

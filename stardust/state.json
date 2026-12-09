@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "writtenBy": "stardust:prototype",
-    "writtenAt": "2026-12-09T10:23:26Z",
+    "writtenAt": "2026-12-09T15:59:49Z",
     "stardustVersion": "0.10.0"
   },
   "site": {
@@ -58,17 +58,30 @@
       "type": "listing",
       "template": "blog",
       "archetype": true,
-      "status": "extracted",
+      "status": "approved",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-09T09:40:51.308Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T15:59:48Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-09T15:59:48Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-09T15:59:48Z",
+          "approvedBy": "hands-off"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/blogs-blog.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/blogs-blog-proposed.html",
       "migratedPath": null
     },
     {
@@ -98,17 +111,30 @@
       "type": "article",
       "template": "article",
       "archetype": true,
-      "status": "extracted",
+      "status": "approved",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-09T09:40:51.308Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T15:59:48Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-09T15:59:48Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-09T15:59:48Z",
+          "approvedBy": "hands-off"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/blogs-blog-lorem-ipsum-1.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/blogs-blog-lorem-ipsum-1-proposed.html",
       "migratedPath": null
     },
     {
@@ -198,17 +224,30 @@
       "type": "listing",
       "template": "collection",
       "archetype": true,
-      "status": "extracted",
+      "status": "approved",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-09T09:41:02.927Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T15:59:48Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-09T15:59:48Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-09T15:59:48Z",
+          "approvedBy": "hands-off"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/collections-coffee.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/collections-coffee-proposed.html",
       "migratedPath": null
     },
     {
@@ -338,17 +377,30 @@
       "type": "static",
       "template": "page",
       "archetype": true,
-      "status": "extracted",
+      "status": "approved",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-09T09:41:09.382Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T15:59:48Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-09T15:59:48Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-09T15:59:49Z",
+          "approvedBy": "hands-off"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/pages-about-us.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/pages-about-us-proposed.html",
       "migratedPath": null
     },
     {
@@ -458,17 +510,30 @@
       "type": "unique",
       "template": "page.merch (featured-products)",
       "archetype": true,
-      "status": "extracted",
+      "status": "approved",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-09T09:41:21.839Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T15:59:49Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-09T15:59:49Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-09T15:59:49Z",
+          "approvedBy": "hands-off"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/pages-merch.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/pages-merch-proposed.html",
       "migratedPath": null
     },
     {
@@ -498,17 +563,30 @@
       "type": "unique",
       "template": "page (smartrr-custom-subscription app section)",
       "archetype": true,
-      "status": "extracted",
+      "status": "approved",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-09T09:41:21.838Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T15:59:49Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-09T15:59:49Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-09T15:59:49Z",
+          "approvedBy": "hands-off"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/pages-subscribe.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/pages-subscribe-proposed.html",
       "migratedPath": null
     },
     {
@@ -518,17 +596,30 @@
       "type": "unique",
       "template": "page (Quiz Kit app)",
       "archetype": true,
-      "status": "extracted",
+      "status": "approved",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-09T09:41:27.302Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T15:59:49Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-09T15:59:49Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-09T15:59:49Z",
+          "approvedBy": "hands-off"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/pages-subscriptions-1.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/pages-subscriptions-1-proposed.html",
       "migratedPath": null
     },
     {
@@ -538,17 +629,30 @@
       "type": "form",
       "template": "page",
       "archetype": true,
-      "status": "extracted",
+      "status": "approved",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-09T09:41:27.456Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T15:59:49Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-09T15:59:49Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-09T15:59:49Z",
+          "approvedBy": "hands-off"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/pages-wholesale.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/pages-wholesale-proposed.html",
       "migratedPath": null
     },
     {
@@ -818,17 +922,30 @@
       "type": "program",
       "template": "product",
       "archetype": true,
-      "status": "extracted",
+      "status": "approved",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-09T09:41:46.887Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T15:59:49Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-09T15:59:49Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-09T15:59:49Z",
+          "approvedBy": "hands-off"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/products-kercha.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/products-kercha-proposed.html",
       "migratedPath": null
     },
     {

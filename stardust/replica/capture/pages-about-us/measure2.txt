@@ -1,0 +1,152 @@
+measure  https://littlewolf.coffee/pages/about-us
+  widths 1440, 360 · 24 selector(s) · 14 props · first match
+
+@ 1440px
+  root  scrollWidth  1440  viewport 1440  scrollHeight   3745
+  .page
+       x     0  y    165  w  1440  h  2864  vis  "Enjoy the little things. Our Philosophy…"
+      display: block; width: 1440px; height: 2864.17px; margin: 0px; padding: 30px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .page .inner
+       x   295  y    215  w   850  h  2784  vis  "Enjoy the little things. Our Philosophy…"
+      display: block; width: 850px; height: 2784.17px; margin: 0px 265px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .page .rte
+       x   295  y    215  w   850  h  2784  vis  "Enjoy the little things. Our Philosophy…"
+      display: block; width: 850px; height: 2784.17px; margin: 0px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 28px; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .page .rte h1
+       x   295  y    215  w   850  h   200  vis  "Enjoy the little things."
+      display: block; width: 850px; height: 200px; margin: 20px 0px 10px; padding: 0px; fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 90px; fontWeight: 700; lineHeight: 100px; textAlign: center; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .page .rte > img
+       x   295  y    554  w   850  h   567  vis  ""  img 1600×1067 …/7B4A3486.jpg
+      display: block; width: 850px; height: 566.844px; margin: 0px 0px 75px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .page .rte > h2
+       x   295  y   1196  w   850  h    40  vis  "Our Philosophy"
+      display: block; width: 850px; height: 40px; margin: 20px 0px 10px; padding: 0px; fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 32px; fontWeight: 700; lineHeight: normal; textAlign: center; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .page .rte > p [1 of 3]
+       x   295  y   1246  w   850  h   168  vis  "Passionate about making good coffee, we…"
+      display: block; width: 850px; height: 168px; margin: 0px 0px 20px; padding: 0px; fontFamily: "Maison Regular"; fontSize: 15px; fontWeight: 400; lineHeight: 28px; textAlign: center; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .two-column.no-float
+       x   295  y    485  w   850  h     0  vis  ""
+      display: inline-block; width: 850px; height: 0px; margin: 60px 0px; padding: 0px 30px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .two-column.extra-pad [1 of 2]
+       x   295  y   1557  w   850  h   938  vis  "Our Story Little Wolf Coffee began roas…"
+      display: inline-block; width: 850px; height: 938px; margin: 75px 0px 65px; padding: 0px 30px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .two-column .alpha [1 of 2]
+       x   325  y   1557  w   395  h   380  vis  ""
+      display: block; width: 395px; height: 380px; margin: 0px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: left; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .two-column .omega [1 of 3]
+       x   325  y    485  w   395  h     0  vis  ""
+      display: block; width: 395px; height: 0px; margin: 0px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .two-column img [1 of 3]
+       x   325  y   1557  w   395  h   380  vis  ""  img 1024×1024 …/Little.Wolf-Ebersole.photo-10_c1d805b3-89f0-4a26-bce3-1a02c76dca21_1024x1024.jpg
+      display: block; width: 395px; height: 380px; margin: 0px; padding: 0px 15px 0px 0px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: left; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .two-column h2
+       x   720  y   1577  w   395  h    40  vis  "Our Story"
+      display: block; width: 395px; height: 40px; margin: 20px 0px 10px; padding: 0px; fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 32px; fontWeight: 700; lineHeight: normal; textAlign: center; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .two-column p
+       x   720  y   1627  w   395  h   868  vis  "Little Wolf Coffee began roasting in 20…"
+      display: block; width: 395px; height: 868px; margin: 0px; padding: 0px; fontFamily: "Maison Regular"; fontSize: 15px; fontWeight: 400; lineHeight: 28px; textAlign: center; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .faq
+       x     0  y   3059  w  1440  h   407  vis  "FAQ When are orders roasted/shipped? + …"
+      display: block; width: 1440px; height: 407px; margin: 30px 0px 0px; padding: 30px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .faq .inner
+       x   245  y   3089  w   950  h   347  vis  "FAQ When are orders roasted/shipped? + …"
+      display: block; width: 950px; height: 347px; margin: 0px 215px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .faq-header
+       x   245  y   3089  w   950  h   100  vis  "FAQ"
+      display: block; width: 950px; height: 100px; margin: 0px 0px 30px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: center; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .faq-header h1
+       x   245  y   3089  w   950  h   100  vis  "FAQ"
+      display: block; width: 950px; height: 100px; margin: 0px 0px 10px; padding: 0px; fontFamily: Cardo, serif; fontSize: 90px; fontWeight: 700; lineHeight: 100px; textAlign: center; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .accordion [1 of 4]
+       x   245  y   3219  w   950  h    55  vis  "When are orders roasted/shipped? +"
+      display: block; width: 950px; height: 55px; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: left; border: ; borderBottom: 1px solid rgb(24, 143, 251); gap: normal; flexDirection: row
+  .accordion details [1 of 4]
+       x   245  y   3220  w   950  h    53  vis  "When are orders roasted/shipped? +"
+      display: block; width: 950px; height: 53px; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: left; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .accordion summary [1 of 4]
+       x   245  y   3220  w   950  h    53  vis  "When are orders roasted/shipped? +"
+      display: flex; width: 950px; height: 53px; margin: 0px; padding: 15px 10px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: left; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .accordion-header [1 of 4]
+       x   255  y   3235  w   930  h    23  vis  "When are orders roasted/shipped? +"
+      display: flex; width: 930px; height: 23px; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: left; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .accordion h3.title [1 of 4]
+       x   255  y   3235  w   905  h    23  vis  "When are orders roasted/shipped?"
+      display: block; width: 905.078px; height: 23px; margin: 0px; padding: 0px; fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 18.72px; fontWeight: 700; lineHeight: normal; textAlign: left; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .accordion h3.plus [1 of 4]
+       x  1175  y   3235  w    10  h    23  vis  "+"
+      display: block; width: 9.92188px; height: 23px; margin: 0px 0px 0px 15px; padding: 0px; fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 18.72px; fontWeight: 400; lineHeight: normal; textAlign: left; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+
+@ 360px
+  root  scrollWidth   360  viewport 360  scrollHeight   4072
+  .page
+       x     0  y     90  w   360  h  2893  vis  "Enjoy the little things. Our Philosophy…"
+      display: block; width: 360px; height: 2892.75px; margin: 0px; padding: 15px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .page .inner
+       x    15  y    125  w   330  h  2843  vis  "Enjoy the little things. Our Philosophy…"
+      display: block; width: 330px; height: 2842.75px; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .page .rte
+       x    15  y    125  w   330  h  2843  vis  "Enjoy the little things. Our Philosophy…"
+      display: block; width: 330px; height: 2842.75px; margin: 0px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: 28px; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .page .rte h1
+       x    15  y    125  w   330  h   116  vis  "Enjoy the little things."
+      display: block; width: 330px; height: 116px; margin: 20px 0px 10px; padding: 0px; fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 48px; fontWeight: 700; lineHeight: 58px; textAlign: center; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .page .rte > img
+       x    15  y    291  w   330  h   220  vis  ""  img 1600×1067 …/7B4A3486.jpg
+      display: block; width: 329.984px; height: 220.062px; margin: 0px 0px 50px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .page .rte > h2
+       x    15  y    561  w   330  h    40  vis  "Our Philosophy"
+      display: block; width: 330px; height: 40px; margin: 20px 0px 10px; padding: 0px; fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 32px; fontWeight: 700; lineHeight: normal; textAlign: center; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .page .rte > p [1 of 3]
+       x    15  y    611  w   330  h   336  vis  "Passionate about making good coffee, we…"
+      display: block; width: 330px; height: 336px; margin: 0px 0px 20px; padding: 0px; fontFamily: "Maison Regular"; fontSize: 15px; fontWeight: 400; lineHeight: 28px; textAlign: center; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .two-column.no-float
+       x    15  y    291  w   330  h     0  vis  ""
+      display: block; width: 330px; height: 0px; margin: 50px 0px 0px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .two-column.extra-pad [1 of 2]
+       x    15  y   1045  w   330  h     0  vis  "Our Story Little Wolf Coffee began roas…"
+      display: block; width: 330px; height: 0px; margin: 50px 0px 40px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .two-column .alpha [1 of 2]
+       x    15  y   1045  w   330  h     0  vis  ""
+      display: block; width: 330px; height: 0px; margin: 0px 0px 30px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: left; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .two-column .omega [1 of 3]
+       x    15  y    291  w   330  h     0  vis  ""
+      display: block; width: 330px; height: 0px; margin: 0px; padding: 0px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .two-column img [1 of 3]
+       x    15  y   1045  w   330  h   345  vis  ""  img 1024×1024 …/Little.Wolf-Ebersole.photo-10_c1d805b3-89f0-4a26-bce3-1a02c76dca21_1024x1024.jpg
+      display: block; width: 330px; height: 345px; margin: 0px; padding: 0px 0px 15px; fontFamily: "Work Sans", sans-serif; fontSize: 15px; fontWeight: 400; lineHeight: normal; textAlign: left; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .two-column h2
+       x    15  y   1410  w   330  h    40  vis  "Our Story"
+      display: block; width: 330px; height: 40px; margin: 20px 0px 10px; padding: 0px; fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 32px; fontWeight: 700; lineHeight: normal; textAlign: center; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .two-column p
+       x    15  y   1460  w   330  h   980  vis  "Little Wolf Coffee began roasting in 20…"
+      display: block; width: 330px; height: 980px; margin: 0px; padding: 0px; fontFamily: "Maison Regular"; fontSize: 15px; fontWeight: 400; lineHeight: 28px; textAlign: center; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .faq
+       x     0  y   2998  w   360  h   450  vis  "FAQ When are orders roasted/shipped? + …"
+      display: block; width: 360px; height: 450px; margin: 15px 0px 0px; padding: 15px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .faq .inner
+       x    15  y   3013  w   330  h   420  vis  "FAQ When are orders roasted/shipped? + …"
+      display: block; width: 330px; height: 420px; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: start; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .faq-header
+       x    15  y   3013  w   330  h    58  vis  "FAQ"
+      display: block; width: 330px; height: 58px; margin: 0px 0px 30px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: center; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .faq-header h1
+       x    15  y   3013  w   330  h    58  vis  "FAQ"
+      display: block; width: 330px; height: 58px; margin: 0px 0px 10px; padding: 0px; fontFamily: Cardo, serif; fontSize: 48px; fontWeight: 700; lineHeight: 58px; textAlign: center; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .accordion [1 of 4]
+       x    15  y   3101  w   330  h    78  vis  "When are orders roasted/shipped? +"
+      display: block; width: 330px; height: 78px; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: left; border: ; borderBottom: 1px solid rgb(24, 143, 251); gap: normal; flexDirection: row
+  .accordion details [1 of 4]
+       x    15  y   3102  w   330  h    76  vis  "When are orders roasted/shipped? +"
+      display: block; width: 330px; height: 76px; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: left; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .accordion summary [1 of 4]
+       x    15  y   3102  w   330  h    76  vis  "When are orders roasted/shipped? +"
+      display: flex; width: 330px; height: 76px; margin: 0px; padding: 15px 10px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: left; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .accordion-header [1 of 4]
+       x    25  y   3117  w   310  h    46  vis  "When are orders roasted/shipped? +"
+      display: flex; width: 310px; height: 46px; margin: 0px; padding: 0px; fontFamily: "Maison Regular", sans-serif; fontSize: 16px; fontWeight: 400; lineHeight: normal; textAlign: left; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .accordion h3.title [1 of 4]
+       x    25  y   3117  w   285  h    46  vis  "When are orders roasted/shipped?"
+      display: block; width: 285.078px; height: 46px; margin: 0px; padding: 0px; fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 18.72px; fontWeight: 700; lineHeight: normal; textAlign: left; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row
+  .accordion h3.plus [1 of 4]
+       x   325  y   3129  w    10  h    23  vis  "+"
+      display: block; width: 9.92188px; height: 23px; margin: 0px 0px 0px 15px; padding: 0px; fontFamily: fortescue-bold, "Times New Roman", serif; fontSize: 18.72px; fontWeight: 400; lineHeight: normal; textAlign: left; border: 0px none rgb(24, 143, 251); borderBottom: 0px none rgb(24, 143, 251); gap: normal; flexDirection: row

@@ -19,7 +19,8 @@
   --lw-font-heading: cardo, cardo-fallback, serif;
   --lw-font-ui: poppins, poppins-fallback, sans-serif;
   --lw-font-address: 'Work Sans', work-sans-fallback, sans-serif;
-  --lw-font-body: 'Maison Regular', sans-serif;
+  --lw-font-body: 'Maison Regular', maison-substitute, sans-serif;
+  --lw-font-display: fortescue-bold, fortescue-substitute, 'Times New Roman', serif;
 
   /* header height reserved before the header block loads */
   --nav-height: 165px;

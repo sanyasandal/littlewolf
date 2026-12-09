@@ -34,6 +34,27 @@
   src: url('assets/fonts/worksans-400.woff2') format('woff2');
 }
 
+@font-face {
+  font-family: maison-substitute;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 93.78%;
+  src: url('assets/fonts/worksans-400.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: fortescue-substitute;
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 107.06%;
+  src: url('assets/fonts/cardo-700.woff2') format('woff2');
+}
+
+/* fortescue-bold (licensed display face): Cardo 700 scaled to its measured advance (272.9 vs 254.9 px).
+   Maison Regular is a licensed kit (not rehosted): Work Sans scaled to Maison's measured advance
+   (1052.2 vs 1122 px on a 15px test string) keeps every wrap; the brand name stays first. */
 :root {
   --lw-blue: #188ffb;
   --lw-blue-hover: #7cc0fd;
@@ -45,7 +66,8 @@
   --lw-font-heading: cardo, serif;
   --lw-font-ui: poppins, sans-serif;
   --lw-font-address: 'Work Sans', sans-serif;
-  --lw-font-body: 'Maison Regular', sans-serif;
+  --lw-font-body: 'Maison Regular', maison-substitute, sans-serif;
+  --lw-font-display: fortescue-bold, fortescue-substitute, 'Times New Roman', serif;
   --lw-gutter: 30px;
 }
 
@@ -268,7 +290,8 @@ img {
   color: var(--lw-blue);
 }
 
-.header .main-nav a:hover span {
+.header .main-nav a:hover span,
+.header .main-nav a.active span {
   border-bottom: 2px solid var(--lw-blue);
 }
 

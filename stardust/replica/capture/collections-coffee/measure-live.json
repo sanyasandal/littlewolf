@@ -1,0 +1,1562 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/measure.mjs",
+    "writtenAt": "2026-12-09T11:08:59.158Z",
+    "urls": [
+      "https://littlewolf.coffee/collections/coffee"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "selectors": [
+      ".header",
+      ".main",
+      ".layout",
+      ".shopify-section",
+      ".layout .content",
+      ".layout .content > div",
+      ".layout .content .inner",
+      ".collection-products",
+      ".collection-product",
+      ".collection-product > .inner",
+      ".collection-product .image",
+      ".collection-product .image img",
+      ".collection-product .info",
+      ".collection-product .tag",
+      ".collection-product .shape",
+      ".collection-product .shape span",
+      ".footer",
+      ".header .main-nav a"
+    ],
+    "props": [
+      "display",
+      "position",
+      "boxSizing",
+      "width",
+      "height",
+      "maxWidth",
+      "margin",
+      "padding",
+      "gap",
+      "backgroundColor",
+      "backgroundImage",
+      "color",
+      "fontFamily",
+      "fontSize",
+      "fontWeight",
+      "lineHeight",
+      "letterSpacing",
+      "textTransform",
+      "textAlign",
+      "borderRadius",
+      "border",
+      "boxShadow",
+      "opacity",
+      "objectFit"
+    ],
+    "allMatches": false,
+    "failed": [],
+    "warnings": []
+  },
+  "widths": [
+    1440,
+    360
+  ],
+  "selectors": [
+    ".header",
+    ".main",
+    ".layout",
+    ".shopify-section",
+    ".layout .content",
+    ".layout .content > div",
+    ".layout .content .inner",
+    ".collection-products",
+    ".collection-product",
+    ".collection-product > .inner",
+    ".collection-product .image",
+    ".collection-product .image img",
+    ".collection-product .info",
+    ".collection-product .tag",
+    ".collection-product .shape",
+    ".collection-product .shape span",
+    ".footer",
+    ".header .main-nav a"
+  ],
+  "root": {
+    "https://littlewolf.coffee/collections/coffee": {
+      "360": {
+        "viewport": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "scrollHeight": 2160,
+        "overflowX": 0
+      },
+      "1440": {
+        "viewport": 1440,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 2077,
+        "overflowX": 0
+      }
+    }
+  },
+  "pages": {
+    "https://littlewolf.coffee/collections/coffee": {
+      "360": {
+        ".header": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 90
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "90.3281px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".main": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 90,
+              "w": 360,
+              "h": 2070
+            },
+            "visible": true,
+            "text": "New New New Sold Out New Sold Out Let's…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "2070px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".layout": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 90,
+              "w": 360,
+              "h": 1560
+            },
+            "visible": true,
+            "text": "New New New Sold Out New Sold Out",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "1560px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".shopify-section": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 90
+            },
+            "visible": true,
+            "text": "Coffee Merch Subscriptions FAQ Wholesal…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "90.3281px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".layout .content": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 15,
+              "y": 90,
+              "w": 330,
+              "h": 1560
+            },
+            "visible": true,
+            "text": "New New New Sold Out New Sold Out",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "330px",
+              "height": "1560px",
+              "maxWidth": "none",
+              "margin": "0px 15px",
+              "padding": "15px",
+              "gap": "normal",
+              "backgroundColor": "rgb(244, 242, 241)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".layout .content > div": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 30,
+              "y": 105,
+              "w": 300,
+              "h": 1530
+            },
+            "visible": true,
+            "text": "New New New Sold Out New Sold Out",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "300px",
+              "height": "1530px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".layout .content .inner": [
+          {
+            "index": 0,
+            "of": 17,
+            "rect": {
+              "x": 30,
+              "y": 105,
+              "w": 300,
+              "h": 1530
+            },
+            "visible": true,
+            "text": "New New New Sold Out New Sold Out",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "300px",
+              "height": "1530px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-products": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 20,
+              "y": 105,
+              "w": 310,
+              "h": 1530
+            },
+            "visible": true,
+            "text": "New New New Sold Out New Sold Out",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "310px",
+              "height": "1530px",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px -10px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-product": [
+          {
+            "index": 0,
+            "of": 16,
+            "rect": {
+              "x": 20,
+              "y": 105,
+              "w": 155,
+              "h": 181
+            },
+            "visible": true,
+            "text": "New",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "155px",
+              "height": "181.25px",
+              "maxWidth": "none",
+              "margin": "0px 0px 10px",
+              "padding": "0px 0px 0px 10px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-product > .inner": [
+          {
+            "index": 0,
+            "of": 16,
+            "rect": {
+              "x": 30,
+              "y": 105,
+              "w": 145,
+              "h": 181
+            },
+            "visible": true,
+            "text": "New",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "145px",
+              "height": "181.25px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-product .image": [
+          {
+            "index": 0,
+            "of": 16,
+            "rect": {
+              "x": 30,
+              "y": 105,
+              "w": 145,
+              "h": 181
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "145px",
+              "height": "181.25px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 0px 181.25px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-product .image img": [
+          {
+            "index": 0,
+            "of": 16,
+            "rect": {
+              "x": 30,
+              "y": 105,
+              "w": 145,
+              "h": 181
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "145px",
+              "height": "181.25px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "cover"
+            },
+            "img": {
+              "naturalWidth": 133,
+              "naturalHeight": 184,
+              "currentSrc": "https://littlewolf.coffee/cdn/shop/files/LW_LaJoya7_1512x.png?v=1796140088"
+            }
+          }
+        ],
+        ".collection-product .info": [
+          {
+            "index": 0,
+            "of": 16,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "From $40.00 La Joya - Lot 7 Auction Lit…",
+            "props": {
+              "display": "none",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "100%",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-product .tag": [
+          {
+            "index": 0,
+            "of": 6,
+            "rect": {
+              "x": 119,
+              "y": 115,
+              "w": 46,
+              "h": 50
+            },
+            "visible": true,
+            "text": "New",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "46.2969px",
+              "height": "50.2969px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-product .shape": [
+          {
+            "index": 0,
+            "of": 6,
+            "rect": {
+              "x": 119,
+              "y": 115,
+              "w": 46,
+              "h": 46
+            },
+            "visible": true,
+            "text": "New",
+            "props": {
+              "display": "table",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "46.2969px",
+              "height": "46.2969px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(24, 143, 251)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Cardo, serif",
+              "fontSize": "11px",
+              "fontWeight": "700",
+              "lineHeight": "16px",
+              "letterSpacing": "1px",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "50%",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-product .shape span": [
+          {
+            "index": 0,
+            "of": 6,
+            "rect": {
+              "x": 119,
+              "y": 115,
+              "w": 46,
+              "h": 46
+            },
+            "visible": true,
+            "text": "New",
+            "props": {
+              "display": "table-cell",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "46.2969px",
+              "height": "46.2969px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Cardo, serif",
+              "fontSize": "11px",
+              "fontWeight": "700",
+              "lineHeight": "16px",
+              "letterSpacing": "1px",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".footer": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 1665,
+              "w": 360,
+              "h": 495
+            },
+            "visible": true,
+            "text": "Let's Talk! Wholesale Inquiry Contact U…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "495px",
+              "maxWidth": "1940px",
+              "margin": "15px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(244, 242, 241)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".header .main-nav a": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Coffee",
+            "props": {
+              "display": "inline-block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "10px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "Poppins, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "lineHeight": "20px",
+              "letterSpacing": "1px",
+              "textTransform": "lowercase",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ]
+      },
+      "1440": {
+        ".header": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 165
+            },
+            "visible": true,
+            "text": "coffee merch subscriptions faq wholesal…",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "165px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".main": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 165,
+              "w": 1440,
+              "h": 1912
+            },
+            "visible": true,
+            "text": "New New New Sold Out New Sold Out Let's…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "1911.5px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".layout": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 165,
+              "w": 1440,
+              "h": 1713
+            },
+            "visible": true,
+            "text": "New New New Sold Out New Sold Out",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "1712.5px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".shopify-section": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 165
+            },
+            "visible": true,
+            "text": "Coffee Merch Subscriptions FAQ Wholesal…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "165px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".layout .content": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 30,
+              "y": 165,
+              "w": 1380,
+              "h": 1713
+            },
+            "visible": true,
+            "text": "New New New Sold Out New Sold Out",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1380px",
+              "height": "1712.5px",
+              "maxWidth": "none",
+              "margin": "0px 30px",
+              "padding": "30px",
+              "gap": "normal",
+              "backgroundColor": "rgb(244, 242, 241)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".layout .content > div": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 60,
+              "y": 195,
+              "w": 1320,
+              "h": 1653
+            },
+            "visible": true,
+            "text": "New New New Sold Out New Sold Out",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1320px",
+              "height": "1652.5px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".layout .content .inner": [
+          {
+            "index": 0,
+            "of": 17,
+            "rect": {
+              "x": 60,
+              "y": 195,
+              "w": 1320,
+              "h": 1653
+            },
+            "visible": true,
+            "text": "New New New Sold Out New Sold Out",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1320px",
+              "height": "1652.5px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-products": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 50,
+              "y": 195,
+              "w": 1330,
+              "h": 1653
+            },
+            "visible": true,
+            "text": "New New New Sold Out New Sold Out",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1330px",
+              "height": "1652.5px",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px -10px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-product": [
+          {
+            "index": 0,
+            "of": 16,
+            "rect": {
+              "x": 50,
+              "y": 195,
+              "w": 333,
+              "h": 403
+            },
+            "visible": true,
+            "text": "New",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "332.5px",
+              "height": "403.125px",
+              "maxWidth": "none",
+              "margin": "0px 0px 10px",
+              "padding": "0px 0px 0px 10px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-product > .inner": [
+          {
+            "index": 0,
+            "of": 16,
+            "rect": {
+              "x": 60,
+              "y": 195,
+              "w": 323,
+              "h": 403
+            },
+            "visible": true,
+            "text": "New",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "322.5px",
+              "height": "403.125px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-product .image": [
+          {
+            "index": 0,
+            "of": 16,
+            "rect": {
+              "x": 60,
+              "y": 195,
+              "w": 323,
+              "h": 403
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "322.5px",
+              "height": "403.125px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 0px 403.125px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-product .image img": [
+          {
+            "index": 0,
+            "of": 16,
+            "rect": {
+              "x": 60,
+              "y": 195,
+              "w": 323,
+              "h": 403
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "322.5px",
+              "height": "403.125px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "cover"
+            },
+            "img": {
+              "naturalWidth": 1066,
+              "naturalHeight": 1476,
+              "currentSrc": "https://littlewolf.coffee/cdn/shop/files/LW_LaJoya7_1512x.png?v=1796140088"
+            }
+          }
+        ],
+        ".collection-product .info": [
+          {
+            "index": 0,
+            "of": 16,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "From $40.00 La Joya - Lot 7 Auction Lit…",
+            "props": {
+              "display": "none",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "100%",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-product .tag": [
+          {
+            "index": 0,
+            "of": 6,
+            "rect": {
+              "x": 326,
+              "y": 205,
+              "w": 46,
+              "h": 50
+            },
+            "visible": true,
+            "text": "New",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "46.2969px",
+              "height": "50.2969px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-product .shape": [
+          {
+            "index": 0,
+            "of": 6,
+            "rect": {
+              "x": 326,
+              "y": 205,
+              "w": 46,
+              "h": 46
+            },
+            "visible": true,
+            "text": "New",
+            "props": {
+              "display": "table",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "46.2969px",
+              "height": "46.2969px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(24, 143, 251)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Cardo, serif",
+              "fontSize": "13px",
+              "fontWeight": "700",
+              "lineHeight": "16px",
+              "letterSpacing": "1px",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "50%",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".collection-product .shape span": [
+          {
+            "index": 0,
+            "of": 6,
+            "rect": {
+              "x": 326,
+              "y": 205,
+              "w": 46,
+              "h": 46
+            },
+            "visible": true,
+            "text": "New",
+            "props": {
+              "display": "table-cell",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "46.2969px",
+              "height": "46.2969px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Cardo, serif",
+              "fontSize": "13px",
+              "fontWeight": "700",
+              "lineHeight": "16px",
+              "letterSpacing": "1px",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".footer": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 30,
+              "y": 1878,
+              "w": 1380,
+              "h": 199
+            },
+            "visible": true,
+            "text": "Let's Talk! Wholesale Inquiry Contact U…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1380px",
+              "height": "199px",
+              "maxWidth": "1940px",
+              "margin": "0px 30px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(244, 242, 241)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".header .main-nav a": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 314,
+              "y": 115,
+              "w": 83,
+              "h": 40
+            },
+            "visible": true,
+            "text": "coffee",
+            "props": {
+              "display": "inline-block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "82.625px",
+              "height": "40px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "10px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "Poppins, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "lineHeight": "20px",
+              "letterSpacing": "1px",
+              "textTransform": "lowercase",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

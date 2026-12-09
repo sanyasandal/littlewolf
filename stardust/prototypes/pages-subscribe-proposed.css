@@ -1,0 +1,124 @@
+/* Little Wolf subscribe page — the Smartrr subscription builder's first step, recreated statically
+   (static-snapshot, dynamic-features row 6). Values from the live render + Smartrr's
+   subscription.scss (stardust/replica/capture/pages-subscribe). */
+
+.subscription-builder {
+  display: flow-root;
+  margin: 0 30px 30px;
+  padding: 0 30px 30px;
+  background: var(--lw-canvas);
+  text-align: center;
+}
+
+.subscription-builder .inner {
+  display: flex;
+  flex-direction: column;
+  margin-top: 150px;
+  padding: 0 66px;
+}
+
+.subscription-builder .builder-heading {
+  align-self: center;
+  margin: 20px 0 10px;
+  font-family: var(--lw-font-display);
+  font-size: 90px;
+  font-weight: 500;
+  line-height: 90px;
+}
+
+.subscription-builder .step {
+  padding-top: 155px;
+}
+
+.subscription-builder .step h2 {
+  margin: 30px 0 10px;
+  font-family: var(--lw-font-display);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 36px;
+}
+
+.subscription-builder .description {
+  max-width: 500px;
+  margin: 0 auto 60px;
+  font-family: var(--lw-font-body);
+  font-size: 15px;
+  line-height: 25px;
+}
+
+.subscription-builder .options {
+  display: flex;
+  justify-content: center;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.subscription-builder .options a {
+  display: flex;
+  flex: 0 1 auto;
+  text-decoration: none;
+}
+
+/* Smartrr: each card is a flex column; the cards share a non-wrapping flex row */
+.subscription-builder .option {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0 17px;
+  cursor: pointer;
+}
+
+.subscription-builder .option img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.subscription-builder .option label {
+  display: block;
+  font-family: var(--lw-font-body);
+  font-size: 16px;
+  line-height: 18px;
+  color: var(--lw-muted);
+  cursor: pointer;
+}
+
+@media (width >= 911px) {
+  .subscription-builder .option {
+    max-width: 400px;
+  }
+}
+
+@media (width <= 910px) {
+  .subscription-builder .option {
+    width: 45%;
+  }
+}
+
+@media (width <= 425px) {
+  .subscription-builder {
+    margin: 40px 0 0;
+    padding: 0 10px;
+  }
+
+  .subscription-builder .inner {
+    margin-top: 80px;
+    padding: 0 17px;
+  }
+
+  .subscription-builder .builder-heading {
+    font-size: 43.2px;
+    line-height: 58px;
+  }
+
+  .subscription-builder .step h2 {
+    font-size: 30px;
+  }
+
+  .subscription-builder .option {
+    width: 80%;
+    margin-bottom: 20px;
+  }
+}

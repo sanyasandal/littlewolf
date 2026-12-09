@@ -1,0 +1,135 @@
+/* Little Wolf blog index (listing sub-template) — lifted from the theme (.content.blog.list, .post). */
+
+.blog-list {
+  padding: 30px;
+  background: var(--lw-canvas);
+}
+
+.blog-list .inner {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.blog-list .section-header {
+  height: 55px;
+}
+
+.blog-list .section-header a {
+  text-decoration: none;
+}
+
+.blog-list .section-title {
+  display: inline-block;
+  margin: 0 0 15px;
+  font-family: var(--lw-font-heading);
+  font-size: 29px;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.blog-list .rss {
+  display: inline-block;
+  width: 20px;
+  height: 27px;
+  margin: 0 0 15px 3px;
+  vertical-align: baseline;
+}
+
+.blog-list .rss .icon {
+  width: 20px;
+  height: 20px;
+  vertical-align: top;
+}
+
+/* ============ post excerpt (shared with the article archetype) ============ */
+.post {
+  margin: 0 0 60px;
+}
+
+.post-title {
+  font-family: var(--lw-font-heading);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: normal;
+  overflow-wrap: break-word;
+}
+
+.post-title a {
+  text-decoration: none;
+}
+
+.post-date {
+  margin: 10px 0 30px 2px;
+  font-family: var(--lw-font-heading);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+.post hr {
+  display: block;
+  max-width: 70px;
+  height: 3px;
+  margin: 0 0 30px;
+  border: 0;
+  background: var(--lw-blue);
+}
+
+.post .rte p {
+  font-family: var(--lw-font-body);
+  font-size: 15px;
+  line-height: 28px;
+}
+
+.post .btn.more {
+  margin-top: 20px;
+}
+
+.post .extra {
+  margin: 20px 0 10px;
+  font-family: var(--lw-font-ui);
+  font-size: 15px;
+  line-height: normal;
+}
+
+.post .extra a {
+  text-decoration: none;
+}
+
+.post .extra .comments {
+  display: inline-block;
+  margin-right: 14px;
+}
+
+.post .extra .tags {
+  display: inline-block;
+}
+
+.post .extra .icon {
+  width: 22px;
+  height: 22px;
+  margin-right: 2px;
+  vertical-align: middle;
+}
+
+/* ============ end post excerpt ============ */
+
+@media (width <= 960px) {
+  .post-title {
+    font-size: 32px;
+  }
+}
+
+@media (width <= 620px) {
+  .blog-list {
+    padding: 15px;
+  }
+
+  .post {
+    margin-bottom: 15px;
+  }
+}
+
+.icon-rss { --icon: url('assets/icons/rss.svg'); }
+.icon-comment { --icon: url('assets/icons/comment.svg'); }
+.icon-tag { --icon: url('assets/icons/tag.svg'); }

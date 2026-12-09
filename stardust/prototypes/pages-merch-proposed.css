@@ -1,0 +1,48 @@
+/* Little Wolf merch page — the home featured-rows module (index-proposed.css) as a variant:
+   50/50 columns (no overlap), a Cardo price line, the section inset like every other band. */
+
+.featured-products.merch {
+  margin: 30px 30px 0;
+}
+
+.featured-products.merch .picture {
+  width: 50%;
+  background-image: var(--pic);
+}
+
+.featured-products.merch .info .left {
+  width: 50%;
+}
+
+.featured-products.merch .price {
+  margin-top: 10px;
+  font-family: var(--lw-font-heading);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 55px;
+}
+
+@media (width <= 620px) {
+  .featured-products.merch {
+    margin: 15px 15px 0;
+  }
+
+  .featured-products.merch .picture {
+    width: 100%;
+    background-image: var(--pic-mobile);
+  }
+
+  .featured-products.merch .info .left {
+    width: 100%;
+  }
+
+  .featured-products.merch .title {
+    padding-bottom: 0;
+  }
+
+  .featured-products.merch .price {
+    display: inline-block;
+    font-size: 30px;
+    line-height: 34px;
+  }
+}

@@ -107,6 +107,8 @@ export default async function decorate(block) {
       const span = document.createElement('span');
       span.append(...a.childNodes);
       a.append(span);
+      // the theme marks the link whose path is the current page
+      if (a.pathname === window.location.pathname) a.classList.add('active');
     });
     mainNav.append(linkList);
   }

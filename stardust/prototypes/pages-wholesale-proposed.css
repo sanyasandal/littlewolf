@@ -1,0 +1,12 @@
+/* Little Wolf form archetype — page-modules.css (page body, FAQ) + the centred illustration and
+   the HubSpot embed container (embed-passthrough: the live form renders inside it). */
+
+.page-body .center-col {
+  line-height: normal;
+}
+
+.page-body .center-col img {
+  width: auto;
+  max-width: 100%;
+  margin: 0 auto;
+}

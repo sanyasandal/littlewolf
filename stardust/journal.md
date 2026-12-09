@@ -64,3 +64,29 @@ Track: site-scope. The 46 draft rows were merged into 27 features in stardust/dy
 - Root PRODUCT.md / DESIGN.md / DESIGN.json now the verbatim `current/` promotion; direction.md rewritten with the 66-page roster.
 - `stardust/reconcile-first-page.md`: 6 confirmed, 1 corrected (dynamics interim tiers aligned), side-cart drawer deferred to the commerce decision.
 - `index` advanced to approved (hands-off) with the gated prototype.
+
+## Handoff (Track A) — home content in DA and previewed; code push blocked (2026-12-09)
+- DA token captured from a signed-in da.live session (stardust/.work/da-token.txt, gitignored, ~24 h).
+- 7 editorial images → `media/home/` (ledger stardust/deploy/media-ledger.json). localize-links --check PASS, davids-model-lint 0 🔴 (map 🟡 D1 justified in eds-conversion-log.md), sanitise done.
+- /index, /nav, /footer PUT + previewed on main--littlewolf--sanyasandal.aem.page (not published): 200, one h1, 6 img, 0 about:error, icons resolved.
+- Code commit edb7001 is on local main + replica-home; `git push origin main` is refused (403 for the active GitHub account ssandal_adobe). The published-origin gate waits for the push.
+
+## Recreate (site scope) — 9 more archetypes authored after the fan-out stalled (2026-12-09)
+- Four background agents stalled at the authoring step (stream watchdog, twice); their captures were kept and the archetypes were recreated in the main session, one at a time.
+- Shared layers: `shared.css`/`shared.js` (chrome, now with the active-nav rule and two licensed-font substitutes: Maison Regular → Work Sans size-adjust 93.78 %, fortescue-bold → Cardo 700 size-adjust 107.06 %, both measured on live), `page-modules.css` (page body + FAQ), `collections-coffee-proposed.css` (product-card), `index-proposed.css` (featured rows, reused by merch as a variant).
+- Live drift found and followed: /collections/coffee lists 13 products today vs 16 at the crawl; product recommendations are randomized per load.
+
+## Source-fidelity gate (site scope) — all 10 archetypes pass at 1440 and 360 (2026-12-09)
+| archetype | 1440 | 360 | notes |
+|---|---|---|---|
+| index (home) | 0.83 % Δ0 | 0.49 % Δ0 | re-confirmed after foundation changes |
+| collections-coffee | 0.19 % Δ1 | 0.86 % Δ0 | rebuilt from the live listing |
+| blogs-blog | 2.07 % Δ0 | 4.72 % Δ0 | Maison substitute glyphs |
+| blogs-blog-lorem-ipsum-1 | 1.10 % Δ4 | 3.07 % Δ5 | |
+| pages-about-us | 1.25 % | 3.44 % | Δ in footer/FAQ bands only — R-02 |
+| pages-wholesale | 0.74 % Δ0 | 2.08 % Δ0 | HubSpot embed passthrough |
+| products-kercha | 0.76 % Δ1 | 2.55 % Δ1 | rail masked (randomized); unmasked 14.2 % / 9.2 % |
+| pages-merch | 0.07 % Δ0 | 0.02 % Δ0 | featured variant |
+| pages-subscribe | 1.29 % | 3.75 % | Δ in footer band only — R-03 |
+| pages-subscriptions-1 | 0.06 % Δ0 | 0.17 % Δ0 | Quiz Kit landing static |
+- content-diff 0 🔴 / 0 nothing-lost on every page (47 accepted entries, each with its reason); clip 0; cap-probe PASS on all 10.

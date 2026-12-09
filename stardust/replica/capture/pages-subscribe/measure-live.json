@@ -1,0 +1,1480 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/measure.mjs",
+    "writtenAt": "2026-12-09T11:09:49.469Z",
+    "urls": [
+      "https://littlewolf.coffee/pages/subscribe"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "selectors": [
+      ".layout",
+      ".layout .content",
+      ".layout .inner",
+      "#rte",
+      "#shopify-section-smartrr-custom-subscription > div",
+      ".smartrr-subscription-page-heading",
+      "#ss1",
+      "#ss1 h2",
+      "#ss1 .description",
+      "#ss1 .options",
+      ".option.recurring",
+      ".option.prepaid",
+      ".option img",
+      ".option label",
+      "#ss1 a",
+      "#ss2",
+      ".footer"
+    ],
+    "props": [
+      "display",
+      "position",
+      "boxSizing",
+      "width",
+      "height",
+      "maxWidth",
+      "margin",
+      "padding",
+      "gap",
+      "backgroundColor",
+      "backgroundImage",
+      "color",
+      "fontFamily",
+      "fontSize",
+      "fontWeight",
+      "lineHeight",
+      "letterSpacing",
+      "textTransform",
+      "textAlign",
+      "borderRadius",
+      "border",
+      "boxShadow",
+      "opacity",
+      "objectFit"
+    ],
+    "allMatches": false,
+    "failed": [],
+    "warnings": []
+  },
+  "widths": [
+    1440,
+    360
+  ],
+  "selectors": [
+    ".layout",
+    ".layout .content",
+    ".layout .inner",
+    "#rte",
+    "#shopify-section-smartrr-custom-subscription > div",
+    ".smartrr-subscription-page-heading",
+    "#ss1",
+    "#ss1 h2",
+    "#ss1 .description",
+    "#ss1 .options",
+    ".option.recurring",
+    ".option.prepaid",
+    ".option img",
+    ".option label",
+    "#ss1 a",
+    "#ss2",
+    ".footer"
+  ],
+  "root": {
+    "https://littlewolf.coffee/pages/subscribe": {
+      "360": {
+        "viewport": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "scrollHeight": 1635,
+        "overflowX": 0
+      },
+      "1440": {
+        "viewport": 1440,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1512,
+        "overflowX": 0
+      }
+    }
+  },
+  "pages": {
+    "https://littlewolf.coffee/pages/subscribe": {
+      "360": {
+        ".layout": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 130,
+              "w": 360,
+              "h": 844
+            },
+            "visible": true,
+            "text": "Subscription Options Choose Your Subscr…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "843.828px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".layout .content": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 130,
+              "w": 360,
+              "h": 844
+            },
+            "visible": true,
+            "text": "Subscription Options Choose Your Subscr…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "843.828px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 10px",
+              "gap": "normal",
+              "backgroundColor": "rgb(244, 242, 241)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".layout .inner": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 10,
+              "y": 210,
+              "w": 340,
+              "h": 764
+            },
+            "visible": true,
+            "text": "Subscription Options Choose Your Subscr…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "340px",
+              "height": "763.828px",
+              "maxWidth": "none",
+              "margin": "80px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#rte": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 10,
+              "y": 210,
+              "w": 340,
+              "h": 764
+            },
+            "visible": true,
+            "text": "Subscription Options Choose Your Subscr…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "340px",
+              "height": "763.828px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#shopify-section-smartrr-custom-subscription > div": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 27,
+              "y": 210,
+              "w": 306,
+              "h": 764
+            },
+            "visible": true,
+            "text": "Subscription Options Choose Your Subscr…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "306px",
+              "height": "763.828px",
+              "maxWidth": "none",
+              "margin": "0px 17px",
+              "padding": "0px",
+              "gap": "155px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".smartrr-subscription-page-heading": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 47,
+              "y": 230,
+              "w": 265,
+              "h": 116
+            },
+            "visible": true,
+            "text": "Subscription Options",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "265.125px",
+              "height": "116px",
+              "maxWidth": "none",
+              "margin": "20px 0px 10px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "fortescue-bold, \"Times New Roman\", serif",
+              "fontSize": "43.2px",
+              "fontWeight": "500",
+              "lineHeight": "58px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#ss1": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 27,
+              "y": 511,
+              "w": 306,
+              "h": 463
+            },
+            "visible": true,
+            "text": "Choose Your Subscription Type Craft you…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "306px",
+              "height": "462.828px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#ss1 h2": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 27,
+              "y": 541,
+              "w": 306,
+              "h": 72
+            },
+            "visible": true,
+            "text": "Choose Your Subscription Type",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "306px",
+              "height": "72px",
+              "maxWidth": "none",
+              "margin": "30px 0px 10px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "fortescue-bold, \"Times New Roman\", serif",
+              "fontSize": "30px",
+              "fontWeight": "400",
+              "lineHeight": "36px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#ss1 .description": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 27,
+              "y": 623,
+              "w": 306,
+              "h": 150
+            },
+            "visible": true,
+            "text": "Craft your subscription just the way yo…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "306px",
+              "height": "150px",
+              "maxWidth": "500px",
+              "margin": "0px 0px 60px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+              "fontSize": "15px",
+              "fontWeight": "400",
+              "lineHeight": "25px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#ss1 .options": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 27,
+              "y": 833,
+              "w": 306,
+              "h": 141
+            },
+            "visible": true,
+            "text": "Recurring Gift/Prepaid",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "306px",
+              "height": "140.828px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "0px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".option.recurring": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 44,
+              "y": 833,
+              "w": 73,
+              "h": 121
+            },
+            "visible": true,
+            "text": "Recurring",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "72.7812px",
+              "height": "120.828px",
+              "maxWidth": "none",
+              "margin": "0px 17px 20px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".option.prepaid": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 151,
+              "y": 833,
+              "w": 165,
+              "h": 121
+            },
+            "visible": true,
+            "text": "Gift/Prepaid",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "165.219px",
+              "height": "120.828px",
+              "maxWidth": "none",
+              "margin": "0px 17px 20px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".option img": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 44,
+              "y": 833,
+              "w": 73,
+              "h": 45
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "72.7812px",
+              "height": "45.2969px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            },
+            "img": {
+              "naturalWidth": 670,
+              "naturalHeight": 417,
+              "currentSrc": "https://cdn.shopify.com/s/files/1/1633/8209/files/Subscription_recurring_800x800.png?2316230806173192826"
+            }
+          }
+        ],
+        ".option label": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 44,
+              "y": 936,
+              "w": 73,
+              "h": 18
+            },
+            "visible": true,
+            "text": "Recurring",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "72.7812px",
+              "height": "18px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(179, 179, 179)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(179, 179, 179)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#ss1 a": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 134,
+              "y": 833,
+              "w": 199,
+              "h": 141
+            },
+            "visible": true,
+            "text": "Gift/Prepaid",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "199.219px",
+              "height": "140.828px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#ss2": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Choose Your Frequency Coffees are roast…",
+            "props": {
+              "display": "none",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "100%",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".footer": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 989,
+              "w": 360,
+              "h": 646
+            },
+            "visible": true,
+            "text": "Let's Talk! Wholesale Inquiry Contact U…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "646px",
+              "maxWidth": "1940px",
+              "margin": "15px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(244, 242, 241)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ]
+      },
+      "1440": {
+        ".layout": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 165,
+              "w": 1440,
+              "h": 1078
+            },
+            "visible": true,
+            "text": "Subscription Options Choose Your Subscr…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "1077.95px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".layout .content": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 30,
+              "y": 165,
+              "w": 1380,
+              "h": 1048
+            },
+            "visible": true,
+            "text": "Subscription Options Choose Your Subscr…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1380px",
+              "height": "1047.95px",
+              "maxWidth": "none",
+              "margin": "0px 30px 30px",
+              "padding": "0px 30px 30px",
+              "gap": "normal",
+              "backgroundColor": "rgb(244, 242, 241)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".layout .inner": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 60,
+              "y": 315,
+              "w": 1320,
+              "h": 868
+            },
+            "visible": true,
+            "text": "Subscription Options Choose Your Subscr…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1320px",
+              "height": "867.953px",
+              "maxWidth": "none",
+              "margin": "150px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#rte": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 60,
+              "y": 315,
+              "w": 1320,
+              "h": 868
+            },
+            "visible": true,
+            "text": "Subscription Options Choose Your Subscr…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1320px",
+              "height": "867.953px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#shopify-section-smartrr-custom-subscription > div": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 126,
+              "y": 315,
+              "w": 1188,
+              "h": 868
+            },
+            "visible": true,
+            "text": "Subscription Options Choose Your Subscr…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1188px",
+              "height": "867.953px",
+              "maxWidth": "none",
+              "margin": "0px 66px",
+              "padding": "0px",
+              "gap": "155px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".smartrr-subscription-page-heading": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 444,
+              "y": 335,
+              "w": 552,
+              "h": 180
+            },
+            "visible": true,
+            "text": "Subscription Options",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "552.344px",
+              "height": "180px",
+              "maxWidth": "none",
+              "margin": "20px 0px 10px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "fortescue-bold, \"Times New Roman\", serif",
+              "fontSize": "90px",
+              "fontWeight": "500",
+              "lineHeight": "90px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#ss1": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 126,
+              "y": 680,
+              "w": 1188,
+              "h": 503
+            },
+            "visible": true,
+            "text": "Choose Your Subscription Type Craft you…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1188px",
+              "height": "502.953px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#ss1 h2": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 480,
+              "y": 710,
+              "w": 480,
+              "h": 36
+            },
+            "visible": true,
+            "text": "Choose Your Subscription Type",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "480.172px",
+              "height": "36px",
+              "maxWidth": "none",
+              "margin": "30px 0px 10px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "fortescue-bold, \"Times New Roman\", serif",
+              "fontSize": "32px",
+              "fontWeight": "400",
+              "lineHeight": "36px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#ss1 .description": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 470,
+              "y": 756,
+              "w": 500,
+              "h": 100
+            },
+            "visible": true,
+            "text": "Craft your subscription just the way yo…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "500px",
+              "height": "100px",
+              "maxWidth": "500px",
+              "margin": "0px 0px 60px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+              "fontSize": "15px",
+              "fontWeight": "400",
+              "lineHeight": "25px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#ss1 .options": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 286,
+              "y": 916,
+              "w": 868,
+              "h": 267
+            },
+            "visible": true,
+            "text": "Recurring Gift/Prepaid",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "868px",
+              "height": "266.953px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "0px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".option.recurring": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 303,
+              "y": 916,
+              "w": 400,
+              "h": 267
+            },
+            "visible": true,
+            "text": "Recurring",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "400px",
+              "height": "266.953px",
+              "maxWidth": "400px",
+              "margin": "0px 17px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".option.prepaid": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 737,
+              "y": 916,
+              "w": 400,
+              "h": 267
+            },
+            "visible": true,
+            "text": "Gift/Prepaid",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "400px",
+              "height": "266.953px",
+              "maxWidth": "400px",
+              "margin": "0px 17px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".option img": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 303,
+              "y": 916,
+              "w": 400,
+              "h": 249
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "400px",
+              "height": "248.953px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            },
+            "img": {
+              "naturalWidth": 670,
+              "naturalHeight": 417,
+              "currentSrc": "https://cdn.shopify.com/s/files/1/1633/8209/files/Subscription_recurring_800x800.png?2316230806173192826"
+            }
+          }
+        ],
+        ".option label": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 467,
+              "y": 1165,
+              "w": 73,
+              "h": 18
+            },
+            "visible": true,
+            "text": "Recurring",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "72.7812px",
+              "height": "18px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(179, 179, 179)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(179, 179, 179)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#ss1 a": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 720,
+              "y": 916,
+              "w": 434,
+              "h": 267
+            },
+            "visible": true,
+            "text": "Gift/Prepaid",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "434px",
+              "height": "266.953px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        "#ss2": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Choose Your Frequency Coffees are roast…",
+            "props": {
+              "display": "none",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "100%",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".footer": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 30,
+              "y": 1243,
+              "w": 1380,
+              "h": 269
+            },
+            "visible": true,
+            "text": "Let's Talk! Wholesale Inquiry Contact U…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1380px",
+              "height": "269px",
+              "maxWidth": "1940px",
+              "margin": "0px 30px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(244, 242, 241)",
+              "backgroundImage": "none",
+              "color": "rgb(24, 143, 251)",
+              "fontFamily": "\"Maison Regular\", sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(24, 143, 251)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

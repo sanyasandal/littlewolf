@@ -1,27 +1,5 @@
-// Little Wolf home prototype — behaviours lifted from the theme JS (first-page/capture/colors.js):
-// header .scrolled past the top banner and .solid 50px later; side-nav drawer;
-// slideshow autoplay 5 s, slide 1200 ms; Google map (zoom 15, cloud mapId, geocoded marker).
-
-const header = document.querySelector('.header');
-const banner = header.querySelector('.top-banner');
-const onScroll = () => {
-  const y = window.scrollY;
-  const offset = banner.offsetHeight;
-  header.classList.toggle('scrolled', y > offset);
-  header.classList.toggle('solid', y > offset + 50);
-};
-window.addEventListener('scroll', onScroll, { passive: true });
-onScroll();
-
-const sideNav = document.querySelector('.side-nav');
-document.querySelectorAll('.menu-toggle').forEach((a) => a.addEventListener('click', (e) => {
-  e.preventDefault();
-  document.body.classList.add('browsing');
-}));
-sideNav.querySelector('.close').addEventListener('click', (e) => {
-  e.preventDefault();
-  document.body.classList.remove('browsing');
-});
+// Little Wolf home prototype — slideshow (autoplay 5 s, slide 1200 ms, Slick pauseOnHover/Focus)
+// and the Google map (zoom 15, cloud mapId, geocoded marker). Chrome behaviour: shared.js.
 
 const slideshow = document.querySelector('.slideshow');
 if (slideshow) {

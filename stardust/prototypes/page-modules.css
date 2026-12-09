@@ -1,0 +1,245 @@
+/* Little Wolf shared page modules — page body (.content.page .rte + the theme's two-column helpers
+   in style.css) and the FAQ accordion (.content.faq, .accordion). Gated on /pages/about-us. */
+
+/* ============ page body (rich text) ============ */
+.page-body {
+  padding: 30px;
+  background: var(--lw-canvas);
+}
+
+.page-body .inner {
+  max-width: 850px;
+  margin: 0 auto;
+  font-family: var(--lw-font-address);
+  font-size: 15px;
+  line-height: 28px;
+}
+
+.page-body .rte h1 {
+  margin: 20px 0 10px;
+  font-family: var(--lw-font-display);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 51px;
+  text-align: center;
+}
+
+/* variant: the about page's own inline rule sets its title to 90/100 (48/58 ≤620) */
+.page-body.big-title .rte h1 {
+  font-size: 90px;
+  line-height: 100px;
+}
+
+.page-body .rte h2 {
+  margin: 20px 0 10px;
+  font-family: var(--lw-font-display);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 40px;
+  text-align: center;
+}
+
+.page-body .rte p {
+  margin: 0 0 20px;
+  font-family: var(--lw-font-body);
+  font-size: 15px;
+  line-height: 28px;
+}
+
+.page-body .rte p:last-child {
+  margin-bottom: 0;
+}
+
+.page-body .rte p.center {
+  text-align: center;
+}
+
+.page-body .rte img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.page-body .hero-image {
+  margin: 139px 0 75px;
+}
+
+.page-body .two-column {
+  display: inline-block;
+  width: 100%;
+  margin: 75px 0 65px;
+  padding: 0 30px;
+}
+
+.page-body .two-column > div {
+  float: left;
+  width: 50%;
+}
+
+.page-body .two-column .col-media img {
+  padding-right: 15px;
+}
+
+.page-body .two-column .col-media.end img,
+.page-body .two-column .col-text img {
+  padding-right: 0;
+  padding-left: 15px;
+}
+
+/* ============ FAQ accordion (shared: 8 pages) ============ */
+.faq {
+  margin-top: 30px;
+  padding: 30px;
+  background: var(--lw-canvas);
+}
+
+.faq .inner {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.faq .faq-header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.faq .faq-header h2 {
+  margin: 0 0 10px;
+  font-family: var(--lw-font-heading);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 55px;
+}
+
+.faq .accordion {
+  text-align: left;
+  border-top: 1px solid var(--lw-blue);
+  border-bottom: 1px solid var(--lw-blue);
+}
+
+.faq .accordion + .accordion {
+  border-top: 0;
+}
+
+.faq .accordion summary {
+  position: relative;
+  display: flex;
+  padding: 15px 10px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.faq .accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq .accordion-header {
+  display: flex;
+  flex: 1;
+  align-items: center;
+}
+
+.faq .accordion .title {
+  flex-grow: 1;
+  margin: 0;
+  font-family: var(--lw-font-display);
+  font-size: 18.72px;
+  font-weight: 700;
+  line-height: 23px;
+}
+
+.faq .accordion .plus {
+  margin: 0 0 0 15px;
+  font-family: var(--lw-font-display);
+  font-size: 18.72px;
+  font-weight: 400;
+  line-height: 23px;
+  transition: transform .4s cubic-bezier(.46, .01, .32, 1);
+}
+
+.faq .accordion details[open] .plus {
+  transform: rotate(45deg);
+}
+
+.faq .accordion .rte {
+  margin-top: -5px;
+  padding: 0 10px 15px;
+}
+
+.faq .accordion .rte p {
+  margin: 0 0 20px;
+  font-family: var(--lw-font-address);
+  font-size: 15px;
+  line-height: 28px;
+}
+
+.faq .accordion .rte p:last-child {
+  margin-bottom: 0;
+}
+
+@media (width <= 620px) {
+  .page-body,
+  .faq {
+    padding: 15px;
+  }
+
+  .faq {
+    margin-top: 15px;
+  }
+
+  .page-body .rte h1 {
+    font-size: 30px;
+    line-height: 38px;
+  }
+
+  .page-body.big-title .rte h1 {
+    font-size: 48px;
+    line-height: 58px;
+  }
+
+  .page-body .hero-image {
+    margin: 50px 0;
+  }
+
+  .page-body .two-column {
+    margin: 50px 0 40px;
+  }
+}
+
+@media (width <= 420px) {
+  .page-body .two-column {
+    display: block;
+    padding: 0;
+  }
+
+  .page-body .two-column > div {
+    float: none;
+    width: 100%;
+  }
+
+  /* measured at 360: the story row's image sits 20px above its heading, the gallery row follows
+     the story text with no gap, and its second image carries no bottom padding */
+  .page-body .two-column.story {
+    margin-bottom: 0;
+  }
+
+  .page-body .two-column.gallery {
+    margin-top: 0;
+  }
+
+  .page-body .two-column.gallery .col-media {
+    margin-bottom: 30px;
+  }
+
+  .page-body .two-column.gallery .col-media.end {
+    margin-bottom: 0;
+  }
+
+  .page-body .two-column .col-media img {
+    padding: 0 0 15px;
+  }
+
+  .page-body .two-column .col-media.end img {
+    padding: 0;
+  }
+}

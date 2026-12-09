@@ -1,0 +1,102 @@
+/* Little Wolf subscriptions page — the Quiz Kit landing (embed-passthrough, dynamic-features row 7),
+   recreated statically from the live render: light-blue split hero, copy bottom-left, photo right. */
+
+.quiz-landing {
+  display: flex;
+  min-height: 700px;
+  background: rgb(194 235 255);
+}
+
+.quiz-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: 50%;
+}
+
+.quiz-text {
+  padding: 50px 50px 60px;
+}
+
+.quiz-text h1 {
+  margin: 0 0 20px;
+  font-family: var(--lw-font-heading);
+  font-size: 60px;
+  font-weight: 900;
+  line-height: 72px;
+}
+
+.quiz-text p {
+  margin: 0 0 20px;
+  font-family: var(--lw-font-ui);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.quiz-text a {
+  color: inherit;
+}
+
+.quiz-start {
+  display: inline-block;
+  width: 260px;
+  margin: 10px 0 0;
+  padding: 20px;
+  border: 3px solid var(--lw-blue);
+  border-radius: 100px;
+  background: var(--lw-blue);
+  font-family: var(--lw-font-heading);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 16.9px;
+  color: var(--lw-white);
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.quiz-media {
+  width: 50%;
+  line-height: 0;
+}
+
+.quiz-media img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;
+}
+
+@media (width <= 620px) {
+  .quiz-landing {
+    flex-direction: column-reverse;
+    min-height: 0;
+  }
+
+  .quiz-copy,
+  .quiz-media {
+    width: 100%;
+  }
+
+  .quiz-copy {
+    justify-content: center;
+    min-height: 486px;
+  }
+
+  .quiz-text {
+    padding: 50px 20px 60px;
+    text-align: center;
+  }
+
+  .quiz-text h1 {
+    font-size: 25px;
+    line-height: 30px;
+  }
+
+  .quiz-text p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .quiz-media img {
+    height: 414px;
+  }
+}
