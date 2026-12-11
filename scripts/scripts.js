@@ -164,6 +164,8 @@ async function loadEager(doc) {
   decorateTemplateAndTheme();
   const main = doc.querySelector('main');
   if (main) {
+    // the source theme's content root is .main .layout: one selector scopes both sites in the diffs
+    main.classList.add('layout');
     decorateMain(main);
     document.body.classList.add('appear');
     await loadSection(main.querySelector('.section'), waitForFirstImage);
