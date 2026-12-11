@@ -124,6 +124,14 @@ main .product .variant-pills input:not(:checked) + label {
   color: var(--lw-muted);
 }
 
+main .product .variant-pills label.disabled {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cline x1='0' y1='100%25' x2='100%25' y2='0' stroke='rgb(179, 179, 179)' stroke-width='2'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+
+main .product .variant-pills input:checked + label.disabled {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cline x1='0' y1='100%25' x2='100%25' y2='0' stroke='rgb(24, 143, 251)' stroke-width='2'/%3E%3C/svg%3E");
+}
+
 main .product .variant-pills input:focus-visible + label {
   outline: 2px solid #005fcc;
 }
@@ -158,7 +166,44 @@ main .product .add-to-cart {
 
 main .product .add-to-cart.unavailable {
   cursor: not-allowed;
-  opacity: .5;
+  opacity: .8;
+}
+
+/* gallery: thumbnail column (112px, 20px gutter) beside the main frame; a row under it on mobile */
+main .product .product-image.gallery {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+main .product .gallery .thumbnails {
+  display: flex;
+  flex: 0 0 112px;
+  flex-direction: column;
+  gap: 20px;
+}
+
+main .product .gallery .thumb {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+main .product .gallery .thumb img {
+  width: 112px;
+  height: 168px;
+  object-fit: cover;
+}
+
+main .product .gallery .frame {
+  flex: 1;
+}
+
+main .product .gallery .frame img {
+  width: 100%;
+  height: auto;
 }
 
 /* purchase options — the Skio plan picker as rendered on the source */
@@ -324,6 +369,23 @@ main .product .tabs .accordion-panel {
   main .product .left {
     width: 100%;
     margin-bottom: 15px;
+  }
+
+  main .product .product-image.gallery {
+    flex-direction: column-reverse;
+    gap: 10px;
+  }
+
+  main .product .gallery .thumbnails {
+    flex: none;
+    flex-direction: row;
+    gap: 10px;
+    overflow-x: auto;
+  }
+
+  main .product .gallery .thumb img {
+    width: 70px;
+    height: 105px;
   }
 
   main .product .right {

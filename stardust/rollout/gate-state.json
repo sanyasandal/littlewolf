@@ -1,0 +1,452 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:replica",
+  "track": "site-scope"
+ },
+ "site": {
+  "originUrl": "https://littlewolf.coffee"
+ },
+ "pages": [
+  {
+   "slug": "index",
+   "url": "https://littlewolf.coffee/",
+   "type": "landing",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/"
+  },
+  {
+   "slug": "blogs-blog",
+   "url": "https://littlewolf.coffee/blogs/blog",
+   "type": "listing",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/blogs/blog"
+  },
+  {
+   "slug": "blogs-blog-lorem-ipsum",
+   "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum",
+   "type": "article",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/blogs/blog/lorem-ipsum"
+  },
+  {
+   "slug": "blogs-blog-lorem-ipsum-1",
+   "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-1",
+   "type": "article",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/blogs/blog/lorem-ipsum-1"
+  },
+  {
+   "slug": "blogs-blog-lorem-ipsum-2",
+   "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-2",
+   "type": "article",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/blogs/blog/lorem-ipsum-2"
+  },
+  {
+   "slug": "blogs-blog-lorem-ipsum-3",
+   "url": "https://littlewolf.coffee/blogs/blog/lorem-ipsum-3",
+   "type": "article",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/blogs/blog/lorem-ipsum-3"
+  },
+  {
+   "slug": "collections-all",
+   "url": "https://littlewolf.coffee/collections/all",
+   "type": "listing",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/collections/all"
+  },
+  {
+   "slug": "collections-canal-products",
+   "url": "https://littlewolf.coffee/collections/canal-products",
+   "type": "listing",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/collections/canal-products"
+  },
+  {
+   "slug": "collections-coffee",
+   "url": "https://littlewolf.coffee/collections/coffee",
+   "type": "listing",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/collections/coffee"
+  },
+  {
+   "slug": "collections-equipment",
+   "url": "https://littlewolf.coffee/collections/equipment",
+   "type": "listing",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/collections/equipment"
+  },
+  {
+   "slug": "collections-gift-subscription",
+   "url": "https://littlewolf.coffee/collections/gift-subscription",
+   "type": "listing",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/collections/gift-subscription"
+  },
+  {
+   "slug": "collections-merch",
+   "url": "https://littlewolf.coffee/collections/merch",
+   "type": "listing",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/collections/merch"
+  },
+  {
+   "slug": "collections-shop",
+   "url": "https://littlewolf.coffee/collections/shop",
+   "type": "listing",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/collections/shop"
+  },
+  {
+   "slug": "collections-subscriptions",
+   "url": "https://littlewolf.coffee/collections/subscriptions",
+   "type": "listing",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/collections/subscriptions"
+  },
+  {
+   "slug": "collections-wholesale",
+   "url": "https://littlewolf.coffee/collections/wholesale",
+   "type": "listing",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/collections/wholesale"
+  },
+  {
+   "slug": "pages-about-us",
+   "url": "https://littlewolf.coffee/pages/about-us",
+   "type": "static",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/pages/about-us"
+  },
+  {
+   "slug": "pages-cafe",
+   "url": "https://littlewolf.coffee/pages/cafe",
+   "type": "static",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/pages/cafe"
+  },
+  {
+   "slug": "pages-careers",
+   "url": "https://littlewolf.coffee/pages/careers",
+   "type": "form",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/pages/careers"
+  },
+  {
+   "slug": "pages-contact",
+   "url": "https://littlewolf.coffee/pages/contact",
+   "type": "static",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/pages/contact"
+  },
+  {
+   "slug": "pages-faq",
+   "url": "https://littlewolf.coffee/pages/faq",
+   "type": "static",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/pages/faq"
+  },
+  {
+   "slug": "pages-good-coffee-companions",
+   "url": "https://littlewolf.coffee/pages/good-coffee-companions",
+   "type": "static",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/pages/good-coffee-companions"
+  },
+  {
+   "slug": "pages-merch",
+   "url": "https://littlewolf.coffee/pages/merch",
+   "type": "unique",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/pages/merch"
+  },
+  {
+   "slug": "pages-privacy",
+   "url": "https://littlewolf.coffee/pages/privacy",
+   "type": "static",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/pages/privacy"
+  },
+  {
+   "slug": "pages-subscribe",
+   "url": "https://littlewolf.coffee/pages/subscribe",
+   "type": "unique",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/pages/subscribe"
+  },
+  {
+   "slug": "pages-subscriptions-1",
+   "url": "https://littlewolf.coffee/pages/subscriptions-1",
+   "type": "unique",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/pages/subscriptions-1"
+  },
+  {
+   "slug": "pages-wholesale",
+   "url": "https://littlewolf.coffee/pages/wholesale",
+   "type": "form",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/pages/wholesale"
+  },
+  {
+   "slug": "products-banko-chelchele",
+   "url": "https://littlewolf.coffee/products/banko-chelchele",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/banko-chelchele"
+  },
+  {
+   "slug": "products-benito-herminio-ortiz",
+   "url": "https://littlewolf.coffee/products/benito-herminio-ortiz",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/benito-herminio-ortiz"
+  },
+  {
+   "slug": "products-companion",
+   "url": "https://littlewolf.coffee/products/companion",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/companion"
+  },
+  {
+   "slug": "products-companion-blend-subscription",
+   "url": "https://littlewolf.coffee/products/companion-blend-subscription",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/companion-blend-subscription"
+  },
+  {
+   "slug": "products-crewneck-sweater",
+   "url": "https://littlewolf.coffee/products/crewneck-sweater",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/crewneck-sweater"
+  },
+  {
+   "slug": "products-decaf-tablon-de-gomez",
+   "url": "https://littlewolf.coffee/products/decaf-tablon-de-gomez",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/decaf-tablon-de-gomez"
+  },
+  {
+   "slug": "products-gift-subscription",
+   "url": "https://littlewolf.coffee/products/gift-subscription",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/gift-subscription"
+  },
+  {
+   "slug": "products-halloween-tee",
+   "url": "https://littlewolf.coffee/products/halloween-tee",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/halloween-tee"
+  },
+  {
+   "slug": "products-halloween-tote",
+   "url": "https://littlewolf.coffee/products/halloween-tote",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/halloween-tote"
+  },
+  {
+   "slug": "products-illustration-tote-bag",
+   "url": "https://littlewolf.coffee/products/illustration-tote-bag",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/illustration-tote-bag"
+  },
+  {
+   "slug": "products-instant-coffee-companion-blend",
+   "url": "https://littlewolf.coffee/products/instant-coffee-companion-blend",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/instant-coffee-companion-blend"
+  },
+  {
+   "slug": "products-instant-coffee-decaf-el-nevado",
+   "url": "https://littlewolf.coffee/products/instant-coffee-decaf-el-nevado",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/instant-coffee-decaf-el-nevado"
+  },
+  {
+   "slug": "products-kercha",
+   "url": "https://littlewolf.coffee/products/kercha",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/kercha"
+  },
+  {
+   "slug": "products-little-wolf-baby-onesie",
+   "url": "https://littlewolf.coffee/products/little-wolf-baby-onesie",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/little-wolf-baby-onesie"
+  },
+  {
+   "slug": "products-little-wolf-baseball-hat",
+   "url": "https://littlewolf.coffee/products/little-wolf-baseball-hat",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/little-wolf-baseball-hat"
+  },
+  {
+   "slug": "products-little-wolf-candle",
+   "url": "https://littlewolf.coffee/products/little-wolf-candle",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/little-wolf-candle"
+  },
+  {
+   "slug": "products-little-wolf-carter-mug",
+   "url": "https://littlewolf.coffee/products/little-wolf-carter-mug",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/little-wolf-carter-mug"
+  },
+  {
+   "slug": "products-little-wolf-gas-station-tee",
+   "url": "https://littlewolf.coffee/products/little-wolf-gas-station-tee",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/little-wolf-gas-station-tee"
+  },
+  {
+   "slug": "products-little-wolf-logo-hoodie",
+   "url": "https://littlewolf.coffee/products/little-wolf-logo-hoodie",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/little-wolf-logo-hoodie"
+  },
+  {
+   "slug": "products-little-wolf-mug",
+   "url": "https://littlewolf.coffee/products/little-wolf-mug",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/little-wolf-mug"
+  },
+  {
+   "slug": "products-little-wolf-online-gift-card",
+   "url": "https://littlewolf.coffee/products/little-wolf-online-gift-card",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/little-wolf-online-gift-card"
+  },
+  {
+   "slug": "products-little-wolf-pocket-tee",
+   "url": "https://littlewolf.coffee/products/little-wolf-pocket-tee",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/little-wolf-pocket-tee"
+  },
+  {
+   "slug": "products-little-wolf-toddler-shirt",
+   "url": "https://littlewolf.coffee/products/little-wolf-toddler-shirt",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/little-wolf-toddler-shirt"
+  },
+  {
+   "slug": "products-little-wolf-toddler-shirt-1",
+   "url": "https://littlewolf.coffee/products/little-wolf-toddler-shirt-1",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/little-wolf-toddler-shirt-1"
+  },
+  {
+   "slug": "products-logo-ornament",
+   "url": "https://littlewolf.coffee/products/logo-ornament",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/logo-ornament"
+  },
+  {
+   "slug": "products-mystery-lot",
+   "url": "https://littlewolf.coffee/products/mystery-lot",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/mystery-lot"
+  },
+  {
+   "slug": "products-office-coffee",
+   "url": "https://littlewolf.coffee/products/office-coffee",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/office-coffee"
+  },
+  {
+   "slug": "products-oscar-osorio-henao",
+   "url": "https://littlewolf.coffee/products/oscar-osorio-henao",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/oscar-osorio-henao"
+  },
+  {
+   "slug": "products-roasters-choice-comfort",
+   "url": "https://littlewolf.coffee/products/roasters-choice-comfort",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/roasters-choice-comfort"
+  },
+  {
+   "slug": "products-roasters-choice-decaf",
+   "url": "https://littlewolf.coffee/products/roasters-choice-decaf",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/roasters-choice-decaf"
+  },
+  {
+   "slug": "products-roasters-choice-ethiopia",
+   "url": "https://littlewolf.coffee/products/roasters-choice-ethiopia",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/roasters-choice-ethiopia"
+  },
+  {
+   "slug": "products-roasters-choice-exclusive",
+   "url": "https://littlewolf.coffee/products/roasters-choice-exclusive",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/roasters-choice-exclusive"
+  },
+  {
+   "slug": "products-roasters-choice-variety",
+   "url": "https://littlewolf.coffee/products/roasters-choice-variety",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/roasters-choice-variety"
+  },
+  {
+   "slug": "products-santa-paws",
+   "url": "https://littlewolf.coffee/products/santa-paws",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/santa-paws"
+  },
+  {
+   "slug": "products-sticker-sheet",
+   "url": "https://littlewolf.coffee/products/sticker-sheet",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/sticker-sheet"
+  },
+  {
+   "slug": "products-winter-little-wolf-mug-8oz",
+   "url": "https://littlewolf.coffee/products/winter-little-wolf-mug-8oz",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/winter-little-wolf-mug-8oz"
+  },
+  {
+   "slug": "products-xbloom-studio",
+   "url": "https://littlewolf.coffee/products/xbloom-studio",
+   "type": "program",
+   "status": "deployed",
+   "liveUrl": "https://main--littlewolf--sanyasandal.aem.page/products/xbloom-studio"
+  }
+ ]
+}

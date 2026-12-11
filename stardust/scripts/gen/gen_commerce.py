@@ -16,13 +16,28 @@ def cart(vid, plan=None):
     return u + (f'&selling_plan={plan}' if plan else '')
 
 
+IMAGES = json.load(open('stardust/replica/capture/products/products-images.json'))
+
+
+def opt_li(v, label=None):
+    a = f'<a href="{esc(cart(v["id"]))}">{esc(label or v["title"])}</a>'
+    if not v['available']:
+        a = f'<s>{a}</s>'
+    return f'<li>{a} – {money(v["price"])}</li>'
+
+
 def product_doc(h, d, rail):
     rows = []
     if d['timerVisible'] and d['timerPrefix']:
         rows.append(['Delivery', esc(d['timerPrefix'])])
     # products without a featured image show Shopify's placeholder on the source
-    img = media(d['image'] or 'https://littlewolf.coffee/cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12.gif', f'products/{h}', None if d['image'] else 'no-image.gif')
-    rows.append([f'<img src="{img}" alt="{esc(d["imageAlt"])}">'])
+    srcs = IMAGES.get(h, {}).get('images') or []
+    if srcs:
+        cell = ''.join(f'<p><img src="{media(u, f"products/{h}")}" alt="{esc(d["imageAlt"])}"></p>' for u in srcs)
+    else:
+        img = media('https://littlewolf.coffee/cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12.gif', f'products/{h}', 'no-image.gif')
+        cell = f'<img src="{img}" alt="{esc(d["imageAlt"])}">'
+    rows.append([cell])
     rows.append([f'<h1>{esc(d["title"])}</h1>'])
     rows.append(['Price', esc(d['price'] or money(d['variants'][0]['price']))])
     if d.get('compare'):
@@ -31,8 +46,9 @@ def product_doc(h, d, rail):
     labels = d['optionLabels']
     if len(opts) == 1 and len(labels) == 1:
         lis = []
+        avail = {v['id']: v['available'] for v in IMAGES.get(h, {}).get('variants', [])}
         for v in d['variants']:
-            lis.append(f'<li><a href="{esc(cart(v["id"]))}">{esc(v["title"])}</a> – {money(v["price"])}</li>')
+            lis.append(opt_li({**v, 'available': avail.get(v['id'], v['available'])}))
         rows.append([esc(labels[0]), '<ul>' + ''.join(lis) + '</ul>'])
     elif len(labels) > 1:
         for n, o in enumerate(opts):

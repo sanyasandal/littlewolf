@@ -86,7 +86,32 @@ export default function decorate(block) {
     const key = keyOf(row);
     if (row.querySelector('picture, img') && !key) {
       const media = cells.find((c) => c.querySelector('picture, img'));
-      media.className = 'product-image';
+      const pictures = [...media.querySelectorAll('picture, img:not(picture img)')];
+      if (pictures.length > 1) {
+        // gallery: the authored pictures are the thumbnails; the main frame shows the selected one
+        const thumbs = el('div', 'thumbnails');
+        const frame = el('div', 'frame');
+        pictures.forEach((pic, i) => {
+          const t = el('button', `thumb${i === 0 ? ' selected' : ''}`);
+          t.type = 'button';
+          t.setAttribute('aria-label', `Image ${i + 1} of ${pictures.length}`);
+          t.append(pic);
+          thumbs.append(t);
+        });
+        const show = (i) => {
+          const pic = thumbs.children[i].querySelector('picture, img');
+          frame.textContent = '';
+          frame.append(pic.cloneNode(true));
+          [...thumbs.children].forEach((t, n) => t.classList.toggle('selected', n === i));
+        };
+        [...thumbs.children].forEach((t, i) => t.addEventListener('click', () => show(i)));
+        media.textContent = '';
+        media.className = 'product-image gallery';
+        media.append(thumbs, frame);
+        show(0);
+      } else {
+        media.className = 'product-image';
+      }
       left.append(media);
     } else if (row.querySelector('h1') && !key) {
       titleRow.append(...cells[0].childNodes);
@@ -140,6 +165,11 @@ export default function decorate(block) {
         input.checked = i === 0;
         const pill = el('label');
         pill.htmlFor = id;
+        if (li.querySelector('s, del')) {
+          // a struck-through option is a sold-out variant
+          pill.classList.add('disabled');
+          li.querySelectorAll('s, del').forEach((x) => x.replaceWith(...x.childNodes));
+        }
         if (a) {
           input.value = a.href;
           pill.append(...a.childNodes);

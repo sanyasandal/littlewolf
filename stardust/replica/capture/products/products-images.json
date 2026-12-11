@@ -1,0 +1,1007 @@
+{
+ "banko-chelchele": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/LW_BankoChelchele.png?v=1796139922"
+  ],
+  "variants": [
+   {
+    "id": 48308002881713,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 48308002914481,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 48308002947249,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "benito-herminio-ortiz": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/LW_Benito.png?v=1794854225"
+  ],
+  "variants": [
+   {
+    "id": 48196459692209,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 48196459724977,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 48196459757745,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "companion": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/products/LW_CompanionNew_fe5546f6-bdc2-45fb-8937-2e43f6788865.png?v=1669216282"
+  ],
+  "variants": [
+   {
+    "id": 35780469571,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 35767542083,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 35779180035,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "companion-blend-subscription": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/products/LW_CompanionNew.png?v=1669212797"
+  ],
+  "variants": [
+   {
+    "id": 41537545404593,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 41537545437361,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 41537545470129,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "crewneck-sweater": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/products/crewSweater.png?v=1597351379",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Subject.png?v=1702220851"
+  ],
+  "variants": [
+   {
+    "id": 32580268752942,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/products/crewSweater.png?v=1597351379"
+   },
+   {
+    "id": 43150618656945,
+    "available": true,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/Subject.png?v=1702220851"
+   },
+   {
+    "id": 32580268785710,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/products/crewSweater.png?v=1597351379"
+   },
+   {
+    "id": 43150618689713,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/Subject.png?v=1702220851"
+   },
+   {
+    "id": 32580268818478,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/products/crewSweater.png?v=1597351379"
+   },
+   {
+    "id": 43150618722481,
+    "available": true,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/Subject.png?v=1702220851"
+   },
+   {
+    "id": 32580268851246,
+    "available": true,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/products/crewSweater.png?v=1597351379"
+   },
+   {
+    "id": 43150618755249,
+    "available": true,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/Subject.png?v=1702220851"
+   },
+   {
+    "id": 32580268884014,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/products/crewSweater.png?v=1597351379"
+   },
+   {
+    "id": 43150618788017,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/Subject.png?v=1702220851"
+   }
+  ]
+ },
+ "decaf-tablon-de-gomez": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/LW_DecafTablon.png?v=1795536507"
+  ],
+  "variants": [
+   {
+    "id": 48234395173041,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 48234395205809,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 48234395238577,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "gift-subscription": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/products/LW_GiftSub_3ae83fbf-eaa1-408d-b847-b74c2929b23a.png?v=1669217306"
+  ],
+  "variants": [
+   {
+    "id": 33169464515,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "halloween-tee": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Little-Wolf-Halloween-Shirt.png?v=1729511252"
+  ],
+  "variants": [
+   {
+    "id": 44778312597681,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 44778312630449,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 44778312663217,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 44778312695985,
+    "available": false,
+    "featured": null
+   }
+  ]
+ },
+ "halloween-tote": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Little-Wolf-Halloween-Front-Tote.png?v=1729511252",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Little-Wolf-Halloween-Back-Tote.png?v=1729511252"
+  ],
+  "variants": [
+   {
+    "id": 44778312237233,
+    "available": false,
+    "featured": null
+   }
+  ]
+ },
+ "illustration-tote-bag": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/unnamed.png?v=1690903546"
+  ],
+  "variants": [
+   {
+    "id": 34025916227,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "instant-coffee-companion-blend": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/LW_InstantBlend_da166f1e-b52c-4db6-9f75-e71767f85c00.png?v=1744814811"
+  ],
+  "variants": [
+   {
+    "id": 31323457421358,
+    "available": false,
+    "featured": null
+   }
+  ]
+ },
+ "instant-coffee-decaf-el-nevado": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/LW_DecafInstant.png?v=1702410842"
+  ],
+  "variants": [
+   {
+    "id": 43155512721585,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "kercha": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/LW_Kercha.png?v=1795450409"
+  ],
+  "variants": [
+   {
+    "id": 48225306050737,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 48225306083505,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 48225306116273,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "little-wolf-baby-onesie": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/products/Blue_Onesie.png?v=1575562630"
+  ],
+  "variants": [
+   {
+    "id": 31402067820590,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 31410343772206,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 31410344493102,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 31410346721326,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "little-wolf-baseball-hat": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/NavyHat.png?v=1765370878",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/NavyHatRear.png?v=1765370878",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/GrayHat.png?v=1765370878",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/RedHat.png?v=1765370878",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/YellowHat.png?v=1765370878",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/BrightRedHat.png?v=1765370878"
+  ],
+  "variants": [
+   {
+    "id": 31401861021742,
+    "available": true,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/NavyHat.png?v=1765370878"
+   },
+   {
+    "id": 31401863315502,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 41165477347505,
+    "available": true,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/RedHat.png?v=1765370878"
+   },
+   {
+    "id": 42770280743089,
+    "available": true,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/YellowHat.png?v=1765370878"
+   },
+   {
+    "id": 42770313740465,
+    "available": true,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/GrayHat.png?v=1765370878"
+   },
+   {
+    "id": 46464865370289,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/BrightRedHat.png?v=1765370878"
+   }
+  ]
+ },
+ "little-wolf-candle": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/candle.png?v=1794841286",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/20261019_MA_Amesbury_Seafolk_Studio_Candles_056.jpg?v=1794841381"
+  ],
+  "variants": [
+   {
+    "id": 48196509270193,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "little-wolf-carter-mug": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Carter24.png?v=1733152254"
+  ],
+  "variants": [
+   {
+    "id": 32446619385902,
+    "available": false,
+    "featured": null
+   }
+  ]
+ },
+ "little-wolf-gas-station-tee": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/products/IMG-2609.png?v=1605887681",
+   "//cdn.shopify.com/s/files/1/1633/8209/products/IMG-2610.png?v=1605887681"
+  ],
+  "variants": [
+   {
+    "id": 37582919237809,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 37582919270577,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 37582919303345,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 37582919336113,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 37582919368881,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "little-wolf-logo-hoodie": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/CCHoodieFront_e4dd76fa-2b70-48d7-8919-d6f06dd61296.png?v=1763478720",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/CCHoodieBack_5c0f4f50-a235-45f1-9fdf-a7e051ce5690.png?v=1763478720"
+  ],
+  "variants": [
+   {
+    "id": 34025796227,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 34025796291,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 34025796355,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 34025796419,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 310752870403,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 13672126349358,
+    "available": false,
+    "featured": null
+   }
+  ]
+ },
+ "little-wolf-mug": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/products/light-green-front.png?v=1767125969",
+   "//cdn.shopify.com/s/files/1/1633/8209/products/light-blue-front.png?v=1767125969",
+   "//cdn.shopify.com/s/files/1/1633/8209/products/light-blue-back.png?v=1767125969",
+   "//cdn.shopify.com/s/files/1/1633/8209/products/light-blue-inside.png?v=1665415101"
+  ],
+  "variants": [
+   {
+    "id": 31402025680942,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 31402026565678,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/products/light-green-front.png?v=1767125969"
+   },
+   {
+    "id": 31402027745326,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/products/light-blue-front.png?v=1767125969"
+   }
+  ]
+ },
+ "little-wolf-online-gift-card": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/products/Hiding_c1117e72-3166-4d5a-acb0-8cf2e1b0b812.png?v=1647785511"
+  ],
+  "variants": [
+   {
+    "id": 37738465820849,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 37738465853617,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 37738465886385,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 37738465919153,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 37738465951921,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 37738465984689,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 37738466017457,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 37738466050225,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "little-wolf-pocket-tee": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/products/newbluepockettee.png?v=1638905363"
+  ],
+  "variants": [
+   {
+    "id": 34025782275,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 34025782339,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 34025782403,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 34025782467,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 14910169284654,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "little-wolf-toddler-shirt": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/products/Toddler_Blue_Shirt.png?v=1575563574"
+  ],
+  "variants": [
+   {
+    "id": 31402078502958,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/products/Toddler_Blue_Shirt.png?v=1575563574"
+   },
+   {
+    "id": 31402126442542,
+    "available": true,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/products/Toddler_Blue_Shirt.png?v=1575563574"
+   },
+   {
+    "id": 31402128605230,
+    "available": true,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/products/Toddler_Blue_Shirt.png?v=1575563574"
+   },
+   {
+    "id": 31410892865582,
+    "available": true,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/products/Toddler_Blue_Shirt.png?v=1575563574"
+   }
+  ]
+ },
+ "little-wolf-toddler-shirt-1": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/products/Toddler_White_Shirt.png?v=1575748716"
+  ],
+  "variants": [
+   {
+    "id": 31417754976302,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 31417755009070,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 31417755041838,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 31417755074606,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "logo-ornament": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/2025ornament.png?v=1765227073",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/IMG_6551.jpg?v=1765227214"
+  ],
+  "variants": [
+   {
+    "id": 44907078418609,
+    "available": false,
+    "featured": null
+   }
+  ]
+ },
+ "mystery-lot": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/LW_Mystery.png?v=1777903008"
+  ],
+  "variants": [
+   {
+    "id": 47256826970289,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 47256827003057,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 47256827035825,
+    "available": false,
+    "featured": null
+   }
+  ]
+ },
+ "office-coffee": {
+  "images": [],
+  "variants": [
+   {
+    "id": 43087887827121,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "oscar-osorio-henao": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/LW_Oscar.png?v=1794854225"
+  ],
+  "variants": [
+   {
+    "id": 48196457431217,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 48196457463985,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 48196457496753,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "roasters-choice-comfort": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/products/LW_Comfort.png?v=1669654064"
+  ],
+  "variants": [
+   {
+    "id": 41528476238001,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 41528476270769,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 41528476303537,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "roasters-choice-decaf": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/products/LW_Decaf.png?v=1669654054"
+  ],
+  "variants": [
+   {
+    "id": 41528601182385,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 41528601215153,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 41528601247921,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "roasters-choice-ethiopia": {
+  "images": [],
+  "variants": [
+   {
+    "id": 43081821225137,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 43081821257905,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 43081821290673,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "roasters-choice-exclusive": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/products/LW_Exclusive.png?v=1669654048"
+  ],
+  "variants": [
+   {
+    "id": 42350253473969,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 42350253506737,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 42350253539505,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "roasters-choice-variety": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/products/LW_Variety.png?v=1669654083"
+  ],
+  "variants": [
+   {
+    "id": 42350142914737,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 42350142947505,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 42350142980273,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "santa-paws": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/LW_SantaPaws26.png?v=1796660582"
+  ],
+  "variants": [
+   {
+    "id": 46413248004273,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 46413248037041,
+    "available": true,
+    "featured": null
+   },
+   {
+    "id": 46413248069809,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "sticker-sheet": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/sticker-sheet.png?v=1729079443"
+  ],
+  "variants": [
+   {
+    "id": 44758400991409,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "winter-little-wolf-mug-8oz": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/8ozCrCoFront.png?v=1735656332",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/8ozCrCoBack.png?v=1735656332"
+  ],
+  "variants": [
+   {
+    "id": 45014753149105,
+    "available": true,
+    "featured": null
+   }
+  ]
+ },
+ "xbloom-studio": {
+  "images": [
+   "//cdn.shopify.com/s/files/1/1633/8209/files/05_fc124928-e220-44d9-a834-58baae6041d2.jpg?v=1732646180",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/01.jpg?v=1732646180",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/02.jpg?v=1732646180",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Midnight_Black-update-1.png?v=1732646180",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/03_1317ffe1-c1ce-4e24-8a17-504cedea7f40.jpg?v=1732646180",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Midnight_Black_-_udate_-08.png?v=1732646180",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/06_e871b6ef-c253-48a9-9bbf-06775182aced.jpg?v=1732646180",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Studio_inside_4d2a68c7-23ed-4e05-9552-5870a1542ee4.png?v=1732646181",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Group_34425_d9f7d94a-96ca-4931-87a9-6431f5f98804.png?v=1732646182",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Group_34421.png?v=1732646180",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Group_34422.png?v=1732646181",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Group_34424.png?v=1732646182",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Group_34423_30ec8adf-ec8c-4c61-b169-2b29420ca46b.png?v=1732646182",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Group_34427_0eb0be2b-eda5-4339-8020-a3b0c13a9a8a.png?v=1732646181",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Group_34426.png?v=1732646182",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Studio_inside.png?v=1732646181",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Studio_-_Midnight_Black_9be7665a-2b28-47c0-b3ba-26ed5e1bfa6e.png?v=1753110944",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Studio_-_Midnight_Black_9e62b6b4-cce4-4560-8e7f-3977dfa5baad.png?v=1753110944",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Studio_-_Midnight_Black.png?v=1753110944",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Studio_-_Moonlight_White.png?v=1753110944",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Studio_-_Moonlight_White_0d87f128-538e-400e-87e9-0f539129c7c3.png?v=1753110944",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Studio_-_Moonlight_White_aa11f32d-252e-422a-9267-588cb2b6805c.png?v=1753110944",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Studio_-_Midnight_Black_e011c8ae-c6e4-4a65-97c2-4a637fe1846a.png?v=1753110944",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Studio_-_Moonlight_White_8b66d292-6af4-478c-8f31-656b33fd2450.png?v=1753110944",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Studio_-_Midnight_Black_0264e573-5c34-4fcf-83f8-482edfed8a00.png?v=1753110945",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Studio_-_Moonlight_White_e59fba0b-c340-4b27-91d4-92cb63ae095e.png?v=1753110944",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34597304_19802b80-b402-40a3-b2a5-669780c32b1b.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34597304_c243ba5c-a7e7-48f2-a0e6-7f2c526f9025.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34597297_744edeca-41b9-43ec-a0d5-d7ac662c8f39.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34597297_49a4a9db-a4e0-4df1-bb31-aa529734fe24.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34597304_e9e67b8c-047e-4749-af64-688446fd12de.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34597297_f9b7e0e5-af75-461f-87a6-deddf96654bd.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34597304_5a5f169a-5699-4246-ae9f-df7f4656adc9.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34597297_d9a458d6-e55c-4468-9c6b-46f2995f60cc.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/sg_glod_2.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/sg_glod_2_1dbdeb4d-e415-4d4b-9b9c-b1f1c2dfa262.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/sg_glod_2_18716ba3-e39e-4747-8dd8-400fe1c8b08f.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/sg_glod_2_3a93e22e-02a2-4dd7-baac-f0655912b112.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34598242_cda1b015-a6c4-465d-bca6-62e5acfcc522.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34598242_7cabca00-afb8-486a-ac90-9ee167fed59c.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34598242_fd74a96d-d2fd-4ce3-a6e3-8e39e2dab569.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34598242_52858638-1286-41b6-b58b-c290eb3b494a.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34598249_18fff8c6-62bb-423d-b070-7d4c1f20bda5.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34598249.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34598249_d0b6641b-6c96-4b7d-9aa7-8aa330315e59.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34598249_9cf9af0c-1b00-4f95-ac19-4bd68e60f058.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/sg_glod_2_9d5ea479-2e5c-4804-8af9-302da438ef46.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34597304_ae29cd86-a7f9-47b2-8369-3fc52b3687a3.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34597297_37a928d1-330b-455b-9f9e-bd77810e7637.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34598249_240c61af-b566-492b-be7b-8e2f2e9f49bf.png?v=1774422962",
+   "//cdn.shopify.com/s/files/1/1633/8209/files/Frame_34598242.png?v=1774422962"
+  ],
+  "variants": [
+   {
+    "id": 44928386171057,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/01.jpg?v=1732646180"
+   },
+   {
+    "id": 46728383594673,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/Frame_34597304_ae29cd86-a7f9-47b2-8369-3fc52b3687a3.png?v=1774422962"
+   },
+   {
+    "id": 47672391073969,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 47672391106737,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 47672391139505,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 46350198964401,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/sg_glod_2_9d5ea479-2e5c-4804-8af9-302da438ef46.png?v=1774422962"
+   },
+   {
+    "id": 46728383561905,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/sg_glod_2_9d5ea479-2e5c-4804-8af9-302da438ef46.png?v=1774422962"
+   },
+   {
+    "id": 47672391172273,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 47672391205041,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 47672391237809,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 46350199292081,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/Frame_34598249_240c61af-b566-492b-be7b-8e2f2e9f49bf.png?v=1774422962"
+   },
+   {
+    "id": 46728383660209,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/Frame_34598249_240c61af-b566-492b-be7b-8e2f2e9f49bf.png?v=1774422962"
+   },
+   {
+    "id": 47672391270577,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 47672391303345,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 47672391336113,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 46350199128241,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/Frame_34598242.png?v=1774422962"
+   },
+   {
+    "id": 46728383692977,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/Frame_34598242.png?v=1774422962"
+   },
+   {
+    "id": 47672391368881,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 47672391401649,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 47672391434417,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 44928386269361,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/Group_34421.png?v=1732646180"
+   },
+   {
+    "id": 46728383627441,
+    "available": false,
+    "featured": "https://cdn.shopify.com/s/files/1/1633/8209/files/Frame_34597297_37a928d1-330b-455b-9f9e-bd77810e7637.png?v=1774422962"
+   },
+   {
+    "id": 47672391467185,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 47672391499953,
+    "available": false,
+    "featured": null
+   },
+   {
+    "id": 47672391532721,
+    "available": false,
+    "featured": null
+   }
+  ]
+ }
+}
