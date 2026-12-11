@@ -425,5 +425,18 @@
         }
       ]
     }
+  },
+  "delivery": {
+    "at": "2026-12-11",
+    "origin": "https://main--littlewolf--sanyasandal.aem.page",
+    "live": "https://main--littlewolf--sanyasandal.aem.live",
+    "pages": 63,
+    "gateAll": {
+      "1440": "63/63 PASS (last full round 61/63; contact + privacy re-gated after fixes)",
+      "360": "62/63 PASS + pages-subscribe override (R-03)"
+    },
+    "criteria": "pixel \u2264 10 % (randomized product rail masked), |\u0394h| \u2264 5 %, clipped 0, content MISSING/HIDDEN 0",
+    "published": "66 documents + redirects.json live",
+    "evidence": "stardust/replica/gates/all-1440, all-360 (summary.md + runs/)"
   }
 }

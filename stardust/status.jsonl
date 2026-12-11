@@ -36,3 +36,4 @@
 {"ts":"2026-12-09T15:59:48Z","skill":"stardust:replica","phase":"recreate","event":"end","track":"site-scope","detail":"9 archetypes + home; shared layers shared.css/page-modules.css/product-card/featured"}
 {"ts":"2026-12-09T15:59:48Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"site-scope"}
 {"ts":"2026-12-09T15:59:48Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"site-scope","detail":"10/10 archetypes pass 1440+360; R-02/R-03 applied; product rail masked"}
+{"ts":"2026-12-11T10:41:41Z","skill":"stardust:replica","phase":"handoff","event":"end","track":"site-scope","detail":"63 pages delivered: 1440 63/63, 360 62/63 + R-03 override; 66 docs + redirects published"}
