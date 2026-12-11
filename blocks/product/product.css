@@ -42,6 +42,11 @@ main .product .delivery-timer {
   text-align: center;
 }
 
+main .product .delivery-timer p {
+  display: inline;
+  margin: 0;
+}
+
 main .product .delivery-timer .countdown {
   color: rgb(255 178 197);
 }
@@ -372,18 +377,20 @@ main .product .tabs .accordion-panel {
 
   main .product .product-image.gallery {
     flex-direction: column-reverse;
-    gap: 10px;
+    gap: 0;
   }
 
   main .product .gallery .thumbnails {
     flex: none;
-    flex-direction: row;
-    gap: 10px;
-    overflow-x: auto;
+    flex-flow: row wrap;
+    gap: 2px 10px;
+    padding: 10px 0 0 10px;
   }
 
   main .product .gallery .thumb img {
     width: 70px;
+    height: 105px;
+    object-fit: cover;
   }
 
   main .product .right {

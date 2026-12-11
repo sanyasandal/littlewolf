@@ -51,11 +51,21 @@ export default function decorate(block) {
     copy.prepend(...[titleBox, priceBox, buttonBox].filter(Boolean));
 
     if (link) {
+      // as on the source: the illustration and the copy are two links to the same page
+      const href = link.getAttribute('href');
+      const label = title ? title.textContent.trim() : '';
+      if (media) {
+        const imageLink = el('a', 'feature-image-link');
+        imageLink.href = href;
+        if (label) imageLink.setAttribute('aria-label', label);
+        media.before(imageLink);
+        imageLink.append(media);
+      }
       const rowLink = el('a', 'feature-link');
-      rowLink.href = link.getAttribute('href');
-      if (title) rowLink.setAttribute('aria-label', title.textContent.trim());
-      rowLink.append(...row.childNodes);
-      row.append(rowLink);
+      rowLink.href = href;
+      if (label) rowLink.setAttribute('aria-label', label);
+      copy.before(rowLink);
+      rowLink.append(copy);
       const circle = el('span', 'circle');
       circle.append(...link.childNodes);
       link.replaceWith(circle);

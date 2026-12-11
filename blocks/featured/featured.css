@@ -16,9 +16,14 @@ main .featured .feature:last-child {
   margin-bottom: 0;
 }
 
-main .featured a.feature-link:any-link {
+main .featured a.feature-image-link:any-link {
   display: block;
   height: 100%;
+}
+
+/* the copy link must not create a box: the copy is positioned against the row */
+main .featured a.feature-link:any-link {
+  display: contents;
   color: var(--lw-blue);
   text-decoration: none;
 }
