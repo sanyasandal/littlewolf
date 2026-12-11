@@ -57,20 +57,22 @@ def clean(html, scope, keep_center=False):
     for br in list(soup.find_all('br', recursive=False)):
         nxt = br.find_next_sibling()
         if nxt is not None and nxt.name == 'p':
+            # the pipeline strips a leading <br>; a zero-width space before it keeps the line
             nxt.insert(0, br.extract())
+            nxt.insert(0, '\u200b')
         else:
             br.extract()
             trailing += 1
     if trailing:
         # a run of line breaks closing the text: one paragraph holding the same number of lines
-        tail = BeautifulSoup('<p>' + '<br>' * (trailing - 1) + '&nbsp;</p>', 'html.parser')
+        tail = BeautifulSoup('<p>' + '&#8203;<br>' * (trailing - 1) + '&#8203;</p>', 'html.parser')
         soup.append(tail)
     # stray top-level text → paragraphs
     for node in list(soup.contents):
         if isinstance(node, NavigableString) and node.strip():
             p = soup.new_tag('p')
             node.wrap(p)
-    out = str(soup).replace('\xa0', '&nbsp;')
+    out = str(soup).replace('\xa0', '&nbsp;').replace('\u200b', '&#8203;')
     # the delivery pipeline drops whitespace-only paragraphs; a zero-width space keeps the author's
     # blank line (one line box, as on the source)
     out = re.sub(r'<p>(?:\s|&nbsp;)*</p>', '<p>&#8203;</p>', out)

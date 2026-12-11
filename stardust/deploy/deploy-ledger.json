@@ -28,39 +28,39 @@
   },
   "/blogs/blog/lorem-ipsum-1": {
     "status": "live",
-    "attempts": 2,
-    "ts": "2026-12-11T09:25:03.143Z",
+    "attempts": 1,
+    "ts": "2026-12-11T10:18:52.002Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok",
-    "live": 200
+    "live": 200,
+    "verify": "ok"
   },
   "/blogs/blog/lorem-ipsum-2": {
     "status": "live",
-    "attempts": 2,
-    "ts": "2026-12-11T09:25:03.144Z",
+    "attempts": 1,
+    "ts": "2026-12-11T10:18:52.003Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok",
-    "live": 200
+    "live": 200,
+    "verify": "ok"
   },
   "/blogs/blog/lorem-ipsum-3": {
     "status": "live",
-    "attempts": 2,
-    "ts": "2026-12-11T09:25:15.061Z",
+    "attempts": 1,
+    "ts": "2026-12-11T10:18:52.003Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok",
-    "live": 200
+    "live": 200,
+    "verify": "ok"
   },
   "/blogs/blog/lorem-ipsum": {
     "status": "live",
-    "attempts": 2,
-    "ts": "2026-12-11T09:25:16.185Z",
+    "attempts": 1,
+    "ts": "2026-12-11T10:18:52.003Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok",
-    "live": 200
+    "live": 200,
+    "verify": "ok"
   },
   "/blogs/blog": {
     "status": "live",
@@ -163,102 +163,102 @@
   },
   "/pages/about-us": {
     "status": "live",
-    "attempts": 2,
-    "ts": "2026-12-11T09:26:39.821Z",
+    "attempts": 1,
+    "ts": "2026-12-11T10:19:03.710Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok",
-    "live": 200
+    "live": 200,
+    "verify": "ok"
   },
   "/pages/cafe": {
     "status": "live",
-    "attempts": 2,
-    "ts": "2026-12-11T09:26:49.577Z",
+    "attempts": 1,
+    "ts": "2026-12-11T10:19:03.937Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok",
-    "live": 200
+    "live": 200,
+    "verify": "ok"
   },
   "/pages/careers": {
     "status": "live",
-    "attempts": 2,
-    "ts": "2026-12-11T09:26:51.526Z",
+    "attempts": 1,
+    "ts": "2026-12-11T10:19:04.202Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok",
-    "live": 200
+    "live": 200,
+    "verify": "ok"
   },
   "/pages/contact": {
     "status": "live",
-    "attempts": 2,
-    "ts": "2026-12-11T09:27:01.533Z",
+    "attempts": 1,
+    "ts": "2026-12-11T10:19:04.247Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok",
-    "live": 200
+    "live": 200,
+    "verify": "ok"
   },
   "/pages/faq": {
     "status": "live",
-    "attempts": 2,
-    "ts": "2026-12-11T09:27:03.288Z",
+    "attempts": 1,
+    "ts": "2026-12-11T10:19:13.289Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok",
-    "live": 200
+    "live": 200,
+    "verify": "ok"
   },
   "/pages/good-coffee-companions": {
     "status": "live",
-    "attempts": 2,
-    "ts": "2026-12-11T09:27:15.750Z",
+    "attempts": 1,
+    "ts": "2026-12-11T10:19:14.922Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok",
-    "live": 200
+    "live": 200,
+    "verify": "ok"
   },
   "/pages/merch": {
     "status": "live",
-    "attempts": 2,
-    "ts": "2026-12-11T09:27:16.565Z",
+    "attempts": 1,
+    "ts": "2026-12-11T10:19:15.215Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok",
-    "live": 200
+    "live": 200,
+    "verify": "ok"
   },
   "/pages/privacy": {
     "status": "live",
-    "attempts": 2,
-    "ts": "2026-12-11T09:27:27.249Z",
+    "attempts": 1,
+    "ts": "2026-12-11T10:19:15.863Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok",
-    "live": 200
+    "live": 200,
+    "verify": "ok"
   },
   "/pages/subscribe": {
     "status": "live",
-    "attempts": 2,
-    "ts": "2026-12-11T09:27:27.405Z",
+    "attempts": 1,
+    "ts": "2026-12-11T10:19:23.079Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok",
-    "live": 200
+    "live": 200,
+    "verify": "ok"
   },
   "/pages/subscriptions-1": {
     "status": "live",
-    "attempts": 2,
-    "ts": "2026-12-11T09:27:38.403Z",
+    "attempts": 1,
+    "ts": "2026-12-11T10:19:26.983Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok",
-    "live": 200
+    "live": 200,
+    "verify": "ok"
   },
   "/pages/wholesale": {
     "status": "live",
-    "attempts": 2,
-    "ts": "2026-12-11T09:27:40.593Z",
+    "attempts": 1,
+    "ts": "2026-12-11T10:19:28.010Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok",
-    "live": 200
+    "live": 200,
+    "verify": "ok"
   },
   "/products/banko-chelchele": {
     "status": "live",

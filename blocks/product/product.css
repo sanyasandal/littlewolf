@@ -401,14 +401,13 @@ main .product .tabs .accordion-panel {
   main .product .gallery .thumbnails {
     flex: none;
     flex-flow: row wrap;
-    gap: 2px 10px;
+    gap: 10px;
     padding: 10px 0 0 10px;
   }
 
   main .product .gallery .thumb img {
     width: 70px;
-    height: 105px;
-    object-fit: cover;
+    height: auto;
   }
 
   main .product .right {
