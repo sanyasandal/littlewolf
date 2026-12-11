@@ -16,3 +16,7 @@ main .table td {
   border: 1px solid var(--lw-blue);
   vertical-align: top;
 }
+
+main .table td p {
+  margin: 0;
+}

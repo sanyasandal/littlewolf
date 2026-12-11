@@ -297,6 +297,24 @@ main .product .description p {
   line-height: 21px;
 }
 
+/* rich-text lists in descriptions: the theme's .rte ul / li */
+main .product .description ul {
+  margin: 0 0 20px 30px;
+  font-family: var(--lw-font-address);
+  font-size: 15px;
+  list-style: disc;
+}
+
+main .product .description li {
+  margin: 0 0 10px;
+  font-family: var(--lw-font-body);
+  line-height: 28px;
+}
+
+main .product .price-row .price {
+  display: inline-block;
+}
+
 main .product .tabs .accordion-item {
   margin: 20px 0 10px;
   border-top: 1px solid var(--lw-blue);
