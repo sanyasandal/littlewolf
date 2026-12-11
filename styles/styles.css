@@ -294,7 +294,7 @@ main > .section.page-body :is(p, li) a:any-link {
   overflow-wrap: anywhere;
 }
 
-main > .section.page-body.center-col p:has(> img) {
+main > .section.page-body.center-col p:has(img) {
   margin: 0;
   line-height: normal;
 }
@@ -321,7 +321,7 @@ main > .section.page-body.multi-column.center-col img {
 }
 
 /* btm-pad-sm (60px, 50px ≤620) + the two blank lines above the illustration */
-main > .section.page-body.multi-column.center-col p:has(> img) {
+main > .section.page-body.multi-column.center-col p:has(img) {
   padding-top: 116px;
 }
 
@@ -535,7 +535,7 @@ main > .section.collection.empty {
     margin: 50px 0;
   }
 
-  main > .section.page-body.multi-column.center-col p:has(> img) {
+  main > .section.page-body.multi-column.center-col p:has(img) {
     padding-top: 106px;
   }
 

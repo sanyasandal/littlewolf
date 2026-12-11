@@ -1,530 +1,596 @@
 {
   "/footer": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-09T17:31:40.070Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:26:18.227Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/index": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-09T17:31:42.476Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:26:27.696Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/nav": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-09T17:31:42.619Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:26:38.844Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/blogs/blog/lorem-ipsum-1": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:55:11.906Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:25:03.143Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/blogs/blog/lorem-ipsum-2": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:55:11.916Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:25:03.144Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/blogs/blog/lorem-ipsum-3": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:55:11.916Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:25:15.061Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/blogs/blog/lorem-ipsum": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:55:11.916Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:25:16.185Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/blogs/blog": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:34:26.075Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:25:26.129Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/collections/all": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-09T17:31:28.806Z",
-    "put": 201,
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:25:26.598Z",
+    "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/collections/canal-products": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-09T17:31:29.609Z",
-    "put": 201,
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:25:37.861Z",
+    "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/collections/coffee": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-09T17:31:29.706Z",
-    "put": 201,
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:25:38.540Z",
+    "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/collections/equipment": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-09T17:31:34.258Z",
-    "put": 201,
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:25:47.994Z",
+    "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/collections/gift-subscription": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-09T17:31:34.925Z",
-    "put": 201,
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:25:48.183Z",
+    "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/collections/merch": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-09T17:31:35.152Z",
-    "put": 201,
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:25:57.153Z",
+    "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/collections/shop": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-09T17:31:36.921Z",
-    "put": 201,
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:25:59.331Z",
+    "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/collections/subscriptions": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-09T17:31:37.932Z",
-    "put": 201,
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:26:07.230Z",
+    "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/collections/wholesale": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-09T17:31:38.867Z",
-    "put": 201,
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:26:15.908Z",
+    "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/fragments/faq": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-09T17:31:42.074Z",
-    "put": 201,
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:26:27.610Z",
+    "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/pages/about-us": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:21:56.797Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:26:39.821Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/pages/cafe": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:21:56.883Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:26:49.577Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/pages/careers": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:21:57.084Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:26:51.526Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/pages/contact": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:51:23.477Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:27:01.533Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/pages/faq": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:22:04.393Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:27:03.288Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/pages/good-coffee-companions": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:22:04.467Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:27:15.750Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/pages/merch": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:51:23.478Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:27:16.565Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/pages/privacy": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:22:04.769Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:27:27.249Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/pages/subscribe": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:22:10.796Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:27:27.405Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/pages/subscriptions-1": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:22:12.381Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:27:38.403Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/pages/wholesale": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:22:13.325Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:27:40.593Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/banko-chelchele": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:12:52.215Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:27:47.621Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/benito-herminio-ortiz": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:12:52.216Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:27:52.647Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/companion-blend-subscription": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:12:52.216Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:27:56.891Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/companion": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:12:52.216Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:28:02.513Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/crewneck-sweater": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:00.063Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:28:09.221Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/decaf-tablon-de-gomez": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:01.111Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:28:14.685Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/gift-subscription": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:01.533Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:28:21.984Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/halloween-tee": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:03.559Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:28:24.098Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/halloween-tote": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:07.924Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:28:33.681Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/illustration-tote-bag": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:08.004Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:28:34.169Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/instant-coffee-companion-blend": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:08.237Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:28:44.747Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/instant-coffee-decaf-el-nevado": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:14.602Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:28:45.964Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/kercha": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:14.972Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:28:56.154Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/little-wolf-baby-onesie": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:15.928Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:28:56.466Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/little-wolf-baseball-hat": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:17.530Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:29:06.702Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/little-wolf-candle": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:21.351Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:29:08.937Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/little-wolf-carter-mug": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:22.152Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:29:16.249Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/little-wolf-gas-station-tee": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:22.248Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:29:19.041Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/little-wolf-logo-hoodie": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:26.536Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:29:27.700Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/little-wolf-mug": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:27.367Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:29:29.740Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/little-wolf-online-gift-card": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:30.188Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:29:36.052Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/little-wolf-pocket-tee": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:31.349Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:29:39.417Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/little-wolf-toddler-shirt-1": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:34.604Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:29:47.792Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/little-wolf-toddler-shirt": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:34.727Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:29:49.643Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/logo-ornament": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:36.572Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:29:57.938Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/mystery-lot": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:39.141Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:29:59.624Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/office-coffee": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:41.115Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:30:08.103Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/oscar-osorio-henao": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:41.376Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:30:10.520Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/roasters-choice-comfort": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:45.481Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:30:19.296Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/roasters-choice-decaf": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:45.608Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:30:23.483Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/roasters-choice-ethiopia": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:47.716Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:30:27.501Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/roasters-choice-exclusive": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:48.935Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:30:33.793Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/roasters-choice-variety": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:52.039Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:30:36.424Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/santa-paws": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:52.517Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:30:47.837Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/sticker-sheet": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:55.562Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:30:49.415Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/winter-little-wolf-mug-8oz": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:57.126Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:30:58.900Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   },
   "/products/xbloom-studio": {
-    "status": "previewed",
-    "attempts": 1,
-    "ts": "2026-12-11T07:13:58.997Z",
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-12-11T09:31:01.508Z",
     "put": 200,
     "preview": 200,
-    "verify": "ok"
+    "verify": "ok",
+    "live": 200
   }
 }

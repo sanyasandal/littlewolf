@@ -17,6 +17,6 @@ main .table td {
   vertical-align: top;
 }
 
-main .table td p {
+main > .section .table td p {
   margin: 0;
 }
