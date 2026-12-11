@@ -402,7 +402,8 @@ main .product .tabs .accordion-panel {
     flex: none;
     flex-flow: row wrap;
     gap: 10px;
-    padding: 10px 0 0 10px;
+    margin-left: -10px;
+    padding: 10px 0 0;
   }
 
   main .product .gallery .thumb img {
