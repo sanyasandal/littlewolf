@@ -71,6 +71,9 @@ def clean(html, scope, keep_center=False):
             p = soup.new_tag('p')
             node.wrap(p)
     out = str(soup).replace('\xa0', '&nbsp;')
+    # the delivery pipeline drops whitespace-only paragraphs; a zero-width space keeps the author's
+    # blank line (one line box, as on the source)
+    out = re.sub(r'<p>(?:\s|&nbsp;)*</p>', '<p>&#8203;</p>', out)
     out = re.sub(r'[ \t\r\n]+', ' ', out)
     out = re.sub(r'>\s+<', '><', out).strip()
     return out, {'paras': paras, 'centered': centered}

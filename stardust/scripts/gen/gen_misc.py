@@ -34,10 +34,19 @@ def article(slug):
     date = re.search(r'<time[^>]*>([^<]*)', s).group(1)
     body, _ = clean(re.search(r'<div class="rte">(.*?)</div>\s*<div class="extra"', s, re.S).group(1), 'blogs')
     tag = re.search(r'href="(/blogs/blog/tagged/[^"]+)"[^>]*>([^<]*)', s)
+    count = re.search(r'class="number">\s*([^<]*?)\s*<', s)
+    comments = []
+    for c in re.findall(r'<div class="comment"[^>]*>(.*?)</div>\s*</div>', s, re.S):
+        who = re.search(r'<h4>(.*?)</h4>', c, re.S)
+        when = re.search(r'<h5>\s*(.*?)\s*</h5>', c, re.S)
+        text, _ = clean(re.search(r'<div class="rte">(.*)', c, re.S).group(1), 'blogs')
+        comments.append(f'<h4>{re.sub(r"<[^>]+>", "", who.group(1)).strip()}</h4>\n<h5>{when.group(1).strip()}</h5>\n{text}')
     pag = re.findall(r'<a href="([^"]+)">\s*<h2>([^<]*)</h2>', s[s.find('class="pagination"'):])
     art = (f'<h1>{esc(title)}</h1>\n<h3>Posted on {esc(date)}</h3>\n{body}\n'
-           f'<p>:tag: <a href="{tag.group(1)}">{tag.group(2)}</a></p>\n'
+           + (f'<p><a href="/blogs/blog/{slug.split("blogs-blog-")[1]}#comments">:comment: {count.group(1)}</a> ' if count else '<p>')
+           + f':tag: <a href="{tag.group(1)}">{tag.group(2)}</a></p>\n'
            '<p><a href="/widgets/share">Share</a></p>\n'
+           + ''.join(c + '\n' for c in comments) +
            f'<p><a href="/widgets/comment-form?article={slug.split("blogs-blog-")[1]}">Leave a comment</a></p>\n'
            + ' <h2 class="divider">/</h2> '.join(f'<h2><a href="{link(u)}">{esc(t)}</a></h2>' for u, t in pag)
            + '\n' + section_meta('article'))

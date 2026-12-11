@@ -4,7 +4,7 @@ main .table {
 
 main .table table {
   width: 100%;
-  margin: 0 0 20px;
+  margin: 0 0 5px;
   border-collapse: collapse;
   font-family: var(--lw-font-body);
   font-size: 15px;
@@ -12,7 +12,7 @@ main .table table {
 }
 
 main .table td {
-  padding: 5px 10px;
+  padding: 10px;
   border: 1px solid var(--lw-blue);
   vertical-align: top;
 }

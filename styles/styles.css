@@ -273,9 +273,9 @@ main > .section.page-body h2 {
 main > .section.page-body h3 {
   margin: 20px 0 10px;
   font-family: var(--lw-font-display);
-  font-size: 18.72px;
+  font-size: 28px;
   font-weight: 700;
-  line-height: 23px;
+  line-height: 35px;
 }
 
 main > .section.page-body p,
@@ -316,8 +316,14 @@ main > .section.page-body.center-col img {
 }
 
 main > .section.page-body ul {
-  margin: 0 0 20px 20px;
+  margin: 0 0 20px 30px;
+  font-family: var(--lw-font-address);
+  line-height: normal;
   list-style: disc;
+}
+
+main > .section.page-body li {
+  margin: 0 0 10px;
 }
 
 main > .section.page-body > div:last-child > p:last-child {
@@ -433,6 +439,32 @@ main > .section.article p:has(> .icon-tag) .icon {
   height: 22px;
   margin-right: 2px;
   vertical-align: middle;
+}
+
+main > .section.article p:has(> a .icon-comment) a:first-child {
+  margin-right: 14px;
+}
+
+/* published comments: Cardo 17 author, Work Sans italic date (the theme's .comments .comment) */
+main > .section.article h4 {
+  margin: 30px 0 14px;
+  font-family: var(--lw-font-heading);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: normal;
+}
+
+main > .section.article h5 {
+  margin: 0 0 8px;
+  font-family: var(--lw-font-address);
+  font-size: 15px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: normal;
+}
+
+main > .section.article h5 + p {
+  margin: 0;
 }
 
 /* older / newer post links: the theme's .pagination row (padding 30px 0 10px) */
