@@ -120,3 +120,5 @@
 {"t":"2026-12-11T07:22:21.898Z","path":"/pages/subscriptions-1","step":"verify","ok":true}
 {"t":"2026-12-11T07:22:26.276Z","path":"/pages/wholesale","step":"verify","ok":true}
 {"t":"2026-12-11T07:34:34.791Z","path":"/blogs/blog","step":"verify","ok":true}
+{"t":"2026-12-11T07:51:31.152Z","path":"/pages/contact","step":"verify","ok":true}
+{"t":"2026-12-11T07:51:33.790Z","path":"/pages/merch","step":"verify","ok":true}

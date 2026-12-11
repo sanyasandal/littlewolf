@@ -193,8 +193,7 @@ main .product .gallery .thumb {
 
 main .product .gallery .thumb img {
   width: 112px;
-  height: 168px;
-  object-fit: cover;
+  height: auto;
 }
 
 main .product .gallery .frame {
@@ -385,7 +384,6 @@ main .product .tabs .accordion-panel {
 
   main .product .gallery .thumb img {
     width: 70px;
-    height: 105px;
   }
 
   main .product .right {

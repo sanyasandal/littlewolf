@@ -299,6 +299,11 @@ main > .section.page-body.center-col p:has(> img) {
   line-height: normal;
 }
 
+/* contact page: the theme's multi-column + center-col helpers show the illustration at 237px */
+main > .section.page-body.multi-column.center-col img {
+  width: 237px;
+}
+
 /* about page: the theme's empty no-float row and btm-pad helper space the hero image */
 main > .section.page-body.big-title h1 + p:has(img) {
   margin: 139px 0 75px;

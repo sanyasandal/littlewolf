@@ -36,6 +36,9 @@ def page_body(slug):
         src = fr.get('src', '').replace('&amp;', '&')
         fr.replace_with(BeautifulSoup(f'<!--BLOCK:{len(pieces)}-->', 'html.parser'))
         pieces.append(block('embed', [[f'<a href="{esc(src)}">{esc(src)}</a>']]))
+    for div in soup.find_all('div', class_='multi-column'):
+        styles.add('multi-column')
+        div.unwrap()
     for div in soup.find_all('div', class_='center-col'):
         styles.add('center-col')
         div.unwrap()
