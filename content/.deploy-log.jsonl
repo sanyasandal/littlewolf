@@ -122,3 +122,7 @@
 {"t":"2026-12-11T07:34:34.791Z","path":"/blogs/blog","step":"verify","ok":true}
 {"t":"2026-12-11T07:51:31.152Z","path":"/pages/contact","step":"verify","ok":true}
 {"t":"2026-12-11T07:51:33.790Z","path":"/pages/merch","step":"verify","ok":true}
+{"t":"2026-12-11T07:55:19.617Z","path":"/blogs/blog/lorem-ipsum-3","step":"verify","ok":true}
+{"t":"2026-12-11T07:55:19.730Z","path":"/blogs/blog/lorem-ipsum-1","step":"verify","ok":true}
+{"t":"2026-12-11T07:55:19.759Z","path":"/blogs/blog/lorem-ipsum","step":"verify","ok":true}
+{"t":"2026-12-11T07:55:20.465Z","path":"/blogs/blog/lorem-ipsum-2","step":"verify","ok":true}

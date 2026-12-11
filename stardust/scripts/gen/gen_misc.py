@@ -44,7 +44,8 @@ def article(slug):
         text, _ = clean(re.search(r'<div class="rte">(.*)', c, re.S).group(1), 'blogs')
         comments.append(f'<h4>{re.sub(r"<[^>]+>", "", who.group(1)).strip()}</h4>\n<h5>{when.group(1).strip()}</h5>\n{text}')
     pag = re.findall(r'<a href="([^"]+)">\s*<h2>([^<]*)</h2>', s[s.find('class="pagination"'):])
-    art = (f'<h1>{esc(title)}</h1>\n<h3>Posted on {esc(date)}</h3>\n{body}\n'
+    href_self = '/blogs/blog/' + slug.split('blogs-blog-')[1]
+    art = (f'<h1><a href="{href_self}">{esc(title)}</a></h1>\n<h3>Posted on {esc(date)}</h3>\n{body}\n'
            + (f'<p><a href="/blogs/blog/{slug.split("blogs-blog-")[1]}#comments">:comment: {count.group(1)}</a> ' if count else '<p>')
            + f':tag: <a href="{tag.group(1)}">{tag.group(2)}</a></p>\n'
            '<p><a href="/widgets/share">Share</a></p>\n'

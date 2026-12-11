@@ -20,10 +20,10 @@ import { buildAccordionItem } from '../../scripts/accordion.js';
  *   "Description", "Delivery" are labels for authors, not page copy
  */
 
-// next roast-and-ship cut-off, derived from the live delivery-timer readout (owner D4)
+// next roast-and-ship cut-off: Tuesday 00:00 in the shop's time zone (America/New_York), derived
+// from the live delivery-timer readouts (owner D4 confirms the schedule)
 const SHIP_WEEKDAY = 2; // Tuesday
-const SHIP_HOUR_UTC = 5;
-const SHIP_MINUTE_UTC = 12;
+const SHOP_TZ = 'America/New_York';
 
 function el(tag, className, ...children) {
   const node = document.createElement(tag);
@@ -32,18 +32,26 @@ function el(tag, className, ...children) {
   return node;
 }
 
+function tzOffsetMinutes(date) {
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: SHOP_TZ,
+    hourCycle: 'h23',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+  }).formatToParts(date).reduce((o, p) => ({ ...o, [p.type]: Number(p.value) }), {});
+  const asUtc = Date.UTC(parts.year, parts.month - 1, parts.day, parts.hour, parts.minute);
+  return Math.round((asUtc - date.getTime()) / 60000);
+}
+
 function nextShip(now) {
-  const t = new Date(Date.UTC(
-    now.getUTCFullYear(),
-    now.getUTCMonth(),
-    now.getUTCDate(),
-    SHIP_HOUR_UTC,
-    SHIP_MINUTE_UTC,
-  ));
-  let days = (SHIP_WEEKDAY - t.getUTCDay() + 7) % 7;
-  if (days === 0 && t <= now) days = 7;
-  t.setUTCDate(t.getUTCDate() + days);
-  return t;
+  const local = new Date(now.getTime() + tzOffsetMinutes(now) * 60000);
+  let days = (SHIP_WEEKDAY - local.getUTCDay() + 7) % 7;
+  if (days === 0) days = 7;
+  const target = Date.UTC(local.getUTCFullYear(), local.getUTCMonth(), local.getUTCDate() + days);
+  return new Date(target - tzOffsetMinutes(new Date(target)) * 60000);
 }
 
 function countdownText(now = new Date()) {
@@ -92,9 +100,11 @@ export default function decorate(block) {
         const thumbs = el('div', 'thumbnails');
         const frame = el('div', 'frame');
         pictures.forEach((pic, i) => {
-          const t = el('button', `thumb${i === 0 ? ' selected' : ''}`);
-          t.type = 'button';
-          t.setAttribute('aria-label', `Image ${i + 1} of ${pictures.length}`);
+          // as on the source, each thumbnail links to its full-size image
+          const t = el('a', `thumb${i === 0 ? ' selected' : ''}`);
+          const img = pic.tagName === 'IMG' ? pic : pic.querySelector('img');
+          t.href = img ? img.getAttribute('src') : '';
+          t.setAttribute('aria-label', img && img.alt ? img.alt : `Image ${i + 1}`);
           t.append(pic);
           thumbs.append(t);
         });
@@ -104,7 +114,10 @@ export default function decorate(block) {
           frame.append(pic.cloneNode(true));
           [...thumbs.children].forEach((t, n) => t.classList.toggle('selected', n === i));
         };
-        [...thumbs.children].forEach((t, i) => t.addEventListener('click', () => show(i)));
+        [...thumbs.children].forEach((t, i) => t.addEventListener('click', (e) => {
+          e.preventDefault();
+          show(i);
+        }));
         media.textContent = '';
         media.className = 'product-image gallery';
         media.append(thumbs, frame);

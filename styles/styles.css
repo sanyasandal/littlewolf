@@ -299,11 +299,6 @@ main > .section.page-body.center-col p:has(> img) {
   line-height: normal;
 }
 
-/* contact page: the theme's multi-column + center-col helpers show the illustration at 237px */
-main > .section.page-body.multi-column.center-col img {
-  width: 237px;
-}
-
 /* about page: the theme's empty no-float row and btm-pad helper space the hero image */
 main > .section.page-body.big-title h1 + p:has(img) {
   margin: 139px 0 75px;
@@ -318,6 +313,11 @@ main > .section.page-body.center-col img {
   width: auto;
   max-width: 100%;
   margin: 0 auto;
+}
+
+/* contact page: the theme's multi-column + center-col helpers show the illustration at 237px */
+main > .section.page-body.multi-column.center-col img {
+  width: 237px;
 }
 
 main > .section.page-body ul {
@@ -396,6 +396,10 @@ main > .section.article h1 {
   font-size: 40px;
   font-weight: 700;
   line-height: normal;
+}
+
+main > .section.article h1 a:any-link {
+  text-decoration: none;
 }
 
 main > .section.article h1 + h3 {
