@@ -21,7 +21,9 @@ def blog_index():
         if g(r'class="number">([^<]*)'):
             meta.append(f'<a href="{href}#comments">:comment: {g(r"class=\"number\">([^<]*)")}</a>')
         meta.append(f':tag: <a href="{g(r"href=\"(/blogs/blog/tagged/[^\"]+)\"")}">{g(r"href=\"/blogs/blog/tagged/[^\"]+\"[^>]*>([^<]*)")}</a>')
-        rows.append([f'<h2><a href="{href}">{g(r"<h1>\\s*<a[^>]*>([^<]*)")}</a></h2><h3>Posted on {g(r"<time[^>]*>([^<]*)")}</h3>',
+        post_title = g(r'<h1>\s*<a[^>]*>([^<]*)')
+        post_date = g(r'<time[^>]*>([^<]*)')
+        rows.append([f'<h2><a href="{href}">{post_title}</a></h2><h3>Posted on {post_date}</h3>',
                      excerpt + f'<p><em><a href="{href}">read entire article</a></em></p>', '<p>' + ' '.join(meta) + '</p>'])
     title, desc = page_meta('blogs-blog')
     return write('/blogs/blog', page([BLOG_HEAD, block('posts', rows) + '\n' + section_meta('blog-list')], title, desc))

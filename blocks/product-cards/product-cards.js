@@ -56,7 +56,7 @@ export default function decorate(block) {
     const link = copy && copy.querySelector('a[href]');
     const card = el('a', 'product-card');
     if (link) {
-      card.href = link.href;
+      card.href = link.getAttribute('href');
       const label = el('span', 'title');
       label.append(...link.childNodes);
       link.replaceWith(label);

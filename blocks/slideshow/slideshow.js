@@ -75,7 +75,11 @@ export default function decorate(block) {
       b.setAttribute('aria-selected', String(i === index));
       b.querySelector('.icon').className = `icon icon-${i === index ? 'dot-active' : 'dot'}`;
     });
-    rows.forEach((r, i) => r.toggleAttribute('inert', i !== index));
+    // off-screen slides are hidden from assistive tech and the tab order (as Slick does)
+    rows.forEach((r, i) => {
+      r.setAttribute('aria-hidden', String(i !== index));
+      r.querySelectorAll('a').forEach((a) => a.setAttribute('tabindex', i === index ? '0' : '-1'));
+    });
   };
   const restart = () => {
     clearInterval(timer);

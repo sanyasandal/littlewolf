@@ -52,7 +52,7 @@ export default function decorate(block) {
 
     if (link) {
       const rowLink = el('a', 'feature-link');
-      rowLink.href = link.href;
+      rowLink.href = link.getAttribute('href');
       if (title) rowLink.setAttribute('aria-label', title.textContent.trim());
       rowLink.append(...row.childNodes);
       row.append(rowLink);
