@@ -1,19 +1,14 @@
-// HubSpot embedded form (embed-passthrough, dynamic-features row 16): the live portal/form/region
-// come from the authored widget link (?region=…&portal=…&form=…).
-export default async function decorate(widget) {
-  const target = widget.querySelector('.hubspot-form-target');
+// HubSpot embedded form (embed-passthrough, dynamic-features row 16). The form renders in
+// /widgets/hubspot-frame.html (HubSpot writes its form through document.write, which the page's
+// Trusted Types policy blocks); the frame reports its height. Ids come from the widget link.
+export default function decorate(widget) {
+  const frame = widget.querySelector('.hubspot-frame');
   const { region, portal, form } = widget.dataset;
-  if (!target || !portal || !form) return;
-  target.id = `hs-${form}`;
-  await new Promise((resolve, reject) => {
-    if (window.hbspt) { resolve(); return; }
-    const s = document.createElement('script');
-    s.src = 'https://js.hsforms.net/forms/embed/v2.js';
-    s.onload = resolve;
-    s.onerror = reject;
-    document.head.append(s);
-  });
-  window.hbspt.forms.create({
-    region, portalId: portal, formId: form, target: `#${target.id}`,
+  if (!frame || !portal || !form) return;
+  const q = new URLSearchParams({ region: region || 'na1', portal, form });
+  frame.src = `${window.hlx.codeBasePath}/widgets/hubspot-frame.html?${q}`;
+  window.addEventListener('message', (e) => {
+    if (e.source !== frame.contentWindow || !e.data || !e.data.hubspotFrame) return;
+    frame.style.height = `${e.data.height}px`;
   });
 }

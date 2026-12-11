@@ -1,4 +1,6 @@
-.hubspot-form .hubspot-form-target iframe {
+.hubspot-form .hubspot-frame {
   display: block;
   width: 100%;
+  height: 1023px;
+  border: 0;
 }

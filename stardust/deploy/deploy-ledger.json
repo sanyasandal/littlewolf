@@ -234,296 +234,296 @@
   "/products/banko-chelchele": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:31:58.743Z",
-    "put": 201,
+    "ts": "2026-12-11T07:12:52.215Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/benito-herminio-ortiz": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:00.541Z",
-    "put": 201,
+    "ts": "2026-12-11T07:12:52.216Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/companion-blend-subscription": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:00.892Z",
-    "put": 201,
+    "ts": "2026-12-11T07:12:52.216Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/companion": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:02.666Z",
-    "put": 201,
+    "ts": "2026-12-11T07:12:52.216Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/crewneck-sweater": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:02.809Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:00.063Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/decaf-tablon-de-gomez": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:04.457Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:01.111Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/gift-subscription": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:06.004Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:01.533Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/halloween-tee": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:07.157Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:03.559Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/halloween-tote": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:07.574Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:07.924Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/illustration-tote-bag": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:09.380Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:08.004Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/instant-coffee-companion-blend": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:10.287Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:08.237Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/instant-coffee-decaf-el-nevado": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:11.344Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:14.602Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/kercha": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:12.675Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:14.972Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/little-wolf-baby-onesie": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:14.255Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:15.928Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/little-wolf-baseball-hat": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:14.652Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:17.530Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/little-wolf-candle": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:16.575Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:21.351Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/little-wolf-carter-mug": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:18.268Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:22.152Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/little-wolf-gas-station-tee": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:20.007Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:22.248Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/little-wolf-logo-hoodie": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:20.204Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:26.536Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/little-wolf-mug": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:22.184Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:27.367Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/little-wolf-online-gift-card": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:22.547Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:30.188Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/little-wolf-pocket-tee": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:24.227Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:31.349Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/little-wolf-toddler-shirt-1": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:24.360Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:34.604Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/little-wolf-toddler-shirt": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:26.905Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:34.727Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/logo-ornament": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:28.053Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:36.572Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/mystery-lot": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:29.684Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:39.141Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/office-coffee": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:30.015Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:41.115Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/oscar-osorio-henao": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:31.928Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:41.376Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/roasters-choice-comfort": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:31.939Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:45.481Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/roasters-choice-decaf": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:33.779Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:45.608Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/roasters-choice-ethiopia": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:34.068Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:47.716Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/roasters-choice-exclusive": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:36.451Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:48.935Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/roasters-choice-variety": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:37.103Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:52.039Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/santa-paws": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:38.310Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:52.517Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/sticker-sheet": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:39.051Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:55.562Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/winter-little-wolf-mug-8oz": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:40.581Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:57.126Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   },
   "/products/xbloom-studio": {
     "status": "previewed",
     "attempts": 1,
-    "ts": "2026-12-09T17:32:41.087Z",
-    "put": 201,
+    "ts": "2026-12-11T07:13:58.997Z",
+    "put": 200,
     "preview": 200,
     "verify": "ok"
   }
