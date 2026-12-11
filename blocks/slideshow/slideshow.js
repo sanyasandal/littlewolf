@@ -49,7 +49,8 @@ export default function decorate(block) {
   const prev = arrow('prev', 'Previous');
   const next = arrow('next', 'Next');
 
-  const dots = el('ul', 'dots');
+  // slick-dots: the Slick convention, so capture tooling resets both sides to slide 1
+  const dots = el('ul', 'dots slick-dots');
   dots.setAttribute('role', 'tablist');
   const dotButtons = rows.map((_, i) => {
     const b = el('button', '', el('span', 'icon icon-dot'), `${i + 1}`);
