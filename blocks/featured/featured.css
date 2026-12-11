@@ -21,9 +21,11 @@ main .featured a.feature-image-link:any-link {
   height: 100%;
 }
 
-/* the copy link must not create a box: the copy is positioned against the row */
+/* the copy link is the positioned box over the row (the theme's a.info: inset 0 60px) */
 main .featured a.feature-link:any-link {
-  display: contents;
+  position: absolute;
+  inset: 0 60px;
+  display: block;
   color: var(--lw-blue);
   text-decoration: none;
 }
@@ -51,9 +53,9 @@ main .featured .feature-image img {
 }
 
 main .featured .feature-copy {
-  position: absolute;
-  inset: 0 60px;
+  position: relative;
   display: flex;
+  height: 100%;
   flex-direction: column;
   justify-content: center;
   width: auto;
@@ -108,7 +110,7 @@ main .featured .feature:hover .circle {
 }
 
 @media (width <= 960px) {
-  main .featured .feature-copy {
+  main .featured a.feature-link:any-link {
     inset: 0 40px;
   }
 
@@ -138,9 +140,13 @@ main .featured .feature:hover .circle {
     width: 100%;
   }
 
+  main .featured a.feature-link:any-link {
+    position: static;
+  }
+
   main .featured .feature-copy {
     position: static;
-    inset: auto;
+    height: auto;
     padding: 30px 15px 19px;
     text-align: center;
   }
