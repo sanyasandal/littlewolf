@@ -1,0 +1,44 @@
+{
+  "$comment": "Preserved user-approved Littlewolf personas for the fresh real-JAM baseline. Informational destinations only; no purchases, form filling or submissions. Synthetic signals, not proof of real-user success.",
+  "data": [
+    {
+      "id": "home-brewer-coffee",
+      "persona": "A first-time home brewer browsing on a phone and looking for beans to make at home",
+      "task": "Find the beans currently available to browse",
+      "device": "mobile",
+      "start": "/",
+      "successPage": "/collections/coffee",
+      "runs": 1
+    },
+    {
+      "id": "regular-coffee-delivery",
+      "persona": "A returning coffee drinker browsing on a desktop who wants a regular supply without reordering",
+      "task": "Find a way to receive coffee regularly",
+      "device": "desktop",
+      "start": "/",
+      "successPage": "/pages/subscriptions-1",
+      "successText": "Your favorite coffee",
+      "runs": 1
+    },
+    {
+      "id": "cafe-visit",
+      "persona": "A visitor using a phone who would like to visit a cafe in person",
+      "task": "Find where to visit a cafe",
+      "device": "mobile",
+      "start": "/",
+      "successPage": "/pages/cafe",
+      "successText": "Cafés",
+      "runs": 1
+    },
+    {
+      "id": "cafe-owner-bulk",
+      "persona": "A cafe owner browsing on a desktop and considering a coffee supplier for the business",
+      "task": "Find information about buying coffee in bulk",
+      "device": "desktop",
+      "start": "/",
+      "successPage": "/pages/wholesale",
+      "successText": "Because coffee is better together.",
+      "runs": 1
+    }
+  ]
+}

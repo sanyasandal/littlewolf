@@ -1,0 +1,29 @@
+{
+  "site": {
+    "org": "sanyasandal",
+    "site": "littlewolf",
+    "liveOrigin": "https://main--littlewolf--sanyasandal.aem.live",
+    "previewOrigin": "https://main--littlewolf--sanyasandal.aem.page",
+    "localOrigin": "http://localhost:3003",
+    "emulatePipeline": false
+  },
+  "scopes": { "pilot": ["/"] },
+  "pack": { "store": "file", "env": "local" },
+  "service": {
+    "host": "node",
+    "port": 8789,
+    "path": "/wtt",
+    "publicUrls": {
+      "http://localhost:3003": "http://localhost:8789/wtt"
+    },
+    "allowedOrigins": ["http://localhost:3003"]
+  },
+  "decision": { "model": "jam", "timeoutMs": 10000 },
+  "pilot": {
+    "fillText": false,
+    "handsFree": false,
+    "actions": { "submit": false, "consent": false }
+  },
+  "testDrive": { "runs": 1, "concurrency": 1, "panelRuns": false },
+  "runModes": ["A"]
+}

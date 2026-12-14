@@ -1,0 +1,34 @@
+{
+  "$comment": "Littlewolf site profile preserved for Walk the Talk. Review coverage in wtt/.out/coverage-<env>.md against the real block implementations.",
+  "scrollOffset": "auto",
+  "overlays": [
+    { "selector": "body.browsing .header .side-nav .inner", "note": "The fixed full-height drawer must remain unobstructed; yield Pilot while it is open." }
+  ],
+  "affordances": [
+    { "selector": ".product .thumb", "kind": "option", "label": "name", "effect": "Selects the product gallery image", "note": "Gallery thumbnail buttons indicate the active image with the selected class." }
+  ],
+  "visitorOnly": [
+    ".product .add-to-cart",
+    "a[href*='/cart/']",
+    "a[href*='/checkout']",
+    "button[type='submit']",
+    "input[type='submit']",
+    "input[type='checkbox']",
+    "[autocomplete^='cc-']"
+  ],
+  "ignore": [".header .bar.fixed", "body:not(.browsing) .header .side-nav"],
+  "hover": [],
+  "close": [
+    { "selector": ".header .side-nav .close", "note": "Header drawer closes via its Close button or Escape, not by pressing MENU twice." }
+  ],
+  "notes": [
+    "Product Add to cart navigates to a Shopify cart permalink; it must never be pressed by Pilot or compiler probes.",
+    "Variant and purchase-plan radios only change local selections/prices. Payment, submit and all checkbox consent controls remain visitor-only.",
+    "The fixed header bar is an aria-hidden presentational clone. Ignore its duplicate controls.",
+    "The closed drawer is off-canvas but still has dimensions; exclude its controls until body.browsing opens it so personas cannot navigate through an invisible menu.",
+    "Slideshow arrows and tabs use native buttons and aria-selected; accordions use the shared semantic accordion helper.",
+    "Cross-origin embedded applications are visitor-operated; the scanner does not enter their iframes.",
+    "Consent is declined by default by scripts/consent-check.js. Do not navigate to consent-granting query parameters.",
+    "Text prefilling is disabled. Browser voice recognition may use the browser vendor's cloud service; microphone use requires visitor action."
+  ]
+}

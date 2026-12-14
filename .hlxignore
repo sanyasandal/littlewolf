@@ -9,3 +9,5 @@ sync-block-collection.sh
 stardust/
 content/
 DESIGN.json
+wtt/
+wtt.config.json
